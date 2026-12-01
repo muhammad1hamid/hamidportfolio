@@ -208,7 +208,16 @@ try {
     for (const href of record.links) {
       const url = new URL(href, base + record.path);
       if (![new URL(base).origin, origin].includes(url.origin)) continue;
-      if (["/robots.txt", "/sitemap.xml"].includes(url.pathname)) {
+      // Downloadable evidence and images are public assets, not sitemap pages.
+      // They still have to resolve successfully in the asset check below.
+      const isPublicEvidence =
+        /^\/(?:images\/.+\.(?:webp|png|jpe?g|svg)|evidence\/.+\.json)$/i.test(
+          url.pathname,
+        );
+      if (
+        ["/robots.txt", "/sitemap.xml"].includes(url.pathname) ||
+        isPublicEvidence
+      ) {
         assets.add(url.pathname);
         continue;
       }

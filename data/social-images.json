@@ -188,6 +188,20 @@
     "height": 630,
     "type": "image/jpeg"
   },
+  "/insights/white-label-handover-checklist/": {
+    "image": "/images/social/hamid-insights-white-label-handover-checklist-v2.jpg",
+    "alt": "What Should an Agency Website Handover Include?. An open black document folio with ivory papers, a USB drive and an orange key resting beside the files.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg"
+  },
+  "/insights/enquiry-form-failure-states/": {
+    "image": "/images/social/hamid-insights-enquiry-form-failure-states-v2.jpg",
+    "alt": "How Should a Website Form Handle Failed Submissions?. Ivory draft pages kept in a black tray beside an envelope paused by an orange stop bar, with an orange ribbon looping back toward the pages.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg"
+  },
   "/insights/portfolio-search-readiness/": {
     "image": "/images/social/hamid-insights-portfolio-search-readiness-v2.jpg",
     "alt": "What a Real Search-Readiness Audit Proves. The live itshamid.com homepage at 1440 and 390 CSS pixels, with the desktop headline Stand out online and the mobile headline Build. Grow. Automate.",

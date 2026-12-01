@@ -1,5 +1,458 @@
 [
   {
+    "slug": "white-label-handover-checklist",
+    "title": "What Should an Agency Website Handover Include?",
+    "description": "A practical website handover checklist for agencies: source files, account access, configuration, test evidence, asset rights and launch responsibilities.",
+    "category": "Agency delivery",
+    "date": "2026-12-01",
+    "excerpt": "Use a handover checklist that lets your team build, publish and maintain the website after the developer steps away.",
+    "intro": "An agency website handover should include the working source, appropriate account access, deployment instructions, configuration notes, asset permissions, test evidence and named responsibilities. The useful acceptance test is simple: can the receiving team make a small change, publish it and recover the previous release without relying on the original developer’s personal accounts?",
+    "cover": {
+      "alt": "An open black document folio with ivory papers, a USB drive and an orange key resting beside the files.",
+      "caption": "Original AI-assisted editorial illustration: the working files and the access needed to use them. This is not a client handover photograph.",
+      "poster": [],
+      "tone": "capture"
+    },
+    "related": ["web-development"],
+    "relatedReads": [
+      "/blog/business-website-brief/",
+      "/insights/mobile-website-launch-checklist/",
+      "/insights/portfolio-demo-evidence/"
+    ],
+    "cta": {
+      "title": "Plan a handover your team can use.",
+      "text": "Tell me what your agency is building, who will operate it after launch and which accounts you already control. We can discuss the development and handover scope together.",
+      "message": "Hi Hamid, I read your agency website handover checklist. I'd like to discuss development support and a clear handover for an agency project."
+    },
+    "sections": [
+      {
+        "id": "define-the-receiving-team",
+        "heading": "Who needs to be able to operate the website?",
+        "paragraphs": [
+          "Start with the person receiving the work. A designer may need editable assets and a reliable preview. A technical lead needs the repository, build settings and a way to diagnose failures. The business owner may only need publishing access, billing ownership and the correct person to contact. Sending everyone the same folder leaves these different jobs unresolved.",
+          "Write down who approves the release, who can publish, who pays for the services and who handles an enquiry when it arrives. One person can hold several roles, but each role needs a name. In a white-label arrangement, agree how the developer communicates with the agency and whether any direct client contact is permitted.",
+          "My suggested checklist below is a way to scope that conversation. It does not describe a completed client engagement or promise that every project includes every item. The deliverables, access boundaries and any ongoing support need to be agreed for the particular build."
+        ],
+        "links": [
+          {
+            "label": "See how I approach agency development support",
+            "href": "/for-agencies/"
+          }
+        ]
+      },
+      {
+        "id": "handover-inventory",
+        "heading": "What belongs in the handover package?",
+        "paragraphs": [
+          "Use an inventory that pairs each deliverable with something the receiving team can actually check. A document marked complete is less useful than an account invitation that has been accepted and tested. Keep unresolved items visible, with an owner and a next action, rather than burying them in the final message."
+        ],
+        "table": {
+          "headers": [
+            "Item",
+            "What the team receives",
+            "Practical acceptance check"
+          ],
+          "rows": [
+            [
+              "Source",
+              "Repository, release reference and dependency lockfile",
+              "A second authorized person can obtain and build that release."
+            ],
+            [
+              "Accounts",
+              "Agreed access to hosting, domain and relevant services",
+              "Each responsible person can sign in using their own account."
+            ],
+            [
+              "Configuration",
+              "Variable names, environments and provider setup notes",
+              "The receiving team knows where each setting is managed."
+            ],
+            [
+              "Content and assets",
+              "Editable content, original assets and permission notes",
+              "The team can identify what it may edit or reuse."
+            ],
+            [
+              "Quality evidence",
+              "Dated checks, test conditions and known issues",
+              "A reviewer can repeat the important journeys."
+            ],
+            [
+              "Operations",
+              "Publishing, recovery and maintenance responsibilities",
+              "The team can explain how a change reaches production."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "source-and-build",
+        "heading": "Can someone else build the release from the source?",
+        "paragraphs": [
+          "Give the receiving team one clearly identified release: the repository address, branch and commit or release tag. Include the lockfile, the runtime version used for verification and the actual install and build commands. Explain which folder contains the application if the repository has more than one project. These details prevent a working local machine from becoming the only reliable build environment.",
+          "Keep a short map of the files an editor is likely to touch. For this portfolio, article records live in data/insights.json, services have their own records, and image generation has separate preparation scripts. A person changing copy should not have to search through animation code to find it. Record any content workflow that also produces thumbnails, metadata or a sitemap.",
+          "Then have another authorized person reproduce a build from the documented release. Record the date and result, including a failure if one occurs. Dependencies, network access and provider settings can affect the result, so the note should say what was installed and what configuration was available. A successful build is useful evidence, but it does not verify the live domain, a mailbox or every browser."
+        ]
+      },
+      {
+        "id": "access-and-secrets",
+        "heading": "How should account access and secrets be handled?",
+        "paragraphs": [
+          "Decide whether an account stays with the agency, belongs to the end client or needs a transfer. Repository access, hosting access and domain registration are separate decisions. GitHub documents the permissions and acceptance requirements for a repository transfer. A collaborator invitation is not the same as transferring ownership, and the right choice depends on who will maintain the work.",
+          "For a hosting transfer, check the provider’s current rules rather than assuming every connected service moves with the project. Vercel documents both transferred and excluded items, including configuration and domain considerations. After an agreed move, check the production address, deployment connection and third-party integrations from the receiving account.",
+          "Keep configuration names and instructions in the handover notes; keep secret values in an approved private system. Record where credentials are managed and who can rotate or revoke them. OWASP recommends limiting access to those who need it and managing the secret lifecycle. Review temporary developer access after the handover instead of leaving personal accounts as a permanent dependency. Never put passwords, recovery codes or private keys in a public repository or screenshot."
+        ],
+        "links": [
+          {
+            "label": "GitHub: repository transfer requirements",
+            "href": "https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository"
+          },
+          {
+            "label": "Vercel: what a project transfer includes",
+            "href": "https://vercel.com/docs/projects/transferring-projects"
+          },
+          {
+            "label": "OWASP: managing secrets and access",
+            "href": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html"
+          }
+        ]
+      },
+      {
+        "id": "quality-and-open-issues",
+        "heading": "Which checks and known issues should travel with the work?",
+        "paragraphs": [
+          "Attach the checks that matter to the agreed scope. For a lead-generation website, that includes finding a service, reading the page on a narrow screen and completing the contact journey. Record the browser, viewport, environment and date. Keep accessibility observations, broken links and unresolved configuration next to the release they describe.",
+          "Explain the boundary of each result. A test using a simulated form provider can show that the page preserves a draft after an error. It cannot prove that an email reached the recipient. A local crawl can find missing internal links, but it cannot confirm Google has indexed the deployed pages. These distinctions let the agency decide what still needs a live check.",
+          "Give every open issue a specific next action. ‘Contact needs checking’ is too vague. ‘The owner must submit one normal enquiry on the live domain and confirm inbox arrival’ names both the task and the missing evidence. Avoid marking an external account task complete just because the page looks finished."
+        ],
+        "links": [
+          {
+            "label": "Use the mobile website launch checklist",
+            "href": "/insights/mobile-website-launch-checklist/"
+          },
+          {
+            "label": "Review how enquiry forms should handle failures",
+            "href": "/insights/enquiry-form-failure-states/"
+          }
+        ]
+      },
+      {
+        "id": "content-and-permissions",
+        "heading": "What should the agency know about content and asset rights?",
+        "paragraphs": [
+          "List the source and permitted use of photography, fonts, illustrations, video and paid templates. Keep editable originals where the agreed scope includes them. If an asset depends on a paid account, identify who maintains that account and whether a replacement is needed. A file being present in the repository does not by itself establish permission for every future use.",
+          "Preserve the factual labels attached to portfolio examples. Bridal House on this site is a self-directed demo, with its interface and build decisions available to inspect. It is not evidence of a commissioned client relationship or measured commercial result. That distinction should survive when screenshots move into a presentation, an agency portfolio or a handover document.",
+          "Also identify who can approve public reuse of a real client’s name, logo or results. Do not treat development access as permission to publish a case study. Any specific ownership, confidentiality or support terms belong in the agreement between the people involved; this operational checklist does not establish those terms."
+        ],
+        "links": [
+          {
+            "label": "Inspect the clearly labelled Bridal House demo",
+            "href": "/work/bridal-house/"
+          }
+        ]
+      },
+      {
+        "id": "own-site-example",
+        "heading": "What does a useful handover note look like in practice?",
+        "paragraphs": [
+          "Here is an example built from this portfolio’s actual repository structure, reviewed on 1 December 2026. It is an illustration using my own website, not a record of an agency client handover. The application uses Next.js and generates static pages, with separate contact-delivery configuration. Its package scripts include asset preparation, a production build and focused quality checks.",
+          "A receiving developer’s note would identify the portfolio application folder, its committed lockfile and the release reference. It would explain that npm run build prepares images before building pages and then runs the post-build SEO step. It would point to data/insights.json for these articles and to the appropriate source files for contact configuration. It would name npm run typecheck and npm run test:seo as checks, alongside the conditions under which they were run.",
+          "The operating note would separately identify the domain, hosting account, form provider, CAPTCHA settings and destination inbox, without copying secret values. Finally, it would say which checks were local, which were made against production and which require the account owner. That final boundary prevents a future maintainer from mistaking a successful export for proof that every external service is configured."
+        ]
+      },
+      {
+        "id": "accept-the-handover",
+        "heading": "When is the handover ready to accept?",
+        "paragraphs": [
+          "Arrange a short receiving-team walkthrough using a safe preview environment. Ask the maintainer to find a piece of content, change it, run the documented checks and publish a preview. Ask them to identify the previous release and explain the recovery process. Rehearse changes away from production unless a live change has been agreed.",
+          "Record what worked, what remains and who owns each next step. Agree whether future updates are handled by the agency, the business or a separately scoped support arrangement. Handover is ready when the agreed work can be operated by the people receiving it and any exceptions are understood. A polished final presentation helps, but that practical independence is what the package needs to deliver."
+        ],
+        "items": [
+          "The receiving team can access the agreed repository and service accounts.",
+          "The documented release can be built in the stated environment.",
+          "Content, assets, configuration and deployment instructions are findable.",
+          "Important journeys have dated evidence and clearly stated limitations.",
+          "Outstanding account tasks and known issues have named owners.",
+          "Publishing, recovery and any future support responsibilities are agreed."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "GitHub Docs — Transferring a repository",
+        "url": "https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository"
+      },
+      {
+        "title": "Vercel Docs — Transferring a project",
+        "url": "https://vercel.com/docs/projects/transferring-projects"
+      },
+      {
+        "title": "OWASP — Secrets Management Cheat Sheet",
+        "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html"
+      },
+      {
+        "title": "Own-site example — the portfolio’s build and check commands at the reviewed release",
+        "url": "https://github.com/muhammad1hamid/hamidportfolio/blob/0ca565fe0100f667760ce6f0cfcf0f2efea63456/package.json"
+      }
+    ]
+  },
+  {
+    "slug": "enquiry-form-failure-states",
+    "title": "How Should a Website Form Handle Failed Submissions?",
+    "description": "Keep the visitor’s draft, explain uncertain delivery and offer a safe next step. A practical guide with controlled tests from Hamid’s enquiry form.",
+    "category": "Enquiry experience",
+    "date": "2026-12-01",
+    "excerpt": "A failed send should leave the visitor with their message, an honest explanation and a usable next step. Here is how to check that behavior.",
+    "intro": "When an enquiry form fails, keep the visitor’s message, explain what is known and offer a deliberate next step. Show success only after the submission service confirms acceptance. If the response is lost, say delivery is unconfirmed: the enquiry may already have reached the service, so automatically sending it again can create duplicates.",
+    "cover": {
+      "alt": "Ivory draft pages kept in a black tray beside an envelope paused by an orange stop bar, with an orange ribbon looping back toward the pages.",
+      "caption": "Original AI-assisted editorial illustration of preserving a draft and retrying deliberately. It does not represent a delivered email.",
+      "poster": [],
+      "tone": "capture"
+    },
+    "related": ["web-development", "ai-automation"],
+    "relatedReads": [
+      "/insights/measure-whatsapp-enquiries/",
+      "/insights/whatsapp-enquiry-path/",
+      "/blog/website-enquiry-follow-up-workflow/"
+    ],
+    "cta": {
+      "title": "Review the journey after Send.",
+      "text": "Share the page your visitors use and describe what happens when submission fails. We can discuss the form, confirmation states and a practical fallback.",
+      "message": "Hi Hamid, I read your guide to enquiry form failure states. I'd like to review validation, safe confirmation and retry behavior on my website's contact form."
+    },
+    "sections": [
+      {
+        "id": "name-the-state",
+        "heading": "What should visitors see at each stage?",
+        "paragraphs": [
+          "A form needs more than a spinner and a thank-you screen. The visitor should be able to tell whether they need to correct a field, wait for a request, retry a security check or use another contact method. Different failures call for different actions. Keep those states explicit before choosing their visual treatment."
+        ],
+        "table": {
+          "headers": [
+            "State",
+            "What the page should say or do",
+            "What it must not imply"
+          ],
+          "rows": [
+            [
+              "Invalid input",
+              "Identify the field and explain the correction.",
+              "That the enquiry was submitted."
+            ],
+            [
+              "Sending",
+              "Show progress and prevent another concurrent send.",
+              "That a response has already arrived."
+            ],
+            [
+              "Provider accepted",
+              "Confirm the level of acceptance actually observed.",
+              "That the recipient read the message."
+            ],
+            [
+              "Provider rejected",
+              "Keep the draft and offer a relevant next step.",
+              "That a successful lead was recorded."
+            ],
+            [
+              "Response lost",
+              "Explain that acceptance could not be confirmed.",
+              "That the enquiry definitely failed to arrive."
+            ],
+            [
+              "Security check unavailable",
+              "Offer a retry and an alternative contact route.",
+              "That verification succeeded."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "make-corrections-easy",
+        "heading": "How do you help someone correct the form?",
+        "paragraphs": [
+          "Write errors that tell the visitor what to change. ‘Enter an email address I can reply to’ gives a useful action. ‘Invalid submission’ leaves them inspecting the whole page. Preserve the other valid fields, keep the error near its input and move attention to the part that needs work after a submit attempt.",
+          "W3C’s forms guidance recommends clear notifications, a connection between an input and its error message, and useful focus handling. A red outline alone does not explain the problem. Check the experience with a keyboard and assistive technology as well as by looking at the screen. Any summary should help someone reach the relevant field.",
+          "Be proportionate about what you require. For an initial enquiry, the information needed to reply and understand the request is usually more useful than an extensive questionnaire. Keep optional qualification separate from fields that genuinely block a response. Validate on the trusted processing side too; browser validation is a convenience for the visitor, not a complete security boundary."
+        ],
+        "links": [
+          {
+            "label": "W3C: accessible form notifications and corrections",
+            "href": "https://www.w3.org/WAI/tutorials/forms/notifications/"
+          },
+          {
+            "label": "W3C: validating form input",
+            "href": "https://www.w3.org/WAI/tutorials/forms/validation/"
+          }
+        ]
+      },
+      {
+        "id": "lost-response",
+        "heading": "What if the request times out or the connection drops?",
+        "paragraphs": [
+          "The difficult case is a missing response. The browser can lose its connection after the submission service has received the enquiry. A timeout only tells the page that it stopped waiting; it does not prove the service did nothing. Clearing the message or immediately retrying would make a confident decision without enough evidence.",
+          "On this site, the contact component stops waiting after 25 seconds. Its error message explains that acceptance could not be confirmed and that the enquiry may have gone through. The note remains in the form. The visitor can check by email or WhatsApp before choosing whether to submit again. This describes the current implementation, not a recommended timeout for every website.",
+          "Keep the in-flight request guarded so repeated taps do not start parallel submissions. This portfolio also keeps a reference for the current draft across retry attempts. That reference can help identify the request, but it is not proof that the provider deduplicates it. Automatic retries need a real duplicate-handling arrangement at the receiving service. Without that arrangement, let the visitor make an informed choice.",
+          "MDN explains another important distinction: fetch can return a response for an HTTP error instead of rejecting the request. The page must inspect the response status and the provider’s documented response body. A resolved browser promise is not, by itself, a successful enquiry."
+        ],
+        "links": [
+          {
+            "label": "MDN: checking responses and cancelling requests",
+            "href": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch"
+          }
+        ]
+      },
+      {
+        "id": "honest-confirmation",
+        "heading": "What can a success message honestly confirm?",
+        "paragraphs": [
+          "Name the event you actually observed. On this portfolio, the Web3Forms flow requires an HTTP 200 response and a success value of true before showing the accepted state. A response with success set to false, a server error or an unreadable body does not qualify. Other providers may define a different contract, so check their documentation rather than copying this condition blindly.",
+          "Web3Forms documents success, client-error, rate-limit and server-error responses. Its acceptance response is a useful boundary for the page, but the website does not receive proof that Gmail placed the email in the intended inbox or that Hamid read it. The confirmation therefore says the service accepted the enquiry for email delivery and explicitly distinguishes that from inbox arrival.",
+          "Make the same distinction in reporting. An accepted form submission can be counted under the site’s documented submission-event definition. It is not automatically a qualified lead, an appointment or a sale. Those later stages need evidence from the actual business conversation. Test fixtures must never be reported as real enquiries."
+        ],
+        "links": [
+          {
+            "label": "Web3Forms: submission API and response codes",
+            "href": "https://docs.web3forms.com/getting-started/api-reference"
+          },
+          {
+            "label": "Read what a WhatsApp click actually measures",
+            "href": "/insights/measure-whatsapp-enquiries/"
+          }
+        ]
+      },
+      {
+        "id": "controlled-form-checks",
+        "heading": "How did I check these failure states on this site?",
+        "paragraphs": [
+          "On 1 December 2026, I checked the portfolio’s contact implementation with its existing browser test suite. The tests replace provider responses and CAPTCHA interactions with controlled fixtures and use synthetic visitor details. They exercise the page in a browser; they do not send a real enquiry or establish live email delivery.",
+          "The useful evidence is the behavior after each condition. For a rejected request, the tests check that the message and email remain, no accepted-state panel appears and no generate_lead event is recorded. The lost-response check also verifies that the page does not send a second request automatically. The pending-state check verifies that an additional submit attempt produces only one provider request.",
+          "The linked screenshot shows the actual contact page after a simulated rate-limit response at 390 CSS pixels. Its visitor details are synthetic and its security control is explicitly a test fixture. Use it to inspect the error placement and retained draft, not as proof of a production outage. The dated test summary lists the conditions and the limits of the evidence."
+        ],
+        "table": {
+          "headers": ["Controlled condition", "Behavior checked"],
+          "rows": [
+            [
+              "HTTP 200 with success false",
+              "Draft retained; no accepted panel or lead event."
+            ],
+            [
+              "Unreadable response body",
+              "Unconfirmed state; the visitor’s text remains."
+            ],
+            [
+              "HTTP 503 with success true",
+              "Server error cannot produce a success state."
+            ],
+            ["HTTP 429", "Wait-or-contact guidance; no lead event."],
+            ["Lost response", "Uncertainty explained; no automatic resend."],
+            [
+              "Pending request and repeated submit",
+              "One request; no early success event."
+            ],
+            [
+              "Expired or blocked CAPTCHA",
+              "Submission blocked; verification retry remains available."
+            ]
+          ]
+        },
+        "links": [
+          {
+            "label": "View the controlled mobile failure-state screenshot",
+            "href": "/images/insights/enquiry-form-rate-limit-fixture-390.webp"
+          },
+          {
+            "label": "Read the dated controlled-test summary",
+            "href": "/evidence/enquiry-form-checks-2026-12-01.json"
+          }
+        ]
+      },
+      {
+        "id": "captcha-and-rate-limits",
+        "heading": "What if the security check or rate limit blocks the visitor?",
+        "paragraphs": [
+          "A security widget can expire, fail to load or be blocked by a browser extension. Keep that separate from a message sent to the submission service. Show a way to retry verification and keep an alternative contact route visible. Do not label the enquiry delivered merely because a CAPTCHA interaction completed.",
+          "HTTP 429 indicates that requests have been rate limited. MDN notes that a response may include a Retry-After header. Where the provider exposes usable retry information, respect it; otherwise give honest wait-and-retry guidance rather than inventing a countdown. Repeated automatic attempts can make the experience worse.",
+          "Test the page when verification is unavailable as well as when it succeeds. On this portfolio, an expired or blocked check prevents a provider request. The visitor can retry the check. The WhatsApp option remains a separate action, with a review step before opening the prepared message; nothing is silently sent through that route."
+        ],
+        "links": [
+          {
+            "label": "MDN: HTTP 429 and retry guidance",
+            "href": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429"
+          }
+        ]
+      },
+      {
+        "id": "fallback-and-privacy",
+        "heading": "How do you offer a fallback without losing trust?",
+        "paragraphs": [
+          "Offer an alternative people can understand: review the note for WhatsApp, copy it into email or use a published contact address. If the fallback includes their text in an external URL, let them review and choose that action first. Do not redirect a failed form to a messaging app automatically or call opening the app a completed conversation.",
+          "Keeping a draft can simply mean preserving the fields while the page stays open. This contact form holds its draft in the current page state; it does not promise recovery after a reload or browser restart. Persistent storage needs its own privacy decision, retention period and handling for shared devices. A saved draft should not become an unannounced archive of personal information.",
+          "Keep names, email addresses and message text out of analytics events. Record the state or failure category needed to diagnose the journey, with appropriate privacy controls, rather than the visitor’s private note. Then check actual inbox arrival and follow-up separately with the account owner."
+        ],
+        "links": [
+          {
+            "label": "Inspect the live contact journey",
+            "href": "/contact/"
+          },
+          {
+            "label": "Plan what happens after an enquiry arrives",
+            "href": "/blog/website-enquiry-follow-up-workflow/"
+          }
+        ]
+      },
+      {
+        "id": "release-checklist",
+        "heading": "What should you test before publishing a form?",
+        "paragraphs": [
+          "Ask someone to complete the journey on a narrow phone screen and with a keyboard. Then deliberately interrupt it. The best check is whether they can explain what happened, find their message and choose a next step without guessing. Repeat the checks after changing the form, security provider or confirmation logic.",
+          "Controlled browser tests establish page behavior under the specified conditions. Live CAPTCHA operation, provider account configuration, spam filtering and recipient inbox arrival need separate checks on the public release. This guide makes no claim about email delivery rates or additional leads generated by the form."
+        ],
+        "items": [
+          "Submit an incomplete form and reach the correct field from its error message.",
+          "Try a repeated tap while sending; confirm only one request starts.",
+          "Simulate rejection, rate limiting, unreadable content and a lost response.",
+          "Confirm the draft remains and uncertainty is described accurately.",
+          "Test expired or unavailable verification and a deliberate fallback action.",
+          "Check that analytics excludes personal data and does not count fixture responses.",
+          "Make one separately identified live submission and have the recipient confirm arrival."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "W3C WAI — User Notifications in Forms",
+        "url": "https://www.w3.org/WAI/tutorials/forms/notifications/"
+      },
+      {
+        "title": "W3C WAI — Validating Input",
+        "url": "https://www.w3.org/WAI/tutorials/forms/validation/"
+      },
+      {
+        "title": "MDN — Using the Fetch API",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch"
+      },
+      {
+        "title": "Web3Forms — Submission API Reference",
+        "url": "https://docs.web3forms.com/getting-started/api-reference"
+      },
+      {
+        "title": "MDN — HTTP 429 Too Many Requests",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429"
+      },
+      {
+        "title": "Own-site evidence — reviewed contact component",
+        "url": "https://github.com/muhammad1hamid/hamidportfolio/blob/0ca565fe0100f667760ce6f0cfcf0f2efea63456/components/contact/ConversationComposer.tsx"
+      },
+      {
+        "title": "Own-site evidence — controlled contact browser tests",
+        "url": "https://github.com/muhammad1hamid/hamidportfolio/blob/0ca565fe0100f667760ce6f0cfcf0f2efea63456/scripts/qa-conversation.mjs"
+      }
+    ]
+  },
+  {
     "slug": "portfolio-search-readiness",
     "title": "What a Real Search-Readiness Audit Proves",
     "description": "A reproducible audit of itshamid.com compares raw HTML, desktop and mobile headings, sitemap URLs and the evidence needed to confirm indexing.",
@@ -67,7 +520,10 @@
             "label": "Inspect the current portfolio sitemap",
             "href": "/sitemap.xml"
           },
-          { "label": "Read the public crawler rules", "href": "/robots.txt" }
+          {
+            "label": "Read the public crawler rules",
+            "href": "/robots.txt"
+          }
         ]
       },
       {
@@ -770,7 +1226,10 @@
             "label": "Try the handover case in the enquiry demo",
             "href": "/demos/enquiry-assistant/"
           },
-          { "label": "Explore when to use an AI agent", "href": "/ai-agents/" }
+          {
+            "label": "Explore when to use an AI agent",
+            "href": "/ai-agents/"
+          }
         ]
       },
       {

@@ -65,8 +65,14 @@ The article has the live audit observations, editorial standards, Growth Engine 
 
 ### What does an agency need back from a developer?
 
-**Proposed route** `/insights/white-label-handover-checklist/` · **Audience** studio delivery leads · **Pillar** Web Experiences · **Status** draft
+**Canonical route** `/insights/white-label-handover-checklist/` · **Audience** studio delivery leads · **Pillar** Web Experiences · **Status** implemented 1 December 2026; source/code checked; separate human approval not recorded
 
 Answer which files, decisions and verification results let a studio operate the work after handover. Start with who owns the design, communications and deployment accounts. Use the prepared agency workflow and an owned demo to show an example handover for an approved design. Include a compact checklist for repository access, test steps, asset rights, credential transfer through a private channel, launch ownership and known issues. Document what varies by the written scope. An owned demo can illustrate the checklist. Real client evidence depends on the rights holder’s written approval.
 
-Link to the Agency page, mobile release checklist and one verified demo walkthrough. Use an original crop of the demo plus a separately labeled example checklist. Hamid checks the actual file list, wording and rights before release. Use the agency enquiry action. Review after using the checklist on an approved project.
+The complete article uses the portfolio's own repository as an operational example, a receiving-team checklist, the Agency page, mobile checklist and a labelled Bridal House demo link. Its original folio-and-key cover is explicitly an AI-assisted editorial illustration. Official GitHub, Vercel and OWASP references support the platform guidance. No client handover or human sign-off is invented. See the [1 December article record](articles-2026-12-01.md) for evidence, artwork and validation. Review after a provider change or use on a separately approved project.
+
+### How should a website form handle failed submissions?
+
+**Canonical route** `/insights/enquiry-form-failure-states/` · **Audience** business owners and agency leads · **Pillar** Web Experiences / enquiry automation · **Status** implemented 1 December 2026; source/code checked; separate human approval not recorded
+
+The complete article covers field corrections, pending requests, provider rejection, lost responses, CAPTCHA, rate limits, deliberate fallbacks and truthful confirmation. Its own-site evidence includes 15 passing controlled browser checks, an actual mobile screenshot using synthetic fields and a dated public evidence summary. It distinguishes these fixtures from live provider configuration, inbox delivery and business outcomes. Official W3C WAI, MDN and Web3Forms sources are linked. The original cover is labelled editorial illustration. Review when contact logic or provider behavior changes. See the [article record](articles-2026-12-01.md).

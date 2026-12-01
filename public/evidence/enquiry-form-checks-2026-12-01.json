@@ -1,0 +1,119 @@
+{
+  "title": "Controlled enquiry-form behavior checks",
+  "checkedOn": "2026-12-01",
+  "site": "https://itshamid.com/",
+  "reviewedSourceRevision": "0ca565fe0100f667760ce6f0cfcf0f2efea63456",
+  "environment": "Local production export in Chromium; provider and CAPTCHA responses replaced by test fixtures.",
+  "limitation": "Synthetic visitor fields and simulated responses only. No real enquiry was sent. These results do not verify live CAPTCHA, provider account configuration, recipient inbox arrival, delivery rates or business outcomes.",
+  "command": "npm run test:contact",
+  "checksPassed": 15,
+  "checksFailed": 0,
+  "sourceFiles": [
+    {
+      "file": "components/contact/ConversationComposer.tsx",
+      "sha256": "1d4b14d27e2a0835d4659261740a94c3d01ce97d7609bba5efcd0ab508cb3486"
+    },
+    {
+      "file": "scripts/qa-conversation.mjs",
+      "sha256": "c0180b11eb4c6b7e1197d0c146051002b6533cad0eee51694b9f613a11fa1143"
+    }
+  ],
+  "articleConditions": [
+    {
+      "condition": "HTTP 200, success false",
+      "observed": "Draft retained; no accepted panel or generate_lead event."
+    },
+    {
+      "condition": "HTTP 200, unreadable body",
+      "observed": "Unconfirmed response; draft retained; no generate_lead event."
+    },
+    {
+      "condition": "HTTP 503, success true",
+      "observed": "No accepted panel; draft retained; no generate_lead event."
+    },
+    {
+      "condition": "HTTP 429",
+      "observed": "Rate-limit guidance shown; draft retained; no generate_lead event."
+    },
+    {
+      "condition": "Lost response",
+      "observed": "Uncertainty warning; one provider attempt; draft retained; no generate_lead event."
+    },
+    {
+      "condition": "Repeated submit during pending request",
+      "observed": "One request; no early lead event; one event after simulated acceptance."
+    },
+    {
+      "condition": "Expired or blocked CAPTCHA",
+      "observed": "No provider request; verification retry available."
+    }
+  ],
+  "screenshot": {
+    "image": "/images/insights/enquiry-form-rate-limit-fixture-390.webp",
+    "width": 390,
+    "height": 900,
+    "condition": "Simulated HTTP 429 at a 390 CSS pixel viewport; QA Visitor and replies@visitor.test are synthetic; verification button is a test-only fixture."
+  },
+  "checks": [
+    {
+      "name": "Four canonical choices, guarded input validation and the separate agency rule",
+      "passed": true
+    },
+    {
+      "name": "Final locked layout at thirteen widths, four chips, three contact tiles and three process steps",
+      "passed": true
+    },
+    {
+      "name": "FAQ keyboard controls, reduced motion, 200% reflow and short mobile viewport",
+      "passed": true
+    },
+    {
+      "name": "Only public identifiers cross the export boundary; CAPTCHA loads on interaction",
+      "passed": true
+    },
+    {
+      "name": "Required fields, error focus, native radio keyboard selection and concise fields",
+      "passed": true
+    },
+    {
+      "name": "All category changes keep written values and safe incoming service context",
+      "passed": true
+    },
+    {
+      "name": "Pending submission prevents duplicates; success and one safe GA4 lead require provider acceptance",
+      "passed": true
+    },
+    {
+      "name": "False success, malformed responses, errors and rate limiting preserve the draft and never count a lead",
+      "passed": true
+    },
+    {
+      "name": "Lost response warns of uncertainty without automatic retries or clearing text",
+      "passed": true
+    },
+    {
+      "name": "Expired or blocked CAPTCHA and a filled honeypot prevent provider requests; retry recovers",
+      "passed": true
+    },
+    {
+      "name": "Unconfigured composer offers an explicit review-to-WhatsApp flow and sends no email",
+      "passed": true
+    },
+    {
+      "name": "Long values and compact touch targets remain usable at mobile and tablet sizes",
+      "passed": true
+    },
+    {
+      "name": "Planner review and legacy server delivery remain explicit and keep revised notes",
+      "passed": true
+    },
+    {
+      "name": "Existing agency form still requires the company and uses the protected legacy endpoint",
+      "passed": true
+    },
+    {
+      "name": "No JavaScript keeps direct contact available and prevents a broken submission",
+      "passed": true
+    }
+  ]
+}
