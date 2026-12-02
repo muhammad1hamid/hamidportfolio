@@ -289,8 +289,17 @@ try {
         for (const route of ["/", "/about/"]) {
           await page.goto(base + route);
           assert.equal(await page.locator("main h1").count(), 1);
-          const portrait = page.locator(`img[src="${design.portrait.image}"]`);
+          const portrait =
+            route === "/"
+              ? page.locator("[data-human-portrait]")
+              : page.locator(`img[src="${design.portrait.image}"]`);
           assert.equal(await portrait.count(), 1);
+          assert.equal(
+            await portrait.getAttribute("src"),
+            route === "/"
+              ? "/images/hamid-hero-warm.webp"
+              : design.portrait.image,
+          );
           assert.equal(await portrait.getAttribute("alt"), design.portrait.alt);
           assert.equal(
             await page.locator('link[rel="icon"]').getAttribute("href"),

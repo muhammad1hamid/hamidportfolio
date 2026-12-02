@@ -15,20 +15,40 @@ export function startScrollExperience() {
   gsap.ticker.add(tick);
   // Read positions together before writing styles. One native observer handles
   // one-time reveals; ScrollTrigger is reserved for scroll-linked effects.
-  const pending = gsap.utils.toArray<HTMLElement>("[data-reveal]").filter(element => element.getBoundingClientRect().top >= innerHeight);
+  const pending = gsap.utils
+    .toArray<HTMLElement>("[data-reveal]")
+    .filter((element) => element.getBoundingClientRect().top >= innerHeight);
   const revealTweens: gsap.core.Tween[] = [];
   let disposed = false;
-  const revealObserver = new IntersectionObserver(entries => {
-    if (disposed) return;
-    for (const entry of entries) {
-      if (!entry.isIntersecting) continue;
-      revealObserver.unobserve(entry.target);
-      revealTweens.push(gsap.to(entry.target, { y: 0, autoAlpha: 1, duration: 0.65, ease: "power3.out" }));
-    }
-  }, { rootMargin: "0px 0px -6% 0px" });
+  const revealObserver = new IntersectionObserver(
+    (entries) => {
+      if (disposed) return;
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        revealObserver.unobserve(entry.target);
+        const delay = Math.min(
+          0.24,
+          Math.max(
+            0,
+            Number(entry.target.getAttribute("data-reveal-delay")) || 0,
+          ),
+        );
+        revealTweens.push(
+          gsap.to(entry.target, {
+            y: 0,
+            autoAlpha: 1,
+            duration: 0.65,
+            delay,
+            ease: "power3.out",
+          }),
+        );
+      }
+    },
+    { rootMargin: "0px 0px -6% 0px" },
+  );
   const context = gsap.context(() => {
     gsap.set(pending, { y: 24, autoAlpha: 0 });
-    pending.forEach(element => revealObserver.observe(element));
+    pending.forEach((element) => revealObserver.observe(element));
     gsap.utils.toArray<HTMLElement>(".story-line").forEach((element) => {
       gsap.fromTo(
         element,
@@ -49,7 +69,7 @@ export function startScrollExperience() {
   return () => {
     disposed = true;
     revealObserver.disconnect();
-    revealTweens.forEach(tween => tween.kill());
+    revealTweens.forEach((tween) => tween.kill());
     clearTimeout(refresh);
     context.revert();
     lenis.destroy();
