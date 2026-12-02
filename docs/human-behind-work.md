@@ -64,4 +64,8 @@ The current development server requires the existing Webpack mode because the re
 
 ## Release verification
 
-Publish the checked commit through the existing repository connection, then verify the public `/#about` composition, its existing photo and project image, direct destination links and the unchanged canonical/sitemap. Live verification results are kept with the local release evidence.
+Implementation commit `7c1154571cb28e907b90ad9d8e781ed40dd723d2` was pushed to `main`, and the connected Vercel deployment reported success. The public homepage returned HTTP 200 with the new section and its illustrative-data labels in its initial HTML. The public sitemap still lists 49 canonical pages.
+
+The full section suite then passed **18/18 against https://itshamid.com/**, including all eleven screen widths, real destination navigation, keyboard operation, automated accessibility checks, JavaScript-disabled reading, reduced motion and normal desktop reveals. No browser runtime errors were recorded. The actual public portrait file returned HTTP 200 and the same SHA-256 listed above, confirming that the original image bytes are unchanged on the deployed site.
+
+Public-site screenshots and raw results are retained in `qa-output/human-behind-work/live/`, with the separate initial-HTML/image/sitemap record in `qa-output/human-behind-work/live-assets.json`.
