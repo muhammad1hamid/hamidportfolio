@@ -69,3 +69,9 @@ Implementation commit `7c1154571cb28e907b90ad9d8e781ed40dd723d2` was pushed to `
 The full section suite then passed **18/18 against https://itshamid.com/**, including all eleven screen widths, real destination navigation, keyboard operation, automated accessibility checks, JavaScript-disabled reading, reduced motion and normal desktop reveals. No browser runtime errors were recorded. The actual public portrait file returned HTTP 200 and the same SHA-256 listed above, confirming that the original image bytes are unchanged on the deployed site.
 
 Public-site screenshots and raw results are retained in `qa-output/human-behind-work/live/`, with the separate initial-HTML/image/sitemap record in `qa-output/human-behind-work/live-assets.json`.
+
+## Note placement follow-up — 2 December 2026
+
+The owner reported that the wireframe note was hidden behind the analytics card at a 1083px laptop width, and requested a better position for the Plan annotation. The wireframe now sits higher on the left and in the foreground so its entire sketch can be read. The Plan list is inset within the composition and has clear vertical space above the project preview. The original photograph, text, colors and card content are preserved.
+
+The section tests now include 1001px and the reported 1083px width. They explicitly verify space between the wireframe and analytics card, an inset Plan annotation and a clear gap above the project card, in addition to the existing facial-clearance and accessibility checks. The production build passed, and the expanded checks passed 20/20 against both development and production rendering. Mobile/tablet geometry at 390 and 768px was compared directly with the prior layout and remained unchanged. Follow-up evidence is stored in `qa-output/human-note-fix/`.

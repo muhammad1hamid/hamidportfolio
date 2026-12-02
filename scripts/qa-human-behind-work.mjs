@@ -125,7 +125,7 @@ try {
   );
 
   for (const width of [
-    320, 360, 375, 390, 414, 430, 768, 1024, 1280, 1440, 1920,
+    320, 360, 375, 390, 414, 430, 768, 1001, 1024, 1083, 1280, 1440, 1920,
   ]) {
     await check(
       `Responsive composition and readable, unobscured content at ${width}px`,
@@ -178,6 +178,12 @@ try {
             foregroundCoversFeatures: foreground.some((el) =>
               intersects(box(el)),
             ),
+            notes: {
+              wireframe: box(node.querySelector("[data-human-wireframe]")),
+              analytics: box(node.querySelector('figure[role="img"]')),
+              plan: box(node.querySelector("[data-human-plan]")),
+              project: box(node.querySelector('a[href="/work/bridal-house/"]')),
+            },
             links: [...node.querySelectorAll("a")].map((el) => ({
               href: el.getAttribute("href"),
               ...box(el),
@@ -200,18 +206,31 @@ try {
             layout.height < (width <= 480 ? 950 : 1150),
             "Excessive mobile scroll length",
           );
-        } else
+        } else {
           assert.ok(
             layout.copy.right <= layout.collage.x + 1,
             "Desktop columns overlap",
           );
+          assert.ok(
+            layout.notes.wireframe.bottom + 10 <= layout.notes.analytics.y,
+            "Wireframe note is covered by the analytics card",
+          );
+          assert.ok(
+            layout.notes.plan.right <= layout.collage.right - 6,
+            "Plan annotation extends beyond the composition",
+          );
+          assert.ok(
+            layout.notes.plan.bottom + 12 <= layout.notes.project.y,
+            "Plan annotation overlaps the project card",
+          );
+        }
         for (const link of layout.links)
           assert.ok(
             link.height >= 44 && link.width >= 44,
             "Small touch target",
           );
         report.layouts.push(layout);
-        if ([320, 390, 768, 1024, 1440, 1920].includes(width))
+        if ([320, 390, 768, 1001, 1024, 1083, 1440, 1920].includes(width))
           await section.screenshot({
             path: `${output}/final-${width}.png`,
             style:

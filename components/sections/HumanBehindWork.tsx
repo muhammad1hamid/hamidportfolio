@@ -11,7 +11,12 @@ const featuredProject = projects.find(
 
 function WireframeNote() {
   return (
-    <div className={styles.wireframe} aria-hidden="true" data-reveal>
+    <div
+      className={styles.wireframe}
+      aria-hidden="true"
+      data-reveal
+      data-human-wireframe
+    >
       <span>First, the idea.</span>
       <svg viewBox="0 0 190 152" fill="none">
         <g stroke="currentColor" strokeWidth="1.1" strokeLinecap="round">
@@ -185,6 +190,7 @@ export function HumanBehindWork() {
 
           <div
             className={styles.plan}
+            data-human-plan
             aria-hidden="true"
             data-reveal
             data-reveal-delay="0.16"
