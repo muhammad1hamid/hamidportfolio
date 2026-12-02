@@ -16,6 +16,7 @@
   --content-width: 1280px;
   --bg: #101112;
   --panel: #191b1d;
+  --contact-surface: #dedfd4;
   --line: #343739;
   --text: #f0f0ec;
   --muted: #a6aaa9;
@@ -790,7 +791,7 @@ summary:focus-visible {
 
 /* Contact is the loud final beat in a mostly quiet page. */
 .contact-section {
-  background: #dedfd4;
+  background: var(--contact-surface);
   color: #171913;
   padding: 55px 0 32px;
 }

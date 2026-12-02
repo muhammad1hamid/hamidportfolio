@@ -109,14 +109,17 @@ async function geometry(faq) {
     };
   });
 }
-function verify(layout) {
+function verify(layout, context) {
   assert.equal(layout.overflow, false, "Page overflow");
   assert.ok(
     Math.abs(layout.section.x) <= 1 &&
       Math.abs(layout.section.width - layout.viewport) <= 1,
     "FAQ is not full width",
   );
-  assert.equal(layout.background, "rgb(250, 245, 236)");
+  assert.equal(
+    layout.background,
+    context === "home" ? "rgb(222, 223, 212)" : "rgb(250, 245, 236)",
+  );
   assert.match(layout.headingFont, /Manrope/);
   assert.match(layout.serifFont, /Instrument Serif/);
   assert.ok(
@@ -237,7 +240,7 @@ try {
               undefined,
               { timeout: 3000 },
             );
-            verify(await geometry(faq));
+            verify(await geometry(faq), route.context);
             assert.equal(
               await faq.locator('button[aria-expanded="true"]').count(),
               1,
@@ -385,7 +388,7 @@ try {
               undefined,
               { timeout: 3000 },
             );
-            verify(await geometry(faq));
+            verify(await geometry(faq), route.context);
           }
         } finally {
           await ctx.close();

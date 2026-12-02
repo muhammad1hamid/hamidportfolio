@@ -1,5 +1,5 @@
 .section {
-  --faq-ivory: #faf5ec;
+  --faq-surface: #faf5ec;
   --faq-charcoal: #171819;
   --faq-ink: #1b1c1d;
   --faq-orange: #ff741f;
@@ -12,8 +12,14 @@
   isolation: isolate;
   margin-top: 40px;
   color: var(--faq-ink);
-  background: var(--faq-ivory);
+  background: var(--faq-surface);
   color-scheme: light;
+}
+
+.section[data-editorial-faq="home"] {
+  --faq-surface: var(--contact-surface);
+  /* Keep small active numerals readable on the matched surface. */
+  --faq-active: #ae3608;
 }
 
 .darkPanel {
@@ -296,6 +302,35 @@
   .trigger:not(:disabled):hover .number,
   .trigger:not(:disabled):hover .control {
     color: var(--faq-active);
+  }
+}
+
+@media (min-width: 1001px) {
+  .section[data-editorial-faq="home"] .inner {
+    min-height: 0;
+    padding-block: clamp(48px, 4.5vw, 68px) 56px;
+  }
+
+  .section[data-editorial-faq="home"] .heading {
+    margin-top: 32px;
+  }
+
+  .section[data-editorial-faq="home"] .intro .subtitle {
+    margin-top: 26px;
+  }
+
+  .section[data-editorial-faq="home"] .trigger {
+    min-height: 90px;
+    padding-block: 21px;
+  }
+
+  .section[data-editorial-faq="home"] .item:first-child .trigger {
+    min-height: 72px;
+    padding-block: 8px 17px;
+  }
+
+  .section[data-editorial-faq="home"] .panel .answer {
+    padding-bottom: 23px;
   }
 }
 
