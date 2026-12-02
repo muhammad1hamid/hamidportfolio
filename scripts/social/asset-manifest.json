@@ -2133,6 +2133,124 @@
       ]
     },
     {
+      "path": "/insights/ai-search-service-page-checklist/",
+      "kind": "editorial",
+      "headline": [
+        "AI Search Visibility: A Service-Page Checklist"
+      ],
+      "label": "HAMID Insights",
+      "line": "AI search",
+      "source": "/images/insights/ai-search-service-page-checklist.webp",
+      "alt": "AI Search Visibility: A Service-Page Checklist. A magnifying glass in front of an ivory card in a slim graphite frame, with two supporting cards and a small orange tab.",
+      "image": "/images/social/hamid-insights-ai-search-service-page-checklist-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 83121,
+      "sha256": "f71496e93047107eb2fda3a9fe5d0178117dd1b471e31f195f3928ec2026ffc3",
+      "textFrames": [
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "HAMID Insights",
+          "x": 66,
+          "y": 151,
+          "width": 118,
+          "height": 17,
+          "size": 17
+        },
+        {
+          "text": "AI Search Visibility: A Service-Page Checklist",
+          "x": 62,
+          "y": 220,
+          "width": 522,
+          "height": 209,
+          "size": 60
+        },
+        {
+          "text": "AI search",
+          "x": 66,
+          "y": 509,
+          "width": 75,
+          "height": 13,
+          "size": 18
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
+      "path": "/insights/ai-agent-permissions-checklist/",
+      "kind": "editorial",
+      "headline": [
+        "Before an AI Agent Acts: A Permissions Checklist"
+      ],
+      "label": "HAMID Insights",
+      "line": "AI automation",
+      "source": "/images/insights/ai-agent-permissions-checklist.webp",
+      "alt": "Before an AI Agent Acts: A Permissions Checklist. A graphite control console with an orange lever under a smoked safety cover and a mechanical gate beside three ivory tiles.",
+      "image": "/images/social/hamid-insights-ai-agent-permissions-checklist-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 82968,
+      "sha256": "836f43400d4cd1f09460484e10638d5647a23b1767cc00ae206cf28687250788",
+      "textFrames": [
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "HAMID Insights",
+          "x": 66,
+          "y": 151,
+          "width": 118,
+          "height": 17,
+          "size": 17
+        },
+        {
+          "text": "Before an AI Agent Acts: A Permissions Checklist",
+          "x": 62,
+          "y": 220,
+          "width": 527,
+          "height": 204,
+          "size": 58
+        },
+        {
+          "text": "AI automation",
+          "x": 66,
+          "y": 509,
+          "width": 116,
+          "height": 13,
+          "size": 18
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
       "path": "/insights/white-label-handover-checklist/",
       "kind": "editorial",
       "headline": [

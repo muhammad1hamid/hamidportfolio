@@ -47,6 +47,18 @@ Copy these fields into the editorial ticket. Keep one reader question per articl
 
 ## Draft briefs for the next evidence pieces
 
+### Current AI-search service-page review
+
+**Canonical route** `/insights/ai-search-service-page-checklist/` · **Audience** service business owners · **Pillar** Growth Engine · **Prepared** 2 December 2026
+
+This distinct article addresses the substance of one service page: buyer questions, scope, evidence and the next step. It responds to Google's 1 December 2026 Search Central update and links current optimization, inclusion-control and reporting documentation. Its original contribution is a dated answer map of the portfolio's existing web-development record, with a pinned source revision and file hash. It does not repeat the crawlability audit or claim a page rewrite, verified search-property setting, index status or AI citation. Three related reads cover readiness, demo interpretation and contact measurement. See [the editorial and release record](articles-2026-12-02.md).
+
+### Business AI-agent permissions before account connection
+
+**Canonical route** `/insights/ai-agent-permissions-checklist/` · **Audience** business owners and operations leads · **Pillar** Smart Systems · **Prepared** 2 December 2026
+
+This article addresses permissions and operating boundaries after the reader has considered whether an agent is appropriate. It complements the existing agent/chatbot/workflow comparison and first-workflow guide. It includes a permission ladder, approval and recovery decisions, OWASP 2026 references and an original synthetic enquiry-drafting record. The public download is explicitly a planning aid, not executable enforcement, a tested live agent or security certification. No customer information, connected account or client outcome is invented. See [the editorial and release record](articles-2026-12-02.md).
+
 ### What actually slowed the portfolio on mobile?
 
 **Proposed route** `/insights/mobile-performance-audit/` · **Audience** founders and front-end leads · **Pillar** Growth Engine · **Status** evidence review

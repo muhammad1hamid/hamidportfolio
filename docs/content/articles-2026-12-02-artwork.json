@@ -1,0 +1,18 @@
+{
+  "prepared": "2026-12-02",
+  "mode": "Built-in image generation; originals inspected before encoding",
+  "assets": [
+    {
+      "slug": "ai-search-service-page-checklist",
+      "prompt": "Create a landscape 16:9 editorial cover image for HAMID, a premium charcoal-black developer portfolio. Concept: make a business service answer easy to inspect and trust. Photorealistic studio still life, three-quarter overhead view of a single large unprinted ivory index card sitting upright in a precise slim dark graphite metal frame. A real polished magnifying glass rests diagonally across the foreground of the card, showing natural lens refraction. Two smaller ivory evidence cards are neatly aligned behind it, with one small warm orange tab. No letters, words, numbers, logos or fake website UI anywhere. Dark matte charcoal desk and seamless charcoal background, softly lit ivory surfaces, restrained warm orange edge light and believable tactile paper and brushed-metal texture. Strong simple silhouette readable at thumbnail size, designer-made premium editorial photograph feel, controlled cinematic contrast, subtle shadows, generous breathing space, composition centered with all important objects in the middle 75% for responsive cropping. No people, robots, neon, glow halos, floating objects, charts, stock watermarks or decorative confetti. Deliver a polished original concept illustration, realistic product photography aesthetic, landscape 16:9.",
+      "original": "exec-5e8cb044-c3bb-4df9-9ba6-745e07c0dbb4.png",
+      "final": "public/images/insights/ai-search-service-page-checklist.webp"
+    },
+    {
+      "slug": "ai-agent-permissions-checklist",
+      "prompt": "Generate a premium original editorial cover for an article about controlling an AI agent's permissions before it can act. Landscape 16:9, realistic industrial product photography, no writing. One small beautiful matte graphite control console sits on a dark charcoal tabletop at a three-quarter angle. On its top surface: a single warm-orange lever switch recessed under a raised clear smoked safety cover, and a precise mechanical silver sliding gate beside three small aligned ivory data tiles. The physical gate separates the tiles from an empty output tray, making deliberate permission and constrained action immediately readable. A subtle restrained cyan indicator pin is permitted, no glowing halo. Calm architectural simplicity, tactile brushed aluminum and graphite, realistic hinges and screws, sophisticated softbox reflections on the safety cover, soft warm orange rim light, balanced dark and ivory contrast, believable shadows. The console and tiles centered in the middle 75% of the image, enough negative space around the objects for an elegant editorial cover. No words, letters, numbers, logos, brands, dashboards, robot heads, humanoids, padlocks, keys, chains, cyberpunk, fantasy beams or stock-watermark styling. Aim for a designer-directed studio photograph of a real engineered object, refined and confident, not a generic AI illustration.",
+      "original": "exec-d293a131-ccb8-47a0-ac4c-e7af3f57e705.png",
+      "final": "public/images/insights/ai-agent-permissions-checklist.webp"
+    }
+  ]
+}

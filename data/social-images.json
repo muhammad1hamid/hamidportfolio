@@ -188,6 +188,20 @@
     "height": 630,
     "type": "image/jpeg"
   },
+  "/insights/ai-search-service-page-checklist/": {
+    "image": "/images/social/hamid-insights-ai-search-service-page-checklist-v2.jpg",
+    "alt": "AI Search Visibility: A Service-Page Checklist. A magnifying glass in front of an ivory card in a slim graphite frame, with two supporting cards and a small orange tab.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg"
+  },
+  "/insights/ai-agent-permissions-checklist/": {
+    "image": "/images/social/hamid-insights-ai-agent-permissions-checklist-v2.jpg",
+    "alt": "Before an AI Agent Acts: A Permissions Checklist. A graphite control console with an orange lever under a smoked safety cover and a mechanical gate beside three ivory tiles.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg"
+  },
   "/insights/white-label-handover-checklist/": {
     "image": "/images/social/hamid-insights-white-label-handover-checklist-v2.jpg",
     "alt": "What Should an Agency Website Handover Include?. An open black document folio with ivory papers, a USB drive and an orange key resting beside the files.",

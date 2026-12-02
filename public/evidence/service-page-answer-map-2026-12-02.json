@@ -1,0 +1,97 @@
+{
+  "title": "HAMID website service: a dated buyer-answer map",
+  "prepared": "2026-12-02",
+  "article": "https://itshamid.com/insights/ai-search-service-page-checklist/",
+  "classification": "Owned repository content review with a proposed editorial question map",
+  "source": {
+    "revision": "ddecd52cf9a3df0d63a879b6b54430a4ae74a36b",
+    "file": "data/services.json",
+    "url": "https://github.com/muhammad1hamid/hamidportfolio/blob/ddecd52cf9a3df0d63a879b6b54430a4ae74a36b/data/services.json",
+    "fileSha256": "e217fac82e2068d9a91edabacc8e14a578da94c0d25b7f9f4e161e4bbc476908",
+    "publicPage": "https://itshamid.com/web-development/",
+    "record": {
+      "slug": "web-development",
+      "name": "Web development",
+      "title": "Web Development in Pakistan for Businesses — Hamid",
+      "description": "Work directly with Hamid on a business website with clear content, responsive design and useful enquiries. Explore real portfolio sites and discuss your scope.",
+      "intro": "I build business websites that explain what you offer and give visitors a clear next step. Projects bring content, visual direction and practical functionality together, with attention to mobile screens and the everyday work behind the site.",
+      "problem": "A good-looking homepage is only part of the job. Visitors also need to understand the service, trust the information and find a way to enquire. The site needs an agreed content structure, reliable contact paths and a plan for updates after launch.",
+      "audience": "Independent businesses, creative professionals and agencies looking for a technical partner. I work from Pakistan with remote clients; project discussions can include businesses in Islamabad, Rawalpindi and other markets without requiring an office visit.",
+      "features": [
+        "A page structure built around your actual offer",
+        "Responsive layouts with practical mobile navigation",
+        "Portfolio, collection or service content as appropriate",
+        "Enquiry paths, page metadata and launch checks"
+      ],
+      "flow": [
+        "Agree on the audience, page list, content and project scope.",
+        "Develop a visual direction and representative page layouts.",
+        "Build the site and connect the agreed forms or contact routes.",
+        "Review accessibility, mobile use and deployment before handover."
+      ],
+      "example": "The portfolio includes bridal, jewellery, photography, creative and service websites. Open their live demos and desktop/mobile previews to assess the visual direction and enquiry journeys. Detailed overviews cover visible features without claiming unverified conversion results.",
+      "integration": "The framework and hosting are selected for the site's needs. This portfolio uses Next.js and static rendering; a client project may require a different setup. Payments, ecommerce and editable content are scoped separately when needed.",
+      "faqs": [
+        {
+          "q": "How much does a business website cost?",
+          "a": "The page count, content, visual complexity, editing needs and integrations determine the quote. Share an outline or references for a scoped proposal rather than a guessed price."
+        },
+        {
+          "q": "How long does development take?",
+          "a": "A schedule follows discovery and depends on content readiness, functionality and review rounds. A fixed delivery promise is not made before the scope is agreed."
+        },
+        {
+          "q": "Can you work with an agency?",
+          "a": "Yes. I work directly with businesses and alongside agencies needing a technical partner. Responsibilities and communication are agreed for each project."
+        }
+      ],
+      "related": [
+        "landing-page-development",
+        "website-chatbot",
+        "business-dashboards",
+        "growth"
+      ],
+      "pillar": "web-experiences",
+      "displayName": "Signature Websites",
+      "descriptor": "Custom website design and development"
+    }
+  },
+  "editorialMap": [
+    {
+      "buyerQuestion": "What work is offered?",
+      "sourceFields": ["intro", "features"],
+      "interpretation": "Business websites with responsive pages, content structure, enquiry paths, metadata and launch checks."
+    },
+    {
+      "buyerQuestion": "What happens during the project?",
+      "sourceFields": ["flow"],
+      "interpretation": "Agree audience and scope, develop a direction, build and connect agreed contact routes, then review and hand over."
+    },
+    {
+      "buyerQuestion": "What is scoped separately?",
+      "sourceFields": ["integration"],
+      "interpretation": "Payments, ecommerce and editable content are scoped separately when needed; framework and hosting depend on the project."
+    },
+    {
+      "buyerQuestion": "What do the examples demonstrate?",
+      "sourceFields": ["example"],
+      "interpretation": "Visible visual direction and enquiry journeys; no unverified conversion result."
+    },
+    {
+      "buyerQuestion": "What determines price and timing?",
+      "sourceFields": ["faqs"],
+      "interpretation": "Actual scope, content readiness, functionality and reviews; no fixed quote or delivery promise before scope is agreed."
+    }
+  ],
+  "proposedBriefingQuestions": [
+    "Who should the website help, and what should they do next?",
+    "Which pages and practical functionality are required?",
+    "Is there an existing site, and who can provide its content and access?",
+    "Which integrations and editing needs must be scoped?"
+  ],
+  "limits": [
+    "No service-page rewrite or new intake system is claimed by this review.",
+    "No search-property account settings, indexed status, ranking, AI citation, traffic change or lead outcome was verified.",
+    "The proposed questions and interpretations are editorial work, not measured visitor research or a client case study."
+  ]
+}
