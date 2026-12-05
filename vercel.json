@@ -21,7 +21,7 @@
   ],
   "headers": [
     {
-      "source": "/labs/automation-architect/studio/:path*",
+      "source": "/labs/automation-architect/studio(.*)",
       "headers": [
         {
           "key": "X-Robots-Tag",
