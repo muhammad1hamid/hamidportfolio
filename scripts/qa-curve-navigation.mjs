@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { mkdir, writeFile } from "node:fs/promises";
 import { chromium } from "playwright-core";
+import { projects, storyProjects } from "./lib/project-inventory.mjs";
 const base = process.env.QA_BASE_URL || "http://127.0.0.1:3000";
 const output = process.env.QA_CURVE_OUTPUT || "qa-output/curve-3";
 await mkdir(output, { recursive: true });
@@ -103,12 +104,12 @@ try {
   await page.getByRole("button", { name: "List view", exact: true }).click();
   await state("FALLBACK");
   assert.equal(await page.locator("html[data-curve-immersive]").count(), 0);
-  assert.equal(await page.locator(".project-entry").count(), 18);
+  assert.equal(await page.locator(".project-entry").count(), projects.length);
   assert.equal(await page.locator("footer.footer").count(), 0);
   const urls = await page
     .locator(".project-entry .project-overview-link")
     .evaluateAll((links) => links.map((link) => link.getAttribute("href")));
-  assert.equal(new Set(urls).size, 6);
+  assert.equal(new Set(urls).size, storyProjects.length);
   for (const url of new Set(urls))
     assert.equal((await page.request.get(base + url)).status(), 200, url);
   await page.evaluate(() => scrollTo({ top: 500, behavior: "instant" }));
@@ -125,7 +126,7 @@ try {
   await page.evaluate(() => scrollTo({ top: 500, behavior: "instant" }));
   assert.ok(await page.evaluate(() => scrollY > 100));
   checks.push(
-    "List view preserves 18 HTML projects and six real detail destinations; route cleanup restores homepage footer and document scrolling",
+    `List view preserves ${projects.length} HTML projects and ${storyProjects.length} real detail destinations; route cleanup restores homepage footer and document scrolling`,
   );
   assert.deepEqual(errors, []);
   await context.close();

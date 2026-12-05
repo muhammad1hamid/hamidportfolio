@@ -53,6 +53,17 @@ function website(input: WebsiteInput): Project {
 // Names and descriptions reflect the supplied live websites.
 export const projects: Project[] = [
   website({
+    id: "realnet-property",
+    title: "RealNet Property",
+    industry: "Real estate",
+    description:
+      "A real estate website demo with property filters, a saved shortlist and a guided preferences flow. Designed and developed by Hamid.",
+    liveUrl: "https://realnetproperty-itshamid.vercel.app/",
+    proofType: "self-directed-demo",
+    screenSubject:
+      "the fictional Demo Net brand, architectural hero and property discovery controls",
+  }),
+  website({
     id: "bridal-house",
     title: "Bridal House",
     industry: "Bridal & fashion",

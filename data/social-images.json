@@ -279,6 +279,13 @@
     "height": 630,
     "type": "image/jpeg"
   },
+  "/work/realnet-property/": {
+    "image": "/images/social/hamid-work-realnet-property-v2.jpg",
+    "alt": "Actual RealNet Property website screenshot. Self-directed demo in Hamid’s portfolio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg"
+  },
   "/work/bridal-house/": {
     "image": "/images/social/hamid-work-bridal-house-v2.jpg",
     "alt": "Actual Bridal House website screenshot. Self-directed demo in Hamid’s portfolio.",

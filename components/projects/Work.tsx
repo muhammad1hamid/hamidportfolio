@@ -105,6 +105,17 @@ export function Work({ archive = false }: { archive?: boolean }) {
               <Link className="project-overview-link" href="/work/">
                 Explore all work <Arrow diagonal />
               </Link>
+              <Link
+                className="project-overview-link"
+                href="/work/realnet-property/"
+                {...projectLinkData(
+                  "realnet-property",
+                  "home_selected",
+                  "story",
+                )}
+              >
+                RealNet Property · New demo <Arrow diagonal />
+              </Link>
             </div>
           </div>
         </>

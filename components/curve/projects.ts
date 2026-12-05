@@ -7,6 +7,7 @@ const sequence = [
   "ink-grail",
   "dylan-seedin",
   "qadeer-jewellers",
+  "realnet-property",
   "classic-detailers",
   "editing-julian",
   "aurelia-beauty",
@@ -30,6 +31,7 @@ const walls = [
   "left",
   "left",
   "right",
+  "right",
   "left",
   "right",
   "right",
@@ -44,7 +46,9 @@ const walls = [
   "left",
   "right",
 ] as const;
-export const frameSpacing = 4.3;
+// Preserve the gallery's end clearance as the inventory grows. The last frame
+// stays at or before its original 80.5m station, inside the 84m camera walk.
+export const frameSpacing = Math.min(4.3, 73.1 / (sequence.length - 1));
 
 export const corridorProjects = sequence.map((id, index) => {
   const project = projects.find((item) => item.id === id);
@@ -63,7 +67,8 @@ export const corridorProjects = sequence.map((id, index) => {
 
 if (
   new Set(sequence).size !== projects.length ||
-  sequence.length !== projects.length
+  sequence.length !== projects.length ||
+  walls.length !== sequence.length
 )
   throw new Error(
     "The corridor must account for every portfolio project exactly once",

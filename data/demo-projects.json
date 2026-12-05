@@ -2,6 +2,7 @@
   "bridal-house": {
     "type": "Self-directed demo",
     "role": "Website development by Hamid",
+    "confirmedAt": "2026-10-05",
     "summary": "A bridal website demo exploring how a photography-led collection can lead into a consultation enquiry.",
     "scope": "Inventory accuracy, checkout functionality and completed customer bookings require separate verification.",
     "lesson": "For a real commission, confirm who maintains collection availability, whether sale and rental rules differ, and where consultation requests are received."
@@ -9,6 +10,7 @@
   "editing-julian": {
     "type": "Self-directed demo",
     "role": "Website development by Hamid",
+    "confirmedAt": "2026-10-05",
     "summary": "A video-editor portfolio demo that connects examples of creative work with service information and a route to discuss a project.",
     "scope": "A commission from the named brand, rights to the featured media and booking outcomes require separate evidence.",
     "lesson": "For a real editor portfolio, agree which media can be published, how it should load on mobile and whether consultation links point to a staffed, current booking process."
@@ -16,8 +18,17 @@
   "qadeer-jewellers": {
     "type": "Self-directed demo",
     "role": "Website development by Hamid",
+    "confirmedAt": "2026-10-05",
     "summary": "A jewellery showroom demo organised around gold, diamond and bridal collections, with a path from browsing to an enquiry.",
     "scope": "Product availability, live prices, purchases and business performance require separate verification.",
     "lesson": "For a real jewellery catalogue, define responsibility for product details and price updates, and clarify whether visitors are browsing examples or purchasing available stock."
+  },
+  "realnet-property": {
+    "type": "Self-directed demo",
+    "role": "Website design and development by Hamid",
+    "confirmedAt": "2026-12-05",
+    "summary": "RealNet Property is Hamid’s self-directed real estate website design and development demo. The live interface uses fictional Demo Net branding to demonstrate property discovery, shortlisting and a guided enquiry preview.",
+    "scope": "The six property records, brand, specialist, contact details and prices are fictional. Architectural imagery is supplied illustration or stock reference. Shortlists stay in the browser; enquiries and viewing requests are local previews, with no delivery or confirmed appointments. This is not a commissioned client result or a record of property sales.",
+    "lesson": "For a commissioned property website, agree who verifies listings and image rights, how inventory is updated, where enquiries are delivered and who confirms viewings. Test empty results and saved-state behaviour before connecting live data or contact channels."
   }
 }

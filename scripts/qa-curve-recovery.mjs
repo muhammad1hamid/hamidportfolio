@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { writeFile } from "node:fs/promises";
 import { chromium } from "playwright-core";
+import { projects } from "./lib/project-inventory.mjs";
 const base = process.env.QA_BASE_URL || "http://127.0.0.1:3000";
 const browser = await chromium.launch({
   executablePath: "C:/Program Files/Google/Chrome/Application/chrome.exe",
@@ -142,9 +143,14 @@ try {
       .querySelector(".curve-gallery [role=status]")
       ?.textContent.includes("could not start"),
   );
-  assert.equal(await blocked.page.locator(".project-entry").count(), 18);
+  assert.equal(
+    await blocked.page.locator(".project-entry").count(),
+    projects.length,
+  );
   await blocked.context.close();
-  checks.push("Unavailable WebGL falls back to the actual 18-project gallery");
+  checks.push(
+    `Unavailable WebGL falls back to the actual ${projects.length}-project gallery`,
+  );
 
   const slow = await setup({ viewport: { width: 1440, height: 900 } });
   let releaseHigh;

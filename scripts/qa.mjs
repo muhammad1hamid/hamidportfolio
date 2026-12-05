@@ -3,6 +3,13 @@ import AxeBuilder from "@axe-core/playwright";
 import assert from "node:assert/strict";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
+import {
+  projects,
+  storyProjects,
+  demoProjects,
+  demoDetails,
+  projectDetails,
+} from "./lib/project-inventory.mjs";
 
 const baseURL = process.env.QA_BASE_URL || "http://127.0.0.1:3000";
 const projectURLs = [
@@ -24,6 +31,7 @@ const projectURLs = [
   "https://service-site-project1.netlify.app/",
   "https://watch-project4.netlify.app/",
   "https://www.elevatexlab.com/",
+  "https://realnetproperty-itshamid.vercel.app/",
 ];
 const output = path.resolve("qa-output");
 await mkdir(output, { recursive: true });
@@ -626,7 +634,7 @@ await check("Mobile menu opens, navigates and restores focus", async () => {
 });
 await page.goto(new URL("/work/", baseURL).href, { waitUntil: "networkidle" });
 await check(
-  "Archive keeps all eighteen supplied URLs and identifies the saved preview",
+  "Archive keeps all supplied URLs and identifies the saved preview",
   async () => {
     const links = page.locator(".project-archive-grid .project-live-link");
     const actual = await links.evaluateAll((elements) =>
@@ -651,16 +659,20 @@ await check(
   },
 );
 await check("All archive screenshots load", async () => {
-  await checkProjectImages(".project-archive-grid", 18);
+  await checkProjectImages(".project-archive-grid", projects.length);
 });
 await check(
   "Archive filters match the actual project classifications",
   async () => {
     for (const [category, count] of [
-      ["All work", 18],
-      ["With stories", 6],
-      ["Self-directed demos", 3],
-      ["Portfolio previews", 12],
+      ["All work", projects.length],
+      ["With stories", storyProjects.length],
+      ["Self-directed demos", demoProjects.length],
+      [
+        "Portfolio previews",
+        projects.filter((project) => project.proofType === "portfolio-preview")
+          .length,
+      ],
     ]) {
       const filter = page.getByRole("button", {
         name: new RegExp(`^${category}`),
@@ -739,17 +751,20 @@ await check("Archive SEO is route-specific", async () => {
 });
 
 await check(
-  "Six project stories explain visible decisions and preserve evidence labels",
+  "Project stories explain visible decisions and preserve evidence labels",
   async () => {
-    const demoSlugs = ["bridal-house", "editing-julian", "qadeer-jewellers"];
+    const demoSlugs = demoProjects.map((project) => project.slug);
     const notesSlugs = ["ink-grail", "dylan-seedin", "elevate-x"];
     await page.goto(new URL("/case-studies/", baseURL).href);
-    assert.equal(await page.locator(".story-index-item").count(), 6);
+    assert.equal(
+      await page.locator(".story-index-item").count(),
+      storyProjects.length,
+    );
     assert.equal(
       await page
         .locator('.story-index-item [data-proof="self-directed-demo"]')
         .count(),
-      3,
+      demoProjects.length,
     );
     assert.equal(
       await page
@@ -771,11 +786,17 @@ await check(
       assert.equal(
         await page
           .locator(".story-facts")
-          .getByText("Website development by Hamid")
+          .getByText(
+            demo ? demoDetails[slug].role : "Website development by Hamid",
+            { exact: true },
+          )
           .count(),
         demo ? 1 : 0,
       );
-      assert.equal(await page.locator(".story-decisions article").count(), 2);
+      assert.equal(
+        await page.locator(".story-decisions article").count(),
+        projectDetails[slug].decisions.length,
+      );
       assert.equal(await page.locator(".story-journey li").count(), 3);
       assert.equal(
         await page.locator('link[rel="canonical"]').getAttribute("href"),

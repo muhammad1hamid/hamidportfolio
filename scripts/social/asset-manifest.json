@@ -2902,6 +2902,74 @@
       ]
     },
     {
+      "path": "/work/realnet-property/",
+      "kind": "project",
+      "headline": [
+        "RealNet Property"
+      ],
+      "label": "Self-directed demo",
+      "line": "Real estate",
+      "source": "/images/projects/realnet-property.webp",
+      "proof": "Self-directed demo",
+      "alt": "Actual RealNet Property website screenshot. Self-directed demo in Hamid’s portfolio.",
+      "image": "/images/social/hamid-work-realnet-property-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 106907,
+      "sha256": "61ca127116359995bfe324460869255e78e7f5fca0cbdd9b52b20fffc00a3b9a",
+      "textFrames": [
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 66,
+          "y": 151,
+          "width": 153,
+          "height": 13,
+          "size": 17
+        },
+        {
+          "text": "RealNet Property",
+          "x": 62,
+          "y": 220,
+          "width": 537,
+          "height": 66,
+          "size": 68
+        },
+        {
+          "text": "Real estate",
+          "x": 66,
+          "y": 509,
+          "width": 93,
+          "height": 13,
+          "size": 18
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 651,
+          "y": 516,
+          "width": 142,
+          "height": 12,
+          "size": 16
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
       "path": "/work/bridal-house/",
       "kind": "project",
       "headline": [

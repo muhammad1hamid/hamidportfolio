@@ -7,9 +7,8 @@ import { Breadcrumbs } from "@/components/seo/ContentPage";
 import { projects, storyProjects } from "@/data/projects";
 import { CurveExperience } from "@/components/curve/CurveExperience";
 
-const title = "Website Portfolio — 18 Projects & Previews | Hamid";
-const description =
-  "Browse 18 website experiences with real desktop and mobile captures, original website links and six documented project stories.";
+const title = `Website Portfolio — ${projects.length} Projects & Previews | Hamid`;
+const description = `Browse ${projects.length} website experiences with real desktop and mobile captures, original website links and ${storyProjects.length} documented project stories.`;
 export const metadata = pageMeta(title, description, "/work/");
 
 export default function WorkPage() {

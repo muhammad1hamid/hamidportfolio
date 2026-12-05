@@ -2,10 +2,11 @@ import assert from "node:assert/strict";
 import { mkdir, writeFile } from "node:fs/promises";
 import { chromium } from "playwright-core";
 import AxeBuilder from "@axe-core/playwright";
+import { projects, corridorProjects } from "./lib/project-inventory.mjs";
 
 const base = process.env.QA_BASE_URL || "http://127.0.0.1:3001";
 const output = process.env.QA_CURVE_OUTPUT || "qa-output/curve-3";
-const cycles = Number(process.env.QA_CURVE_CYCLES || 18);
+const cycles = Number(process.env.QA_CURVE_CYCLES || projects.length);
 await mkdir(output, { recursive: true });
 const browser = await chromium.launch({
   executablePath: "C:/Program Files/Google/Chrome/Application/chrome.exe",
@@ -140,7 +141,10 @@ try {
         () => document.documentElement.scrollHeight <= innerHeight + 1,
       );
       assert.equal(await page.locator(".curve-live-world").count(), 1);
-      assert.equal(await page.locator(".project-entry").count(), 18);
+      assert.equal(
+        await page.locator(".project-entry").count(),
+        projects.length,
+      );
       assert.equal(await page.locator("footer.footer").count(), 0);
       assert.equal(await page.locator(".curve-nearby").count(), 0);
       assert.ok(
@@ -155,8 +159,8 @@ try {
       );
       const snapshot = await inspect(page);
       if (snapshot) {
-        assert.equal(snapshot.frames.length, 18);
-        assert.equal(snapshot.architecture.floorTitles, 18);
+        assert.equal(snapshot.frames.length, projects.length);
+        assert.equal(snapshot.architecture.floorTitles, projects.length);
         assert.equal(snapshot.architecture.installation, true);
         assert.ok(
           snapshot.frames
@@ -236,7 +240,7 @@ try {
     }
   }
   results.journeys.push(
-    `${widths.length} viewports, 18 entries, both walls near the bend, chapter controls, ${widths.filter((width) => [320, 390, 1440].includes(width)).length * 2} scoped accessibility scans`,
+    `${widths.length} viewports, ${projects.length} entries, both walls near the bend, chapter controls, ${widths.filter((width) => [320, 390, 1440].includes(width)).length * 2} scoped accessibility scans`,
   );
 
   const { page, context } = await open(1440);
@@ -266,8 +270,11 @@ try {
     await state(page, "WALK");
     await page.mouse.move(720, 750);
     for (let cycle = 0; cycle < cycles; cycle++) {
-      if (cycle < 18) {
-        await walk(page, Math.max(0, (7.4 + cycle * 4.3 - 7) / 84));
+      if (cycle < projects.length) {
+        await walk(
+          page,
+          Math.max(0, (corridorProjects[cycle].distance - 7) / 84),
+        );
         baseline = await inspect(page);
         await page
           .locator('[data-project-index="' + cycle + '"]')
@@ -281,6 +288,9 @@ try {
           2,
         );
       } else await preview(page, cycle % 2);
+      const baselineProgress = Number(
+        await page.locator(".curve-canvas").getAttribute("data-progress"),
+      );
       await detail(page);
       if (cycle % 3) {
         await page.locator(".curve-story-track").evaluate(
@@ -304,9 +314,17 @@ try {
         await page.waitForTimeout(40);
       } else await close(page);
       const restored = await inspect(page);
+      assert.ok(
+        Math.abs(
+          Number(
+            await page.locator(".curve-canvas").getAttribute("data-progress"),
+          ) - baselineProgress,
+        ) < 1e-6,
+        "Closing preserves the exact camera path progress",
+      );
       if (restored && baseline) {
         assert.deepEqual(restored.camera, baseline.camera);
-        for (let index = 0; index < 18; index++)
+        for (let index = 0; index < projects.length; index++)
           assert.deepEqual(
             restored.frames[index].world,
             baseline.frames[index].world,
@@ -314,7 +332,7 @@ try {
         assert.ok(restored.textures <= 24);
       }
       assert.equal(await page.locator("dialog[open]").count(), 0);
-      if (cycle < 18)
+      if (cycle < projects.length)
         assert.equal(
           await page.evaluate(
             () => document.activeElement?.dataset.projectIndex,
@@ -430,7 +448,10 @@ try {
   ]) {
     const { page, context } = await open(320, 844, settings);
     try {
-      assert.equal(await page.locator(".project-entry").count(), 18);
+      assert.equal(
+        await page.locator(".project-entry").count(),
+        projects.length,
+      );
       assert.ok(await page.locator(".project-entry").first().isVisible());
       assert.equal(await page.locator(".curve-live-world").count(), 0);
       await page.screenshot({
@@ -441,7 +462,7 @@ try {
     }
   }
   results.journeys.push(
-    "Reduced motion and JavaScript disabled preserve all 18 entries and real links",
+    `Reduced motion and JavaScript disabled preserve all ${projects.length} entries and real links`,
   );
   assert.deepEqual(results.errors, []);
 } finally {

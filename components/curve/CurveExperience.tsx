@@ -564,7 +564,10 @@ export function CurveExperience({ children }: { children: ReactNode }) {
             <div className="curve-hud">
               <div>
                 <span className="curve-counter">
-                  {String((nearby[0] ?? 17) + 1).padStart(2, "0")} / 18
+                  {String(
+                    (nearby[0] ?? corridorProjects.length - 1) + 1,
+                  ).padStart(2, "0")}{" "}
+                  / {corridorProjects.length}
                 </span>
                 <p className="curve-hint">
                   {progress > 0.96

@@ -10,8 +10,7 @@ import { pageMeta } from "@/data/seo";
 import { ContentPage, ProjectCta } from "@/components/seo/ContentPage";
 
 const title = "Project Stories — Website Demos & Experience Notes | Hamid";
-const description =
-  "Explore six website stories with real desktop and mobile captures, design decisions and visitor journeys. Self-directed demos are labelled on each story.";
+const description = `Explore ${storyProjects.length} website stories with real desktop and mobile captures, design decisions and visitor journeys. Self-directed demos are labelled on each story.`;
 export const metadata = pageMeta(title, description, "/case-studies/");
 
 export default function ProjectStoriesPage() {
@@ -19,7 +18,7 @@ export default function ProjectStoriesPage() {
     <ContentPage
       path="/case-studies/"
       title="The thinking behind the experience."
-      intro="See the page structure, visual decisions and visitor journeys behind six selected websites."
+      intro={`See the page structure, visual decisions and visitor journeys behind ${storyProjects.length} selected websites.`}
       label="Project stories"
       type="CollectionPage"
       className="stories-page"

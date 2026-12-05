@@ -4,6 +4,7 @@ import { servicePages } from "./services";
 import { articles } from "./articles";
 import { insights, insightPath } from "./insights";
 import { storyProjects } from "./projects";
+import { projectDetails } from "./project-details";
 import experiencePages from "./experience-pages.json";
 import {
   homepageSocial,
@@ -99,6 +100,7 @@ export const publicRoutes: {
   ...storyProjects.map((project) => ({
     path: project.detailUrl,
     priority: 0.6,
+    modified: projectDetails[project.id]?.reviewedAt,
   })),
   ...articles.map((article) => ({
     path: `/blog/${article.slug}/`,

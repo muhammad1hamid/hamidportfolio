@@ -1,5 +1,6 @@
 import { servicePillars } from "@/data/services";
 import { site } from "@/data/site";
+import { projects, storyProjects } from "@/data/projects";
 
 export const dynamic = "force-static";
 
@@ -43,7 +44,16 @@ ${resources.map(([label, path]) => `- [${label}](${origin}${path})`).join("\n")}
 
 ## Scope
 
-Bridal House, Editing Julian and Qadeer Jewellers are self-directed demo websites built by Hamid. Project notes describe visible features. Client testimonials have their own video pages. The enquiry demo follows rules for a defined set of questions. The service pages describe illustrative scopes. This overview is an experimental index of the site's public pages.
+${projects
+  .filter((project) => project.proofType === "self-directed-demo")
+  .map((project) => project.title)
+  .join(
+    ", ",
+  )} are self-directed demo websites built by Hamid. Project notes describe visible features. Client testimonials have their own video pages. The enquiry demo follows rules for a defined set of questions. The service pages describe illustrative scopes. This overview is an experimental index of the site's public pages.
+
+## Project stories
+
+${storyProjects.map((project) => `- [${project.title}](${origin}${project.detailUrl}): ${project.description}`).join("\n")}
 `;
   return new Response(text, {
     headers: { "Content-Type": "text/plain; charset=utf-8" },

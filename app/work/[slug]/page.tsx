@@ -9,6 +9,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { ContentPage, ProjectCta } from "@/components/seo/ContentPage";
 import { ProjectVisual } from "@/components/projects/ProjectVisual";
 import { ProjectLiveLink } from "@/components/projects/ProjectLinks";
+import { ResponsiveImage } from "@/components/seo/ResponsiveImage";
 import { Arrow } from "@/components/ui/Arrow";
 import { agencyExamples } from "@/data/agency-partnerships";
 import { enquiryHref } from "@/data/project-enquiry.mjs";
@@ -35,9 +36,11 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }) {
   const { project, demo } = findStory((await params).slug);
+  const notes = projectDetails[project.id];
   return pageMeta(
-    `${project.title} — ${demo ? "Demo Walkthrough" : "Website Experience Notes"} | Hamid`,
-    demo?.summary ?? project.description,
+    notes.metaTitle ??
+      `${project.title} — ${demo ? "Demo Walkthrough" : "Website Experience Notes"} | Hamid`,
+    notes.metaDescription ?? demo?.summary ?? project.description,
     project.detailUrl,
   );
 }
@@ -66,6 +69,7 @@ export default async function ProjectPage({
         { label: project.title, href: path },
       ]}
       className="project-story-page"
+      mainEntity={demo ? absolute(`${path}#project`) : undefined}
     >
       <div className="story-header-tools">
         <dl className="story-facts">
@@ -107,6 +111,7 @@ export default async function ProjectPage({
         <a href="#decisions">Decisions</a>
         <a href="#journey">Visitor journey</a>
         <a href="#evidence">Evidence</a>
+        {notes.answers && <a href="#project-questions">Project questions</a>}
       </nav>
 
       <section
@@ -184,14 +189,42 @@ export default async function ProjectPage({
       <section className="story-section story-evidence" id="evidence">
         <h2>{demo ? "What the demo demonstrates" : "What you can inspect"}</h2>
         <p>{notes.evidence}</p>
+        {notes.reviewedAt && (
+          <p className="article-byline">
+            Interface reviewed on{" "}
+            <time dateTime={notes.reviewedAt}>
+              {new Date(`${notes.reviewedAt}T00:00:00Z`).toLocaleDateString(
+                "en-GB",
+                {
+                  day: "numeric",
+                  month: "long",
+                  year: "numeric",
+                  timeZone: "UTC",
+                },
+              )}
+            </time>
+            .
+          </p>
+        )}
         {demo && (
           <>
             <p>{demo.scope}</p>
             <h3>Before using this approach on a real project</h3>
             <p>{demo.lesson}</p>
             <p className="article-byline">
-              Hamid confirmed the demo status and development contribution on{" "}
-              <time dateTime="2026-10-05">5 October 2026</time>.
+              Hamid confirmed the demo status and his contribution on{" "}
+              <time dateTime={demo.confirmedAt}>
+                {new Date(`${demo.confirmedAt}T00:00:00Z`).toLocaleDateString(
+                  "en-GB",
+                  {
+                    day: "numeric",
+                    month: "long",
+                    year: "numeric",
+                    timeZone: "UTC",
+                  },
+                )}
+              </time>
+              .
             </p>
           </>
         )}
@@ -199,6 +232,54 @@ export default async function ProjectPage({
           How project evidence is presented <Arrow diagonal />
         </Link>
       </section>
+
+      {notes.captures && (
+        <section
+          className="story-section"
+          aria-labelledby="story-captures-title"
+        >
+          <h2 id="story-captures-title">A closer look at the interactions.</h2>
+          <div className="story-capture-grid">
+            {notes.captures.map((capture) => (
+              <figure key={capture.src}>
+                <a
+                  href={capture.src}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${capture.alt} Open full-size screenshot in a new tab.`}
+                >
+                  <ResponsiveImage
+                    src={capture.src}
+                    alt={capture.alt}
+                    width={capture.width}
+                    height={capture.height}
+                    sizes="(max-width: 740px) 88vw, (max-width: 1100px) 90vw, 1260px"
+                  />
+                </a>
+                <figcaption>{capture.caption}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {notes.answers && (
+        <section
+          className="story-section"
+          id="project-questions"
+          aria-labelledby="story-questions-title"
+        >
+          <h2 id="story-questions-title">About this property website demo.</h2>
+          <div className="story-project-questions">
+            {notes.answers.map(({ question, answer }) => (
+              <article key={question}>
+                <h3>{question}</h3>
+                <p>{answer}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section
         className="story-section story-related"
@@ -216,6 +297,16 @@ export default async function ProjectPage({
           <Link className="text-link" href="/plan/">
             Plan a similar website <Arrow diagonal />
           </Link>
+          {notes.relatedReading?.map(({ title, href }) => (
+            <Link className="text-link" href={href} key={href}>
+              {title} <Arrow diagonal />
+            </Link>
+          ))}
+          {notes.reviewedAt && (
+            <Link className="text-link" href="/about/">
+              Meet Hamid, the designer and developer <Arrow diagonal />
+            </Link>
+          )}
           {agencyExamples.some(({ id }) => id === project.id) && (
             <Link
               className="text-link"

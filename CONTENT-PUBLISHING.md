@@ -20,7 +20,7 @@ Use the [brief and proof register](docs/content/authority-editorial.md) before d
 
 - `data/services.json`: eleven service scopes, with display names, conventional descriptors and a pillar assignment. `data/services.ts` groups the catalog for the homepage and Services index. Growth Engine uses its own scope and delivery sections at `/growth/`. Preserve published slugs when editing service copy.
 - `data/articles.json`: articles with stable slugs, actual publication/update dates, category, introduction, sections and source links. Categories are maintained in `data/articles.ts`; empty categories do not produce indexable pages.
-- `data/projects.ts`: supplied website names, links, descriptions and captures. `data/project-details.ts` adds a publishable experience overview. Current detail pages are the six entries with actual notes.
+- `data/projects.ts`: supplied website names, links, descriptions and captures. `data/project-details.ts` adds a publishable experience overview. Detail pages are generated only for entries with actual notes. Optional dated interface reviews, evidence captures, direct answers and related reading support deeper walkthroughs.
 - `data/site.ts`: factual identity, contact links, canonical origin and staging setting.
 - `data/seo.ts`: shared metadata, entity graph and the sitemap's canonical route registry. New service/article/detail entries feed this registry automatically.
 
@@ -66,4 +66,4 @@ This template is for future editorial use, not an unfinished public page. Omit s
 9. **Author and related service:** link to Hamid's About page and the most relevant service.
 10. **CTA:** a natural invitation to discuss a similar need.
 
-The six overviews cover visible features and visitor journeys. Three also include Hamid's confirmed self-directed development contribution. AI service examples and workflow illustrations are not labelled as completed client projects. Video captions/transcripts should be added only from the supplied recordings and reviewed for accuracy.
+The project overviews cover visible features and visitor journeys. Owner-confirmed self-directed contributions and their confirmation dates are recorded in `data/demo-projects.json`; design and development roles remain distinct. RealNet Property uses fictional Demo Net branding and local-only enquiry previews, reviewed on 5 December 2026. AI service examples and workflow illustrations are not labelled as completed client projects. Video captions/transcripts should be added only from the supplied recordings and reviewed for accuracy.
