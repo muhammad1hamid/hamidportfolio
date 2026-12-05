@@ -2,17 +2,25 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import ts from "typescript";
 import * as THREE from "three";
+import { corridorProjects } from "./lib/project-inventory.mjs";
 
-async function load(file) {
+const moduleUrls = new Map();
+async function load(file, imports = {}) {
   const source = ts.transpileModule(await readFile(file, "utf8"), {
     compilerOptions: {
       module: ts.ModuleKind.ESNext,
       target: ts.ScriptTarget.ES2022,
     },
   }).outputText;
-  return import(
-    `data:text/javascript;base64,${Buffer.from(source.replace('from "three"', `from "${import.meta.resolve("three")}"`)).toString("base64")}`
+  let resolved = source.replace(
+    'from "three"',
+    `from "${import.meta.resolve("three")}"`,
   );
+  for (const [name, url] of Object.entries(imports))
+    resolved = resolved.replace(`"${name}"`, JSON.stringify(url));
+  const url = `data:text/javascript;base64,${Buffer.from(resolved).toString("base64")}`;
+  moduleUrls.set(file, url);
+  return import(url);
 }
 const {
   pathFrame,
@@ -21,7 +29,42 @@ const {
   ribbonGeometry,
   centeredPose,
   coverRect,
+  corridorHalfWidth,
 } = await load("components/curve/geometry.ts");
+const { wallArtGeometry } = await load("components/curve/gallery-art.ts", {
+  "./geometry": moduleUrls.get("components/curve/geometry.ts"),
+});
+for (const [index, project] of corridorProjects.entries()) {
+  assert.equal(project.wallSide, index % 2 === 0 ? "left" : "right");
+  assert.ok(project.invitation);
+}
+// Every vertex must remain 24mm inside its own wall through the right bend.
+for (const half of [2.12, 3.2]) {
+  for (const distance of [3.4, 23, 45, 76]) {
+    for (const side of ["left", "right"]) {
+      const sign = side === "left" ? -1 : 1;
+      const geometry = wallArtGeometry(distance, side, half, 1.7, 1.7, 1.95);
+      const vertices = geometry.getAttribute("position");
+      for (let i = 0; i < vertices.count; i++) {
+        const u = Math.floor(i / 2) / 16;
+        const station = distance - sign * (u - 0.5) * 1.7;
+        const f = pathFrame(station);
+        const offset = new THREE.Vector3()
+          .fromBufferAttribute(vertices, i)
+          .setY(0)
+          .sub(f.position);
+        assert.ok(
+          Math.abs(
+            offset.dot(f.right) -
+              sign * (corridorHalfWidth(station, half) - 0.024),
+          ) < 0.00001,
+        );
+        assert.ok(Math.abs(offset.dot(f.tangent)) < 0.00001);
+      }
+      geometry.dispose();
+    }
+  }
+}
 const { nextMode } = await load("components/curve/machine.ts");
 const up = new THREE.Vector3(0, 1, 0);
 for (const distance of [0, 4, 10, 25, 50, 74, 86]) {

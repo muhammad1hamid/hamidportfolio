@@ -24,28 +24,28 @@ const sequence = [
   "elevate-x",
 ];
 
-// A curated, deterministic rhythm. Neighbours never share a path station.
-const walls = [
-  "left",
-  "right",
-  "left",
-  "left",
-  "right",
-  "right",
-  "left",
-  "right",
-  "right",
-  "left",
-  "right",
-  "left",
-  "left",
-  "right",
-  "left",
-  "right",
-  "right",
-  "left",
-  "right",
-] as const;
+// Invitation lines describe the work, never invented results or client claims.
+const invitations: Record<string, string> = {
+  "bridal-house": "A closer look at bridal elegance.",
+  "ink-grail": "Every mark has a story.",
+  "dylan-seedin": "Step inside the photographer’s eye.",
+  "qadeer-jewellers": "Discover the detail in every piece.",
+  "realnet-property": "From a first look to a shortlist.",
+  "classic-detailers": "Get closer to the finish.",
+  "editing-julian": "See how the story comes together.",
+  "aurelia-beauty": "Explore a quieter kind of luxury.",
+  "bespoke-tailors": "Look closer at a considered fit.",
+  "fortress-events": "Picture the occasion. Explore the space.",
+  "carpe-diem": "A fresh look starts here.",
+  "luxury-florist": "Find the arrangement for the moment.",
+  "iron-lodge": "Step into a space built for strength.",
+  "infinity-salon": "Discover the details of a new look.",
+  "davis-portfolio": "Meet the work behind the designer.",
+  "defence-marquee": "Take a look around your next occasion.",
+  luxwatch: "Make time for the finer details.",
+  "hamid-design-services": "Explore a different side of the work.",
+  "elevate-x": "See the pieces of a digital business.",
+};
 // Preserve the gallery's end clearance as the inventory grows. The last frame
 // stays at or before its original 80.5m station, inside the 84m camera walk.
 export const frameSpacing = Math.min(4.3, 73.1 / (sequence.length - 1));
@@ -59,7 +59,8 @@ export const corridorProjects = sequence.map((id, index) => {
     notes: projectDetails[id],
     imageAspect: 1440 / (project.crop?.desktop ?? 960),
     thumbnailAlt: `Desktop screenshot of ${project.title}${project.screenSubject ? `, showing ${project.screenSubject}` : ""}`,
-    wallSide: walls[index],
+    wallSide: index % 2 === 0 ? ("left" as const) : ("right" as const),
+    invitation: invitations[id],
     distance: 7.4 + index * frameSpacing,
     rank: index,
   };
@@ -68,7 +69,7 @@ export const corridorProjects = sequence.map((id, index) => {
 if (
   new Set(sequence).size !== projects.length ||
   sequence.length !== projects.length ||
-  walls.length !== sequence.length
+  sequence.some((id) => !invitations[id])
 )
   throw new Error(
     "The corridor must account for every portfolio project exactly once",

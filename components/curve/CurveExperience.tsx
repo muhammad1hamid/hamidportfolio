@@ -545,6 +545,7 @@ export function CurveExperience({ children }: { children: ReactNode }) {
             </div>
             <div
               className="curve-frame-controls"
+              role="group"
               aria-label="Nearby project frames"
             >
               {nearby.map((index) => (
@@ -608,6 +609,7 @@ export function CurveExperience({ children }: { children: ReactNode }) {
             {progress > 0.96 && (
               <div
                 className="curve-end-controls"
+                role="group"
                 aria-label="The Convergence, final installation"
               >
                 <a
@@ -706,9 +708,8 @@ export function CurveExperience({ children }: { children: ReactNode }) {
               data-visible={mode === "PREVIEW"}
               style={{ top: rect.y + rect.height + 22 }}
             >
-              <h2 className="curve-sr-only" id="curve-preview-title">
-                {project.title}
-              </h2>
+              <h2 id="curve-preview-title">{project.title}</h2>
+              <p className="curve-preview-invitation">{project.invitation}</p>
               <div>
                 <button
                   ref={openButton}

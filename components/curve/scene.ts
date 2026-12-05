@@ -230,6 +230,12 @@ export function createCorridor({
     eyeLight.position
       .copy(camera.position)
       .add(new THREE.Vector3(0, 1.3, -3).applyQuaternion(camera.quaternion));
+    for (const label of floorLabels) {
+      const ahead = label.userData.station - progress * walkLength;
+      label.visible = ahead > -1.5 && ahead < 18;
+      (label.material as THREE.MeshBasicMaterial).opacity =
+        1 - THREE.MathUtils.smoothstep(ahead, 6, 18);
+    }
     camera.updateMatrixWorld();
     renderer.render(scene, camera);
     renderCount++;
@@ -249,6 +255,7 @@ export function createCorridor({
     if (moving || tween?.isActive()) invalidate();
   }
   let releaseArchitecture = () => {};
+  let floorLabels: THREE.Mesh[] = [];
   function architecture() {
     releaseArchitecture();
     frames.forEach((f) => {
@@ -266,6 +273,12 @@ export function createCorridor({
       architectural,
       frames,
       !!architectureMobile,
+      invalidate,
+      Math.min(8, renderer.capabilities.getMaxAnisotropy()),
+    );
+    floorLabels = architectural.children.filter(
+      (node): node is THREE.Mesh =>
+        node instanceof THREE.Mesh && Boolean(node.userData.floorTitle),
     );
   }
   function resize() {
@@ -569,6 +582,39 @@ export function createCorridor({
           installation: architectural.children.some(
             (node) => node.userData.installation === "THE CONVERGENCE",
           ),
+          floorLabels: architectural.children
+            .filter((node) => node.userData.floorTitle)
+            .map((node) => ({
+              title: node.userData.floorTitle,
+              invitation: node.userData.invitation,
+              station: node.userData.station,
+              position: node.position.toArray(),
+              scale: node.scale.toArray(),
+            })),
+          wallArt: architectural.children
+            .filter((node) => node.userData.wallArt)
+            .map((node) => node.userData.wallArt),
+          endArtwork: (() => {
+            let result: {
+              world: number[];
+              center: number[];
+              loaded: boolean;
+            } | null = null;
+            architectural.traverse((node) => {
+              if (node instanceof THREE.Mesh && node.userData.endArtwork) {
+                const material = node.material as THREE.MeshBasicMaterial;
+                result = {
+                  world: node.matrixWorld.toArray(),
+                  center: node
+                    .getWorldPosition(new THREE.Vector3())
+                    .project(camera)
+                    .toArray(),
+                  loaded: material.opacity === 1,
+                };
+              }
+            });
+            return result;
+          })(),
         },
         ...textures.stats(),
         drawCalls: renderer.info.render.calls,

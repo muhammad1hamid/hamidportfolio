@@ -167,12 +167,13 @@ try {
             .slice(1)
             .every(
               (frame, index) =>
-                frame.distance - snapshot.frames[index].distance >= 4.29,
+                frame.distance - snapshot.frames[index].distance >= 3.5 &&
+                frame.side !== snapshot.frames[index].side,
             ),
         );
         assert.equal(
           snapshot.frames.filter((f) => f.side === "left").length,
-          9,
+          Math.ceil(projects.length / 2),
         );
       }
       if ([320, 390, 1440].includes(width)) {
@@ -280,7 +281,10 @@ try {
           .locator('[data-project-index="' + cycle + '"]')
           .evaluate((el) => el.click());
         await state(page, "PREVIEW");
-        assert.equal(await page.locator(".curve-preview-info p").count(), 0);
+        assert.equal(
+          await page.locator(".curve-preview-invitation").textContent(),
+          corridorProjects[cycle].invitation,
+        );
         assert.equal(
           await page
             .locator(".curve-preview-info > div > :is(a,button)")

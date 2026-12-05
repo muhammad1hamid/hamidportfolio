@@ -1,6 +1,7 @@
 import * as THREE from "three";
 import { corridorHalfWidth, pathFrame, ribbonGeometry } from "./geometry";
 import type { CorridorProject } from "./projects";
+import { floorInscription, wallArtGeometry } from "./gallery-art";
 
 type Mount = {
   project: CorridorProject;
@@ -52,6 +53,8 @@ export function populateArchitecture(
   root: THREE.Group,
   frames: Mount[],
   mobile: boolean,
+  invalidate: () => void,
+  anisotropy: number,
 ) {
   const half = mobile ? 2.12 : 3.2;
   const height = mobile ? 3.4 : 3.75;
@@ -73,15 +76,25 @@ export function populateArchitecture(
     toneMapped: false,
     side: THREE.DoubleSide,
   });
-  const orange = new THREE.MeshStandardMaterial({
-    color: 0xe7854c,
-    roughness: 0.5,
-    metalness: 0.35,
-    emissive: 0x7d3213,
-    emissiveIntensity: 0.25,
-  });
   const batches = new Map<THREE.Material, THREE.Matrix4[]>();
-  const lines = new Map<number, number[]>();
+  let disposed = false;
+  const loadedMaps = new Set<THREE.Texture>();
+  const loader = new THREE.TextureLoader();
+  const loadArt = (src: string, material: THREE.MeshBasicMaterial) => {
+    const map = loader.load(src, () => {
+      if (disposed) {
+        map.dispose();
+        return;
+      }
+      material.opacity = 1;
+      material.needsUpdate = true;
+      invalidate();
+    });
+    map.colorSpace = THREE.SRGBColorSpace;
+    map.anisotropy = anisotropy;
+    material.map = map;
+    loadedMaps.add(map);
+  };
   const addBox = (
     position: THREE.Vector3,
     quaternion: THREE.Quaternion,
@@ -101,16 +114,6 @@ export function populateArchitecture(
     const p = new THREE.Vector3(...xyz).applyMatrix4(matrix);
     const q = new THREE.Quaternion().setFromRotationMatrix(matrix);
     addBox(p, q, new THREE.Vector3(...size), material);
-  };
-  const line = (matrix: THREE.Matrix4, points: number[][], color: number) => {
-    const vertices = lines.get(color) ?? [];
-    for (let i = 1; i < points.length; i++) {
-      for (const point of [points[i - 1], points[i]])
-        vertices.push(
-          ...new THREE.Vector3(...point).applyMatrix4(matrix).toArray(),
-        );
-    }
-    lines.set(color, vertices);
   };
 
   for (const surface of [
@@ -228,73 +231,74 @@ export function populateArchitecture(
     plaque.quaternion.copy(anchor.quaternion);
     plaque.userData.title = project.title;
     root.add(plaque);
-    const floorFrame = pathFrame(project.distance - 1.7);
-    const floorLabel = new THREE.Mesh(plane, titleMaterial);
-    floorLabel.scale.set(
-      mobile ? 1.7 : 2.55,
-      ((mobile ? 1.7 : 2.55) * 112) / 768,
-      1,
-    );
-    floorLabel.position
-      .copy(floorFrame.position)
-      .addScaledVector(
-        floorFrame.right,
-        (project.wallSide === "left" ? -1 : 1) * half * 0.43,
-      );
-    floorLabel.position.y = 0.012;
+    const floorFrame = pathFrame(project.distance - 3.2);
+    const floorMaterial = new THREE.MeshBasicMaterial({
+      map: floorInscription(project, anisotropy),
+      transparent: true,
+      depthWrite: false,
+      toneMapped: false,
+      polygonOffset: true,
+      polygonOffsetFactor: -1,
+      polygonOffsetUnits: -1,
+    });
+    const floorLabel = new THREE.Mesh(plane, floorMaterial);
+    // The inscription stays on the centreline, regardless of the project's wall.
+    // Extra physical depth counters foreshortening when read at walking height.
+    floorLabel.scale.set(mobile ? 3.55 : 5.45, mobile ? 2.25 : 2.4, 1);
+    floorLabel.position.copy(floorFrame.position).setY(0.014);
     floorLabel.quaternion.setFromRotationMatrix(
       new THREE.Matrix4().makeBasis(floorFrame.right, floorFrame.tangent, up),
     );
     floorLabel.userData.floorTitle = project.title;
+    floorLabel.userData.invitation = project.invitation;
+    floorLabel.userData.station = project.distance - 3.2;
     root.add(floorLabel);
-    // Small engraved connection diagrams alternate with clear wall breathing space.
-    if (project.rank % (mobile ? 5 : 3) === 0) {
-      const side = project.wallSide === "left" ? -1 : 1;
-      const p = pathFrame(project.distance + 2.0);
-      const n = p.right.clone().multiplyScalar(-side);
-      const graphic = new THREE.Matrix4().makeBasis(up.clone().cross(n), up, n);
-      graphic.setPosition(
-        p.position
-          .addScaledVector(
-            p.right,
-            side * (corridorHalfWidth(project.distance, half) - 0.018),
-          )
-          .setY(2.1),
-      );
-      line(
-        graphic,
-        [
-          [-0.36, -0.22, 0],
-          [-0.36, 0.22, 0],
-          [0.06, 0.22, 0],
-          [0.06, -0.22, 0],
-          [-0.36, -0.22, 0],
-        ],
-        0x59615f,
-      );
-      line(
-        graphic,
-        [
-          [0.06, 0, 0],
-          [0.38, 0, 0],
-          [0.38, 0.34, 0],
-          [0.6, 0.34, 0],
-        ],
-        0x9d7452,
-      );
-      line(
-        graphic,
-        [
-          [-0.23, 0.08, 0],
-          [-0.06, 0.08, 0],
-          [-0.06, -0.03, 0],
-        ],
-        0x59615f,
-      );
-    }
   });
 
-  // Recessed, gently curved end wall, with a three-depth sculptural installation.
+  // Original homepage marks printed onto the curved walls, between the exhibits.
+  // Four shared textures/materials; no extra lighting, scroll engine or render loop.
+  const marks = ["rocket", "plane", "code", "bulb"];
+  const markMaterials = marks.map((name) => {
+    const material = new THREE.MeshBasicMaterial({
+      transparent: true,
+      opacity: 0,
+      depthWrite: false,
+      toneMapped: false,
+      color: 0x8c9698,
+      side: THREE.DoubleSide,
+      polygonOffset: true,
+      polygonOffsetFactor: -1,
+      polygonOffsetUnits: -1,
+    });
+    loadArt(`/images/curve/hero-mark-${name}.webp`, material);
+    return material;
+  });
+  frames.forEach(({ project }, index) => {
+    // A given wall has a frame every other station. The next station on that
+    // wall is empty, leaving a generous separation from both neighbouring frames.
+    const station = project.distance - 4.0;
+    const mark = index % marks.length;
+    const size = mobile ? 1.3 : 1.7;
+    const decal = new THREE.Mesh(
+      wallArtGeometry(
+        station,
+        project.wallSide,
+        half,
+        size,
+        size,
+        index % 2 ? 2.15 : 1.95,
+      ),
+      markMaterials[mark],
+    );
+    decal.userData.wallArt = {
+      kind: marks[mark],
+      station,
+      side: project.wallSide,
+    };
+    root.add(decal);
+  });
+
+  // Recessed, gently curved end wall with a framed portfolio print.
   const end = pathFrame(87.5);
   const endQ = new THREE.Quaternion().setFromRotationMatrix(
     new THREE.Matrix4().makeBasis(end.right, up, end.tangent.clone().negate()),
@@ -323,123 +327,37 @@ export function populateArchitecture(
   endWall.position.y = height / 2;
   root.add(terminal);
   terminal.add(endWall);
+  // A real capture of Hamid's existing hero, mounted in world space. Its pose
+  // never follows the camera, including on resize, pinch zoom or frame return.
   const installation = new THREE.Group();
-  installation.position.set(0, 1.95, -0.245);
-  installation.scale.setScalar(mobile ? 0.66 : 1);
+  installation.position.set(0, height / 2 + 0.02, 0.09);
   terminal.add(installation);
-  // Separate beveled mounting islands leave the actual wall visible between
-  // relief elements, rather than presenting another flat rectangular poster.
-  const beveled = (
-    w: number,
-    h: number,
-    depth: number,
-    material: THREE.Material,
-  ) => {
-    const shape = new THREE.Shape();
-    const r = Math.min(0.055, w / 4, h / 4);
-    shape.moveTo(-w / 2 + r, -h / 2);
-    shape.lineTo(w / 2 - r, -h / 2);
-    shape.quadraticCurveTo(w / 2, -h / 2, w / 2, -h / 2 + r);
-    shape.lineTo(w / 2, h / 2 - r);
-    shape.quadraticCurveTo(w / 2, h / 2, w / 2 - r, h / 2);
-    shape.lineTo(-w / 2 + r, h / 2);
-    shape.quadraticCurveTo(-w / 2, h / 2, -w / 2, h / 2 - r);
-    shape.lineTo(-w / 2, -h / 2 + r);
-    shape.quadraticCurveTo(-w / 2, -h / 2, -w / 2 + r, -h / 2);
-    return new THREE.Mesh(
-      new THREE.ExtrudeGeometry(shape, {
-        depth,
-        bevelEnabled: true,
-        bevelSize: 0.012,
-        bevelThickness: 0.012,
-        bevelSegments: 2,
-        steps: 1,
-        curveSegments: 3,
-      }),
-      material,
-    );
-  };
-  for (const [x, w, h] of [
-    [-1.46, 0.57, 1.7],
-    [0, 0.88, 1.3],
-    [1.46, 0.57, 1.7],
-  ]) {
-    const island = beveled(w, h, 0.065, dark);
-    island.position.set(x, 0, 0.005);
-    installation.add(island);
-  }
-  const relief = new THREE.MeshStandardMaterial({
-    color: 0xb9bcb6,
-    roughness: 0.46,
-    metalness: 0.68,
+  const artWidth = mobile ? 2.35 : 5.25;
+  const artHeight = artWidth / 1.6;
+  const backing = new THREE.Mesh(box, dark);
+  backing.scale.set(artWidth + 0.12, artHeight + 0.12, 0.1);
+  installation.add(backing);
+  const printMaterial = new THREE.MeshBasicMaterial({
+    color: 0xffffff,
+    toneMapped: false,
+    transparent: true,
+    opacity: 0,
   });
-  for (const side of [-1, 1]) {
-    for (const y of [-0.55, 0, 0.55]) {
-      const points = [
-        [side * 1.5, y, 0.1],
-        [side * 1.12, y, 0.1],
-        [side * 0.85, y * 0.65, 0.14],
-        [side * 0.48, y * 0.35, 0.14],
-        [side * 0.24, 0, 0.2],
-      ].map((p) => new THREE.Vector3(...p));
-      const wire = new THREE.Mesh(
-        new THREE.TubeGeometry(
-          new THREE.CatmullRomCurve3(points),
-          mobile ? 12 : 24,
-          0.012,
-          5,
-          false,
-        ),
-        relief,
-      );
-      installation.add(wire);
-      const node = new THREE.Mesh(
-        new THREE.BoxGeometry(0.28, 0.23, 0.045),
-        metal,
-      );
-      node.position.set(side * 1.49, y, 0.1);
-      installation.add(node);
-      const inset = new THREE.Mesh(
-        new THREE.BoxGeometry(0.21, 0.16, 0.012),
-        dark,
-      );
-      inset.position.copy(node.position).add(new THREE.Vector3(0, 0, 0.029));
-      installation.add(inset);
-      for (let i = 0; i < 2; i++) {
-        const engraving = new THREE.Mesh(
-          new THREE.BoxGeometry(0.12 - i * 0.025, 0.008, 0.008),
-          relief,
-        );
-        engraving.position.set(side * 1.49, y + 0.028 - i * 0.04, 0.141);
-        installation.add(engraving);
-      }
-    }
-  }
-  // An abstract H: two brushed piers, an orange connective bridge, no text billboard.
-  for (const x of [-0.22, 0.22]) {
-    const pier = beveled(0.115, 0.72, 0.16, relief);
-    pier.position.set(x, 0, 0.19);
-    installation.add(pier);
-  }
-  const bridge = beveled(0.42, 0.105, 0.17, orange);
-  bridge.position.set(0, 0, 0.24);
-  bridge.rotation.z = 0.22;
-  installation.add(bridge);
-  const slit = new THREE.Mesh(new THREE.BoxGeometry(3.1, 0.018, 0.03), warm);
-  slit.position.set(0, 1.16, 0.04);
-  installation.add(slit);
-  const signature = new THREE.Mesh(
-    plane,
-    new THREE.MeshBasicMaterial({
-      map: titleTexture("THE CONVERGENCE"),
-      transparent: true,
-      depthWrite: false,
-      toneMapped: false,
-    }),
-  );
-  signature.scale.set(1.65, 0.24, 1);
-  signature.position.set(0, -1.05, 0.012);
-  installation.add(signature);
+  loadArt("/images/curve/hamid-gallery-hero.webp", printMaterial);
+  const print = new THREE.Mesh(plane, printMaterial);
+  print.position.z = 0.056;
+  print.scale.set(artWidth, artHeight, 1);
+  print.userData.endArtwork = true;
+  installation.add(print);
+  const mountingBar = new THREE.Mesh(box, metal);
+  mountingBar.scale.set(artWidth * 0.65, 0.04, 0.18);
+  mountingBar.position.set(0, artHeight / 2 + 0.11, 0.05);
+  installation.add(mountingBar);
+  const pictureLight = new THREE.Mesh(box, warm);
+  pictureLight.scale.set(artWidth * 0.6, 0.008, 0.05);
+  pictureLight.position.set(0, artHeight / 2 + 0.086, 0.1);
+  installation.add(pictureLight);
+
   const glow = new THREE.PointLight(0xffd5a6, mobile ? 4 : 7, 10, 2);
   glow.position.set(0, 2.9, 1.2);
   terminal.add(glow);
@@ -449,27 +367,11 @@ export function populateArchitecture(
     transforms.forEach((matrix, index) => mesh.setMatrixAt(index, matrix));
     root.add(mesh);
   }
-  for (const [color, vertices] of lines) {
-    const geometry = new THREE.BufferGeometry();
-    geometry.setAttribute(
-      "position",
-      new THREE.Float32BufferAttribute(vertices, 3),
-    );
-    root.add(
-      new THREE.LineSegments(
-        geometry,
-        new THREE.LineBasicMaterial({
-          color,
-          transparent: true,
-          opacity: 0.65,
-        }),
-      ),
-    );
-  }
   return () => {
+    disposed = true;
     const geometries = new Set<THREE.BufferGeometry>();
     const materials = new Set<THREE.Material>();
-    const maps = new Set<THREE.Texture>();
+    const maps = new Set<THREE.Texture>(loadedMaps);
     root.traverse((node) => {
       if (node instanceof THREE.Mesh || node instanceof THREE.LineSegments) {
         geometries.add(node.geometry);
