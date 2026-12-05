@@ -216,6 +216,12 @@ export default function FlowCanvas({
           instance.current = value;
         }}
         fitView
+        fitViewOptions={{
+          nodes: workflow.nodes.slice(0, 3).map((node) => ({ id: node.id })),
+          padding: 0.14,
+          minZoom: 0.65,
+          maxZoom: 1,
+        }}
         minZoom={0.2}
         maxZoom={1.5}
         forceColorMode="dark"
@@ -249,6 +255,9 @@ export default function FlowCanvas({
           Fit workflow
         </button>
       </ReactFlow>
+      <span className="aa-canvas-hint">
+        Drag or pinch to explore · Fit workflow shows the whole graph.
+      </span>
     </div>
   );
 }

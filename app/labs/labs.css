@@ -966,12 +966,26 @@
   top: 20px;
 }
 .aa-canvas {
+  position: relative;
   height: 570px;
   width: 100%;
   border: 1px solid var(--aa-border);
   border-radius: 6px;
   overflow: hidden;
   margin-bottom: 20px;
+}
+.aa-canvas-hint {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  max-width: min(55%, 270px);
+  z-index: 5;
+  padding: 7px 9px;
+  background: #181b1ddf;
+  color: #c1c5bf;
+  font-size: 11px;
+  line-height: 1.6;
+  pointer-events: none;
 }
 .aa-canvas .react-flow {
   background: #131616;

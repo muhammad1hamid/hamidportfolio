@@ -40,6 +40,11 @@ export default function ArchitectStudio() {
   const { project, update, replace, clear, status, storageError, saveNow } =
     useProject();
   const [announcement, announce] = useState("");
+  useEffect(() => {
+    if (!announcement) return;
+    const timer = window.setTimeout(() => announce(""), 5500);
+    return () => window.clearTimeout(timer);
+  }, [announcement]);
   const [navOpen, setNavOpen] = useState(false);
   const [confirmation, setConfirmation] = useState<
     "new" | "clear" | "demo" | "import" | null
