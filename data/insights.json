@@ -1,5 +1,425 @@
 [
   {
+    "slug": "ai-generated-content-seo",
+    "title": "AI-Generated Content SEO: How to Add Original Value",
+    "description": "Can AI-generated content rank on Google? Learn how to review facts, add original evidence and publish useful SEO content without relying on generic rewrites.",
+    "category": "Content strategy",
+    "date": "2026-12-05",
+    "excerpt": "A practical editorial workflow for turning an AI draft into useful, supported content that gives people a reason to read your business website.",
+    "intro": "AI-generated content can perform in Google Search when it is useful, accurate and original; using AI is neither a ranking advantage nor an automatic disqualification. Start with a real reader question, add evidence your business can support, review every claim and publish a page that helps someone make a decision. The important work is the value you add after the first draft.",
+    "cover": {
+      "alt": "AI can draft. Make it original. Bold black and orange lettering beside one tall orange pencil among grey pencils on a warm cream background.",
+      "caption": "Original AI-assisted concept artwork inspired by the supplied visual references. The distinct pencil represents an original contribution, not a measured ranking result.",
+      "socialFit": "contain",
+      "poster": [],
+      "tone": "capture"
+    },
+    "related": ["growth", "web-development"],
+    "relatedReads": [
+      "/insights/ai-search-service-page-checklist/",
+      "/insights/enquiry-form-failure-states/",
+      "/insights/portfolio-demo-evidence/"
+    ],
+    "cta": {
+      "title": "Give your next article something worth reading.",
+      "text": "Share the question your customers ask and the material you already have: project notes, examples or a process worth explaining. We can discuss a useful content brief and the evidence it needs.",
+      "message": "Hi Hamid, I read your AI-generated content SEO guide. I'd like to discuss original, evidence-supported content for my business website."
+    },
+    "sections": [
+      {
+        "id": "can-ai-content-rank",
+        "heading": "Can AI-generated content rank on Google?",
+        "paragraphs": [
+          "Google’s guidance on AI-generated content says the production method does not give a page special gains. Helpful, original content may perform; unhelpful content may not. That is a better starting point than promising that a particular model, detector score or writing prompt will make an article rank.",
+          "The question is especially relevant now. In its 1 December 2026 Search Central post, Google again emphasized unique expertise and experience in AI search conversations. For a business publishing articles, the practical opportunity is to explain something it can substantiate, rather than compete by producing another interchangeable summary of the same advice.",
+          "Choose a reader decision before choosing the article length. Someone comparing website options needs trade-offs and a next step. Someone investigating a failed form needs a clear explanation of the observed behavior. A general introduction to digital success may sound polished while leaving both readers without an answer. This guide focuses on that editorial work; it does not establish that any new article will be indexed or cited."
+        ],
+        "links": [
+          {
+            "label": "Google: AI-generated content and ranking",
+            "href": "https://developers.google.com/search/blog/2023/02/google-search-and-ai-content?hl=en"
+          },
+          {
+            "label": "Google’s AI-search conversation guidance, 1 December 2026",
+            "href": "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation"
+          }
+        ]
+      },
+      {
+        "id": "choose-a-question-you-can-answer",
+        "heading": "Start with a question your business can answer well",
+        "paragraphs": [
+          "Write a one-sentence brief naming the reader, their situation and the decision the page should support. Then list what you actually know. Useful inputs can include an owned project capture, a documented process, a controlled test, approved customer questions or a carefully explained comparison. Keep unavailable material separate from the evidence you can publish today.",
+          "Check the existing article library before creating a new URL. If another page already answers the same decision, improve it or give the new piece a clearly different purpose. Here, the service-page checklist explains what an offer should contain. This article explains how to prepare and substantiate an AI-assisted editorial piece. The difference should be visible in the introduction, examples and next action.",
+          "Use one main phrase that describes the subject naturally, such as AI-generated content SEO. Related language should follow the questions being answered: original content, fact checking, editorial review and search intent. Do not force every variation into headings. A keyword is useful when it connects the reader’s wording to the answer, not when it makes a paragraph harder to read."
+        ],
+        "links": [
+          {
+            "label": "The separate checklist for service-page answers",
+            "href": "/insights/ai-search-service-page-checklist/"
+          }
+        ]
+      },
+      {
+        "id": "add-an-original-contribution",
+        "heading": "What counts as original value beyond a rewritten draft?",
+        "paragraphs": [
+          "Originality does not require claiming a discovery nobody has ever made. It can come from a precise example, a useful decision rule or an explanation of what an actual test did and did not show. The contribution needs to change what the reader understands or can do. Changing synonyms while preserving someone else’s structure and examples adds little of your own.",
+          "Google’s helpful-content questions ask whether a page adds original information, analysis or substantial value beyond its sources. Use that as a review prompt, without turning it into an invented scoring system. My proposed contribution checklist below is an editorial aid; it is not a Google ranking checklist or a promise of visibility.",
+          "Pick the evidence that fits the question. An annotated screen can explain a layout decision, while an operating checklist can help someone evaluate a handover. If you only have an illustrative example, label it accurately and make the reasoning useful. Do not fill the evidence gap by inventing a client, interview or success figure."
+        ],
+        "table": {
+          "headers": [
+            "Draft material",
+            "Useful original addition",
+            "Boundary to preserve"
+          ],
+          "rows": [
+            [
+              "A general recommendation",
+              "Explain the decision rule and when it changes.",
+              "Do not present a suggestion as a measured result."
+            ],
+            [
+              "A product or project description",
+              "Show an owned capture and discuss a specific visible choice.",
+              "A demo does not establish a client relationship."
+            ],
+            [
+              "A technical claim",
+              "Link a dated check with its setup and observed behavior.",
+              "A controlled test does not prove every live condition."
+            ],
+            [
+              "A list of options",
+              "Compare them against one explicit business requirement.",
+              "Do not invent a hands-on product test."
+            ],
+            [
+              "A source summary",
+              "Apply the principle to an original, clearly bounded example.",
+              "Preserve attribution and avoid copying the source."
+            ]
+          ]
+        },
+        "links": [
+          {
+            "label": "Google: questions for assessing helpful content",
+            "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+          }
+        ]
+      },
+      {
+        "id": "a-claim-to-evidence-example",
+        "heading": "Worked example: replace a vague claim with a checkable observation",
+        "paragraphs": [
+          "Consider this invented draft sentence: our intelligent enquiry form guarantees that no customer message is lost. It sounds confident, but it contains an absolute delivery promise without evidence. Replacing guarantees with helps would soften the wording without resolving the underlying question: what behavior was actually observed?",
+          "The portfolio has a real, dated evidence record from 1 December 2026. It reports 15 controlled browser checks using synthetic visitor fields and simulated provider and CAPTCHA responses. One recorded condition is HTTP 429: the interface showed rate-limit guidance, retained the draft and did not emit a lead event. That is a specific observation a technical article can explain.",
+          "A supported replacement would be: in the recorded controlled check, a simulated rate-limit response kept the visitor’s draft and showed retry guidance. Keep the date and conditions with that statement. The record explicitly says no real enquiry was sent, so it cannot substantiate inbox arrival, delivery rates or a commercial outcome.",
+          "The downloadable editorial worksheet below shows this claim, its source, a narrower supported sentence and the unresolved questions. It is a new analysis of an existing test record, not a new run of the form tests. This is the difference between making a draft sound more authoritative and giving the reader a reason to trust a particular statement."
+        ],
+        "links": [
+          {
+            "label": "Read the actual form-failure article and conditions",
+            "href": "/insights/enquiry-form-failure-states/"
+          },
+          {
+            "label": "Download the dated claim-to-evidence worksheet",
+            "href": "/evidence/content-evidence-worksheet-2026-12-05.json"
+          }
+        ]
+      },
+      {
+        "id": "a-practical-editing-workflow",
+        "heading": "Use AI for drafting, then review the substance",
+        "paragraphs": [
+          "Give the drafting tool the brief, approved source material and the boundaries of the example. Ask it to identify unanswered questions rather than fill them with plausible detail. A useful first draft can organize information and expose gaps, but the publisher still needs to decide which claims are supported and which should be removed.",
+          "Google’s current generative-content guidance stresses accuracy, quality and relevance, with fact checking that also covers titles, descriptions, structured data and image alternatives. Review the visible article and these supporting fields together. An accurate body does not excuse an exaggerated search title or a cover caption that implies a result you never measured.",
+          "Use a simple review pass: highlight every number, named organization, product capability and statement about an outcome. Attach the supporting source or owned record. Then read the piece for usefulness: does each section advance the reader’s decision? Remove repeated conclusions and paragraphs that merely restate the headline. Where specialist or owner review is needed, record the actual review status rather than inventing a sign-off."
+        ],
+        "links": [
+          {
+            "label": "Google: reviewing generative AI content",
+            "href": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content"
+          }
+        ]
+      },
+      {
+        "id": "when-content-becomes-scaled-abuse",
+        "heading": "Why more AI-written pages are not a content strategy",
+        "paragraphs": [
+          "Google’s scaled-content-abuse policy addresses generating many pages primarily to manipulate rankings while adding little value, regardless of how the pages were made. The policy includes unhelpful AI generation and combining other pages without an original contribution. It is not a rule that every automatically assisted article is spam.",
+          "A practical warning sign is that a proposed page has no answer to: why should this exist alongside the page we already have? Near-identical location pages, repeated question variants and summaries that all reach the same conclusion create work for readers and editors. Before adding a URL, identify the unique decision and the material that supports it.",
+          "Keep the publishing pace within the evidence and review capacity available. One clearly explained process can be more useful to a prospective buyer than several broad trend articles. Revisit older content when the underlying product, provider or operating process changes. Preserve meaningful publication dates and only add an updated date when there has been a real review or revision."
+        ],
+        "links": [
+          {
+            "label": "Google: the scaled-content-abuse policy",
+            "href": "https://developers.google.com/search/docs/essentials/spam-policies#scaled-content"
+          }
+        ]
+      },
+      {
+        "id": "package-the-page-for-search-and-readers",
+        "heading": "Make the finished article easy to find, read and inspect",
+        "paragraphs": [
+          "Use a descriptive title and a direct introduction that answers the main question. Organize the body around the reader’s next questions, with tables where a comparison is easier to scan. Explain the author identity, date and evidence near the article, and keep the source links close to the claims they support.",
+          "Treat the visual as part of the explanation. The cover for this piece is an original concept illustration inspired by the owner-supplied references; it is labelled as AI-assisted artwork. It should not be mistaken for a research photograph or a screenshot proving search performance. Meaningful alt text describes its actual message and objects without repeating a list of SEO keywords.",
+          "Connect the article to a relevant service and a small number of useful next reads. Verify the canonical, delivered HTML, article metadata, mobile layout and links before release. These checks establish that the page is properly presented and reachable under the test conditions. They do not establish a search position. The existing demo-evidence guide explains the same discipline when describing portfolio work."
+        ],
+        "links": [
+          {
+            "label": "Read portfolio examples with the right evidence boundaries",
+            "href": "/insights/portfolio-demo-evidence/"
+          }
+        ]
+      },
+      {
+        "id": "the-final-editorial-decision",
+        "heading": "Before publishing, ask what the reader can do differently",
+        "paragraphs": [
+          "A useful final review starts with the answer, not a detector score. Can the reader make a better decision, repeat a check or ask a more informed question after reading? Can they identify which statements are observed, sourced or illustrative? If the article still works when the adjectives are removed, the substance is probably carrying more of the value.",
+          "Keep a record of the published URL, release date, evidence and unresolved checks. Later, compare real search and reading behavior using the reports you actually have access to. A short burst of impressions or one manual AI answer does not isolate the effect of your editing. Track meaningful enquiries separately from visits and contact clicks.",
+          "For this article, AI assisted research, drafting and concept artwork. The original contribution is the editorial framework and the analysis of an owned, dated evidence record. No separate human editorial sign-off, ranking improvement or AI recommendation is claimed. If you need this kind of review for a business website, Growth Engine provides a place to discuss the page, the evidence and the next useful change."
+        ],
+        "links": [
+          {
+            "label": "Discuss content clarity and evidence through Growth Engine",
+            "href": "/growth/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Google Search Central — Guidance about AI-generated content",
+        "url": "https://developers.google.com/search/blog/2023/02/google-search-and-ai-content?hl=en"
+      },
+      {
+        "title": "Google Search Central — The AI search conversation, 1 December 2026",
+        "url": "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation"
+      },
+      {
+        "title": "Google Search Central — Creating helpful, reliable, people-first content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "title": "Google Search Central — Using generative AI content on your website",
+        "url": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content"
+      },
+      {
+        "title": "Google Search Central — Scaled content abuse",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies#scaled-content"
+      }
+    ]
+  },
+  {
+    "slug": "ai-website-builder-vs-custom-development",
+    "title": "AI Website Builder vs Custom Development: A Buyer’s Guide",
+    "description": "Compare an AI website builder with custom development on editing, integrations, SEO, ownership and ongoing cost. Use one business brief to choose the right fit.",
+    "category": "Website planning",
+    "date": "2026-12-05",
+    "excerpt": "Choose a website approach around the work it needs to do, the people who will maintain it and the requirements you can verify before launch.",
+    "intro": "An AI website builder can suit a business whose pages, editing needs and integrations fit the platform. Custom development becomes worth considering when important requirements need more control or a different operating setup. Compare both against the same brief, including ownership, enquiry handling, maintenance and total cost. A polished first preview is only one part of the decision.",
+    "cover": {
+      "alt": "Build fast. Choose what fits. Black and orange lettering beside ivory boxes on a conveyor and one orange box on a curved track under a lamp.",
+      "caption": "Original AI-assisted concept artwork inspired by the supplied references. The branching track represents choosing an implementation approach, not a product benchmark.",
+      "socialFit": "contain",
+      "poster": [],
+      "tone": "capture"
+    },
+    "related": ["web-development", "landing-page-development"],
+    "relatedReads": [
+      "/blog/business-website-brief/",
+      "/blog/what-affects-website-cost/",
+      "/insights/white-label-handover-checklist/"
+    ],
+    "cta": {
+      "title": "Choose the approach after the requirements are clear.",
+      "text": "Tell me what the website needs to do, who will edit it and which systems it must connect to. We can review whether a platform, a custom build or a combination fits the project.",
+      "message": "Hi Hamid, I read your AI website builder vs custom development guide. I'd like to compare the options against my website requirements and ongoing editing needs."
+    },
+    "sections": [
+      {
+        "id": "what-the-comparison-really-means",
+        "heading": "What has changed about AI website builders?",
+        "paragraphs": [
+          "AI website creation is no longer one uniform category. GoDaddy’s 16 November 2026 Airo AI Builder announcement describes conversational site and app creation with business-tool connections. Its 1 December update also describes expanding conversational domain, email, hosting and store-management tasks. These are provider announcements, not hands-on performance results from this portfolio.",
+          "That makes a simple comparison between a basic template and a developer-built website less useful. Some products combine generated layouts, visual editing, hosting and business features; others generate code that needs its own deployment and operating plan. Check the specific product, plan and account conditions instead of assuming the word AI tells you what you will receive.",
+          "Custom development also does not mean every line must be written without assistance. A developer can use AI while taking responsibility for architecture, integration and verification. The useful comparison is between two proposed delivery and maintenance arrangements. Start by asking what your business needs to operate, then assess how each arrangement would satisfy it."
+        ],
+        "links": [
+          {
+            "label": "GoDaddy: Airo AI Builder announcement, 16 November 2026",
+            "href": "https://aboutus.godaddy.net/newsroom/news-releases/press-release-details/2026/New-GoDaddy-Airo-AI-Builder-Lets-Small-Businesses-Turn-Ideas-into-Websites-and-Apps/default.aspx"
+          },
+          {
+            "label": "GoDaddy: conversational business tools update, 1 December 2026",
+            "href": "https://aboutus.godaddy.net/newsroom/news-releases/press-release-details/2026/GoDaddy-Helps-Entrepreneurs-Turn-Ideas-into-Action-with-ChatGPT-Plugin/default.aspx"
+          }
+        ]
+      },
+      {
+        "id": "compare-the-same-requirements",
+        "heading": "AI website builder vs custom development: compare the same brief",
+        "paragraphs": [
+          "Write the page list, editing responsibilities and important visitor actions before asking for a recommendation. Add the integrations that actually matter: a staffed enquiry inbox, booking provider, product source or approved internal system. Distinguish must-have requirements from ideas that could wait. Otherwise, one option may appear cheaper because it excludes work the other includes.",
+          "Use the following table to compare proposals. It intentionally asks for evidence rather than awarding universal winners. A well-configured platform can meet a requirement that a poorly maintained custom build fails. Conversely, a platform limitation may make a particular custom implementation appropriate. Record the actual answer for the product and project you are considering."
+        ],
+        "table": {
+          "headers": [
+            "Requirement",
+            "Ask of the builder option",
+            "Ask of the custom option"
+          ],
+          "rows": [
+            [
+              "Content editing",
+              "Can the responsible person make the required changes on this plan?",
+              "Is editing included, and how will the person publish safely?"
+            ],
+            [
+              "Design control",
+              "Can the critical layouts and mobile behavior be achieved?",
+              "Which layouts, states and review rounds are included?"
+            ],
+            [
+              "Integrations",
+              "Is the exact connection supported, with the required data flow?",
+              "Who builds, secures and maintains the connection?"
+            ],
+            [
+              "Search and measurement",
+              "Which page controls and reports are available?",
+              "Which controls and events will be implemented and checked?"
+            ],
+            [
+              "Ownership and exit",
+              "What content, data and code can actually leave the platform?",
+              "What source, assets, access and operating notes are handed over?"
+            ],
+            [
+              "Ongoing operation",
+              "Who handles updates, support and extra subscriptions?",
+              "Who maintains dependencies, providers and future changes?"
+            ]
+          ]
+        },
+        "links": [
+          {
+            "label": "Prepare a useful website brief before comparing quotes",
+            "href": "/blog/business-website-brief/"
+          }
+        ]
+      },
+      {
+        "id": "when-a-builder-can-fit",
+        "heading": "When can an AI website builder be the right choice?",
+        "paragraphs": [
+          "A builder can be a sensible candidate when the website’s job is clear and the platform already supports it. A small service site might need accurate pages, an appropriate contact route and an editor the owner can use. The decision depends on the real product capabilities, content and maintenance arrangements, not on the business being small or the first draft being generated quickly.",
+          "Walk through the ordinary weekly tasks before committing. Change a service description, replace a photograph, update an opening time and check the result on a phone. Then try the less convenient tasks: routing an enquiry, correcting a broken link or giving a second team member appropriate access. Confirm which functions depend on paid plans or separate applications.",
+          "A platform can also be useful for an early version with deliberately limited scope. Record what that version must demonstrate and what would trigger a later change. Avoid promising that every future integration will fit. If the first release is successful, the business still needs a credible way to update content, manage enquiries and evaluate its next requirements."
+        ]
+      },
+      {
+        "id": "when-custom-work-is-justified",
+        "heading": "Which requirements justify custom website development?",
+        "paragraphs": [
+          "Consider custom work when an important requirement cannot be met acceptably through the available platform setup. That may involve a distinctive interaction, a controlled integration, a specific publishing workflow or constraints on hosting and data access. Describe the gap in terms someone can verify: which task fails, who needs it and what outcome would count as working?",
+          "Do not commission custom code merely because a design needs to look distinctive. Content direction, photography, typography and careful configuration can make a platform-based site feel individual. Likewise, choosing custom development does not automatically produce good design or reliable operations. Those outcomes depend on the actual work and its review.",
+          "Custom scope should name the interfaces, content model, integrations, testing and operating handover. This portfolio, for example, stores Insights as structured content and generates its article pages and related assets during a build. That is an owned implementation example, not a requirement for every business. An owner who needs frequent independent editing might prefer an appropriate CMS or a platform editor instead."
+        ],
+        "links": [
+          {
+            "label": "See the scope of Hamid’s website development work",
+            "href": "/web-development/"
+          }
+        ]
+      },
+      {
+        "id": "test-one-important-journey",
+        "heading": "Worked example: compare both options on one enquiry journey",
+        "paragraphs": [
+          "Imagine a fictional appointment-based service business. It needs an offer page, a small portfolio and an enquiry form. The operator must receive enough detail to discuss the request. The site must not claim that an appointment is confirmed before a real booking system or staff member has confirmed it. These requirements can be assessed for either delivery approach.",
+          "Ask the builder proposal to demonstrate that journey using the actual plan and integration. Ask the custom proposal to demonstrate the same journey with its proposed setup. Check required fields, mobile use, the recipient and the behavior when a request fails. Keep the evidence separate: seeing a success panel is different from verifying that a message arrived in the intended inbox.",
+          "The downloadable decision worksheet records this illustrative brief, the common acceptance questions and the unresolved requirements. It does not contain product scores, a vendor test or a client result. Its purpose is to stop the comparison changing halfway through: both options need to solve the same business problem.",
+          "Once the important journey is understood, review the visual fit and the wider page list. A convincing preview can help the discussion, but it should not replace the checks on contact handling, editing or ownership. An approved-looking button is only useful when its destination and feedback are appropriate."
+        ],
+        "links": [
+          {
+            "label": "Download the website-approach decision worksheet",
+            "href": "/evidence/website-approach-worksheet-2026-12-05.json"
+          }
+        ]
+      },
+      {
+        "id": "seo-and-ownership",
+        "heading": "What about SEO, ownership and moving the website later?",
+        "paragraphs": [
+          "Neither the label AI-built nor custom-built establishes SEO quality. Google’s starter guide focuses on making useful content discoverable and understandable. Evaluate the delivered pages: titles, descriptions, canonical handling, important links, mobile usability and the ability to update the content. Ask for verification rather than a promise that a particular stack ranks better.",
+          "Ownership needs equally specific questions. A domain registration, the right to your content and the ability to export a functioning website are different things. Wix’s current support page, for example, says its hosted sites need to operate on Wix’s servers, while the content belongs to the creator. That describes Wix’s documented arrangement; it should not be generalized to every AI builder or code-generation product.",
+          "Ask what an export includes: pages, media, structured content, customer data, application logic and configuration may have different rules. For a custom proposal, ask who owns the repository and provider accounts and what happens when the developer steps away. Keep a practical exit plan with the handover, including redirects if public URLs must change."
+        ],
+        "links": [
+          {
+            "label": "Google: the SEO Starter Guide",
+            "href": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+          },
+          {
+            "label": "Wix: hosting and export limitations",
+            "href": "https://support.wix.com/en/article/exporting-or-embedding-your-wix-site-elsewhere"
+          },
+          {
+            "label": "What a usable website handover should include",
+            "href": "/insights/white-label-handover-checklist/"
+          }
+        ]
+      },
+      {
+        "id": "compare-total-cost-and-responsibility",
+        "heading": "Compare total cost and responsibility, not just the first invoice",
+        "paragraphs": [
+          "List setup work, recurring platform or hosting charges, required applications, maintenance and likely changes over an agreed comparison period. Include the time your own team will spend preparing content and operating the site. Use current provider prices and a written project scope; a universal price range can hide important differences in what is included.",
+          "A simple cost worksheet is: setup and content work, plus recurring services, plus agreed maintenance and changes, plus any known migration work. Keep optional items separate and label estimates. Do not combine a discounted introductory subscription for one option with a fully supported custom quote for the other and call it an equivalent comparison.",
+          "Name the person responsible for content accuracy, domain renewal, billing, access and enquiries. A managed platform may handle parts of the infrastructure while your business still manages its content and integrations. A custom developer may provide maintenance if it is agreed, but a handover does not automatically create an ongoing support commitment. Ask what happens when something stops working."
+        ],
+        "links": [
+          {
+            "label": "Understand the factors behind a website quote",
+            "href": "/blog/what-affects-website-cost/"
+          }
+        ]
+      },
+      {
+        "id": "choose-with-evidence",
+        "heading": "How should you make the final choice?",
+        "paragraphs": [
+          "Shortlist the approach that satisfies the must-have requirements with an operating arrangement your team can manage. Where both fit, compare the quality of the proposed work, the editing experience and the ongoing responsibilities. Where neither fits, adjust the scope or investigate a different combination instead of forcing a decision around the first attractive preview.",
+          "A hybrid approach can be reasonable: a designer or developer may configure a platform, build a specific integration or use AI to assist a custom implementation. Make the boundaries explicit so the team knows what the platform manages, what custom code adds and who maintains each part. Do not let the word hybrid conceal an unsupported connection.",
+          "This is a source-checked decision guide with a fictional worked brief, not a ranked product review. It contains no invented subscription prices, delivery promises or hands-on vendor benchmarks. If you want to compare options for a real project, start with the pages, editing needs and one important customer journey. Those details make the recommendation useful."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "GoDaddy — Airo AI Builder announcement, 16 November 2026",
+        "url": "https://aboutus.godaddy.net/newsroom/news-releases/press-release-details/2026/New-GoDaddy-Airo-AI-Builder-Lets-Small-Businesses-Turn-Ideas-into-Websites-and-Apps/default.aspx"
+      },
+      {
+        "title": "GoDaddy — Conversational business tools update, 1 December 2026",
+        "url": "https://aboutus.godaddy.net/newsroom/news-releases/press-release-details/2026/GoDaddy-Helps-Entrepreneurs-Turn-Ideas-into-Action-with-ChatGPT-Plugin/default.aspx"
+      },
+      {
+        "title": "Wix Help Center — Exporting or embedding your Wix site elsewhere",
+        "url": "https://support.wix.com/en/article/exporting-or-embedding-your-wix-site-elsewhere"
+      },
+      {
+        "title": "Google Search Central — SEO Starter Guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      }
+    ]
+  },
+  {
     "slug": "ai-search-service-page-checklist",
     "title": "AI Search Visibility: A Service-Page Checklist",
     "description": "Improve a service page for AI search with clear scope, real evidence, useful buyer answers and current Google eligibility and measurement checks.",

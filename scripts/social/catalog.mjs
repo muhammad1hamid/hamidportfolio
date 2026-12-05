@@ -72,6 +72,7 @@ export async function socialCatalog() {
       label: "HAMID Insights",
       line: insight.category,
       source: `/images/insights/${insight.slug}.webp`,
+      ...(insight.cover.socialFit ? { imageFit: insight.cover.socialFit } : {}),
       alt: `${insight.title}. ${insight.cover.alt}`,
     });
   for (const project of storyProjects)

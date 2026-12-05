@@ -1,0 +1,64 @@
+{
+  "title": "AI website builder and custom development: one-brief decision worksheet",
+  "prepared": "2026-12-05",
+  "article": "https://itshamid.com/insights/ai-website-builder-vs-custom-development/",
+  "classification": "Original illustrative planning worksheet; not a vendor benchmark",
+  "fictionalBrief": {
+    "business": "A fictional appointment-based service business",
+    "pages": ["Offer page", "Small portfolio", "Project enquiry"],
+    "editingOwner": "A named business operator, to be confirmed",
+    "primaryJourney": "Understand the offer, view relevant examples and send a sufficiently detailed enquiry.",
+    "bookingBoundary": "The site must not claim an appointment is confirmed before a real booking system or staff member confirms it."
+  },
+  "comparisonRule": "Evaluate both proposals against this same brief, using the actual product plan and implementation.",
+  "requirements": [
+    {
+      "id": "editing",
+      "question": "Can the responsible operator update the service description and images?",
+      "evidenceNeeded": "Demonstrate the editing and publishing journey on the proposed setup."
+    },
+    {
+      "id": "mobile",
+      "question": "Can a phone user understand the offer and use the enquiry form?",
+      "evidenceNeeded": "Check actual layouts, fields, feedback and contact destinations at agreed narrow widths."
+    },
+    {
+      "id": "delivery",
+      "question": "Where does the enquiry go, and what does its confirmation establish?",
+      "evidenceNeeded": "Verify the recipient and provider behavior separately from inbox arrival; record account checks still required."
+    },
+    {
+      "id": "failure",
+      "question": "What happens when a request fails or its outcome is unknown?",
+      "evidenceNeeded": "Exercise the relevant failure and retry states without displaying false success."
+    },
+    {
+      "id": "search",
+      "question": "Are important pages reachable, descriptive and maintainable?",
+      "evidenceNeeded": "Inspect the actual response, titles, links, canonical and content controls."
+    },
+    {
+      "id": "exit",
+      "question": "Which source, content, data and accounts can be handed over or moved?",
+      "evidenceNeeded": "Read current product rules and the written project handover scope."
+    },
+    {
+      "id": "cost",
+      "question": "What work and recurring services are included over the same comparison period?",
+      "evidenceNeeded": "Use a current provider quote and scoped project proposal; label optional items and estimates."
+    }
+  ],
+  "unresolvedBeforeARealRecommendation": [
+    "Actual business page list and content readiness",
+    "Specific builder, plan and integration requirements",
+    "Authorized editing, publishing and account owners",
+    "Budget, recurring services and maintenance agreement",
+    "Provider and inbox configuration",
+    "Measured results from any actual implementation trial"
+  ],
+  "limits": [
+    "No builder or custom proposal was implemented or benchmarked for this worksheet.",
+    "No prices, delivery times, vendor scores, customer relationships or business outcomes are asserted.",
+    "This planning record does not make either approach a universal winner."
+  ]
+}

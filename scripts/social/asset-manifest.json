@@ -2133,6 +2133,126 @@
       ]
     },
     {
+      "path": "/insights/ai-generated-content-seo/",
+      "kind": "editorial",
+      "headline": [
+        "AI-Generated Content SEO: How to Add Original Value"
+      ],
+      "label": "HAMID Insights",
+      "line": "Content strategy",
+      "source": "/images/insights/ai-generated-content-seo.webp",
+      "imageFit": "contain",
+      "alt": "AI-Generated Content SEO: How to Add Original Value. AI can draft. Make it original. Bold black and orange lettering beside one tall orange pencil among grey pencils on a warm cream background.",
+      "image": "/images/social/hamid-insights-ai-generated-content-seo-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 89286,
+      "sha256": "a0b6adbbd56fd5b31fd38b92a2a67a01de56f7acfe1df1e59abab4c3874b1a03",
+      "textFrames": [
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "HAMID Insights",
+          "x": 66,
+          "y": 151,
+          "width": 118,
+          "height": 17,
+          "size": 17
+        },
+        {
+          "text": "AI-Generated Content SEO: How to Add Original Value",
+          "x": 62,
+          "y": 220,
+          "width": 536,
+          "height": 209,
+          "size": 56
+        },
+        {
+          "text": "Content strategy",
+          "x": 66,
+          "y": 509,
+          "width": 145,
+          "height": 17,
+          "size": 18
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
+      "path": "/insights/ai-website-builder-vs-custom-development/",
+      "kind": "editorial",
+      "headline": [
+        "AI Website Builder vs Custom Development: A Buyer’s Guide"
+      ],
+      "label": "HAMID Insights",
+      "line": "Website planning",
+      "source": "/images/insights/ai-website-builder-vs-custom-development.webp",
+      "imageFit": "contain",
+      "alt": "AI Website Builder vs Custom Development: A Buyer’s Guide. Build fast. Choose what fits. Black and orange lettering beside ivory boxes on a conveyor and one orange box on a curved track under a lamp.",
+      "image": "/images/social/hamid-insights-ai-website-builder-vs-custom-development-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 99547,
+      "sha256": "bf80dc502d57bbee1480e3354bcb69a464a610c6c3ea3aab7285ace7d7ef2958",
+      "textFrames": [
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "HAMID Insights",
+          "x": 66,
+          "y": 151,
+          "width": 118,
+          "height": 17,
+          "size": 17
+        },
+        {
+          "text": "AI Website Builder vs Custom Development: A Buyer’s Guide",
+          "x": 62,
+          "y": 220,
+          "width": 532,
+          "height": 195,
+          "size": 52
+        },
+        {
+          "text": "Website planning",
+          "x": 66,
+          "y": 509,
+          "width": 145,
+          "height": 17,
+          "size": 18
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
       "path": "/insights/ai-search-service-page-checklist/",
       "kind": "editorial",
       "headline": [

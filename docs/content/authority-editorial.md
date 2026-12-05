@@ -47,6 +47,18 @@ Copy these fields into the editorial ticket. Keep one reader question per articl
 
 ## Draft briefs for the next evidence pieces
 
+### AI-assisted editorial content with an original contribution
+
+**Canonical route** `/insights/ai-generated-content-seo/` · **Audience** business owners and content leads · **Pillar** Growth Engine · **Prepared** 5 December 2026
+
+This guide addresses the editorial process between a first AI-assisted draft and a useful, supported article. It complements the service-page answer checklist instead of repeating its intent. Current Google sources support the policy discussion; the original contribution is a claim-to-evidence worksheet using the owned 1 December form-test record with explicit conditions and limits. Reference-inspired cream/orange concept art is a new composition with truthful captions. No ranking result, detector claim or new live form test is asserted. See [the editorial and release record](articles-2026-12-05.md).
+
+### Choosing an AI builder or custom website implementation
+
+**Canonical route** `/insights/ai-website-builder-vs-custom-development/` · **Audience** business owners comparing delivery approaches · **Pillar** Web Experiences · **Prepared** 5 December 2026
+
+This comparison asks how both approaches satisfy the same requirements, distinct from the existing landing-page/full-site scope guide and website quote checklist. Recent provider announcements establish timeliness; current provider and Google documentation supports the narrow platform and SEO facts. An original fictional brief and downloadable worksheet provide an actionable comparison without invented product scores, prices or hands-on tests. The artwork follows the owner's supplied concept references with a new landscape composition. See [the editorial and release record](articles-2026-12-05.md).
+
 ### Current AI-search service-page review
 
 **Canonical route** `/insights/ai-search-service-page-checklist/` · **Audience** service business owners · **Pillar** Growth Engine · **Prepared** 2 December 2026

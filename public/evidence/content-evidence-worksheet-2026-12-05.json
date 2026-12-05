@@ -1,0 +1,42 @@
+{
+  "title": "An editorial claim-to-evidence worksheet",
+  "prepared": "2026-12-05",
+  "article": "https://itshamid.com/insights/ai-generated-content-seo/",
+  "classification": "Original editorial analysis of an existing controlled test record",
+  "inventedDraft": "Our intelligent enquiry form guarantees that no customer message is lost.",
+  "editorialIssue": "An absolute delivery claim is not supported by controlled interface checks.",
+  "source": {
+    "url": "https://itshamid.com/evidence/enquiry-form-checks-2026-12-01.json",
+    "file": "public/evidence/enquiry-form-checks-2026-12-01.json",
+    "fileSha256": "6d0389e5e7f93322da758f6588b0097025ce47591ca942fd30be01628d1d4445",
+    "repositoryRevision": "befb04514aaaa9de1d45410fb1a9e424a759abc7",
+    "checkedOn": "2026-12-01",
+    "checksPassed": 15,
+    "environment": "Local production export in Chromium; provider and CAPTCHA responses replaced by test fixtures.",
+    "observedCondition": {
+      "condition": "HTTP 429",
+      "observed": "Rate-limit guidance shown; draft retained; no generate_lead event."
+    },
+    "limitation": "Synthetic visitor fields and simulated responses only. No real enquiry was sent. These results do not verify live CAPTCHA, provider account configuration, recipient inbox arrival, delivery rates or business outcomes."
+  },
+  "supportedReplacement": "In the recorded controlled check, a simulated rate-limit response kept the visitor’s draft and showed retry guidance.",
+  "requiredContext": "The source records local Chromium checks with synthetic fields and simulated provider and CAPTCHA responses on 1 December 2026.",
+  "unresolved": [
+    "Live CAPTCHA behavior",
+    "Provider account configuration",
+    "Recipient inbox arrival",
+    "Delivery rates",
+    "Qualified enquiries and business outcomes"
+  ],
+  "editorialReviewQuestions": [
+    "Does the sentence identify an observed behavior or make a broader claim?",
+    "Can the reader inspect the supporting record and its date?",
+    "Are synthetic conditions and unresolved checks visible?",
+    "Does the new explanation help the reader make a decision?"
+  ],
+  "limits": [
+    "The draft sentence is invented for this example and was not taken from a published client page.",
+    "The source checks were recorded on 1 December 2026; they were not rerun for this editorial worksheet.",
+    "This analysis demonstrates evidence boundaries, not an improvement in rankings or delivery performance."
+  ]
+}

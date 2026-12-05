@@ -73,9 +73,21 @@ function vector(svg, left = 0, top = 0) {
   layers.push({ input: Buffer.from(svg), left, top });
 }
 
-async function image(source, x, y, width, height, position = "north") {
+async function image(
+  source,
+  x,
+  y,
+  width,
+  height,
+  position = "north",
+  fit = "cover",
+) {
   const buffer = await sharp(`public${source}`)
-    .resize(width, height, { fit: "cover", position })
+    .resize(width, height, {
+      fit,
+      position: fit === "contain" ? "centre" : position,
+      background: colors.background,
+    })
     .png()
     .toBuffer();
   layers.push({ input: buffer, left: x, top: y });
@@ -138,7 +150,7 @@ for (const card of catalog) {
     await image("/images/projects/ink-grail.webp", 906, 137, 230, 170);
     await image("/images/projects/qadeer-jewellers.webp", 640, 326, 496, 210);
   } else if (card.kind === "project" || card.kind === "editorial") {
-    await image(card.source, 650, 155, 486, 338);
+    await image(card.source, 650, 155, 486, 338, "north", card.imageFit);
     vector(
       '<svg xmlns="http://www.w3.org/2000/svg" width="486" height="338"><rect x=".5" y=".5" width="485" height="337" fill="none" stroke="#63635c" stroke-width="1"/></svg>',
       650,
