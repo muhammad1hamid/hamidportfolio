@@ -166,6 +166,7 @@ The compatible audit fix updates the lockfile to Next.js 16.5.0 and fixes affect
 | `scripts/qa-architect-browser.mjs` | Complete journeys, errors, exports, accessibility, responsive and production-origin privacy checks |
 | `scripts/qa-architect-exports.mjs` | Actual PDF/SVG generation, text/page/baseline checks and all-page rasterization |
 | `scripts/qa-architect-performance.mjs` | Measured graph/PDF lazy-loading boundaries on actual compiled assets |
+| `scripts/qa-architect-touch.mjs` | Native emulated-phone onboarding, editing, two-finger zoom, panning, simulation and PDF download |
 | `scripts/qa-seo.mjs` | Validates linked noindex studio separately from canonical sitemap pages |
 | `scripts/qa-conversation.mjs` | Includes the new feature folder in its isolated contact-build fixture |
 | `scripts/qa-performance.mjs` | Uses the current shared FAQ selector in the existing performance test |
@@ -185,11 +186,12 @@ The compatible audit fix updates the lockfile to Next.js 16.5.0 and fixes affect
 | Accessibility | Axe WCAG 2/2.1/2.2 AA checks on public pages, canvas, simulator, report and mobile inspector/report; keyboard editing and Escape tested |
 | PDFs | Restaurant 13 pages, clinic 13 pages, long custom 28 pages; actual downloaded browser PDFs, editable JSON, SVG and printable view also verified |
 | PDF safety/quality | Text extraction, baseline bounds, numbering, long-content pagination, unsupported-font error and SVG escaping passed; all 54 fixture pages rendered for inspection |
-| Public SEO | 55 pages, 117 real assets, no failures; studio verified separately as noindex/excluded |
+| Public SEO | Clean release: 55 pages, 112 linked assets, no failures; studio verified separately as noindex/excluded |
 | Social previews | 6/6 checks, 55 pages and 56 images; original portfolio portrait remains intact |
 | Existing contact/agency/planner | 15/15 controlled regression checks; 12/12 existing server tests |
 | Existing cinematic intro | 17 checks passed, including seven viewport sizes, one-second hold, upward exit, skip/focus, reduced motion and navigation/failure safety |
 | Resource boundaries | Homepage/product/explorer exclude graph and PDF vendor code; Canvas and PDF load only on request |
+| Phone touch input | Four checks passed with mobile emulation: discovery/editing, native touch pan + two-finger pinch + fit, simulation/human handoff and actual PDF download |
 | Dependency audit | Zero reported vulnerabilities |
 
 The style inspector found no studio findings after the refinements (the existing HAMID wordmark symbol is an explicit brand exception). Marketing inspector suggestions are not blindly applied: the locked italic heading treatment, header CTA beam, shared numbered FAQ, fine editorial rules and product-interface visual are preserved. Its generic FAQ contrast calculation ignores the separate dark panel; Axe and actual screenshots are used to assess the real rendered result. Marketing copy readability and immediate title visibility were improved. Quiet editorial spacing, the absence of unrelated footage and the existing FAQ palette are intentional.
@@ -211,6 +213,7 @@ npm run test:architect-engine
 $env:QA_BASE_URL='http://127.0.0.1:3000'
 npm run test:architect-browser
 npm run test:architect-performance
+npm run test:architect-touch
 npm run test:seo
 npm run test:social
 npm run test:origin
@@ -219,3 +222,11 @@ npm run test:origin
 The export inspection additionally requires Poppler's `pdfinfo`/`pdftoppm` and Python `pypdf` on the test environment's paths. Set `PYTHONPATH` to a task-specific dependency directory if needed, then run `npm run test:architect-exports` after the engine suite. These are test-only tools; the deployed application does not require Python or Poppler.
 
 Actual local artifacts are under ignored `qa-output/architect/`: browser/resource/viewport reports, desktop/tablet/mobile screenshots, downloaded files and the all-page PDF images. The supplied script names reproduce them. Account/provider credentials are not needed for the planner tests. Contact acceptance/failure and CAPTCHA regression tests are controlled fixtures and do not send real messages.
+
+## Clean release verification — 5 December 2026
+
+The functional code was committed as `5762864` (following the feature commit `cf65eda`) and checked in a separate detached worktree, `D:/Hamid/hamid portfolio/architect-release`. This excludes all four pre-existing process-timeline file edits and untracked process imagery. A fresh `npm ci --ignore-scripts` installed the locked dependencies and reported zero vulnerabilities. The exact clean application passed the production build and TypeScript, 27 engine checks, all 10 browser journey groups, 72 studio module/viewport observations, 18 public-page/viewport observations, 55-page SEO, all six social-preview groups, lazy-loading resource checks, all 17 existing intro checks and actual 54-page PDF fixture generation. A separate phone journey verified native touch panning and two-finger pinch zoom, graph editing, human handoff and a genuine PDF download against that same build.
+
+Windows sandbox restrictions initially blocked Next.js worker directory creation and canceled Chromium's temporary downloads. The final build and download-dependent browser checks were repeated with normal process/file access and passed. These were local synthetic tests with external browser requests blocked, not real messages or account operations. The clean release evidence is retained at `qa-output/architect-clean-artifacts/`, with the touch report under `qa-output/architect/touch-report.json`. Public SEO resolves 112 linked assets in the clean release; the earlier working tree resolved 117 because of the unrelated local process visuals.
+
+Final refinements open the graph at a readable scale on its first three steps, retain a whole-graph Fit control, and dismiss transient status notices after 5.5 seconds. The production code is unchanged by the subsequent documentation and touch-test commit. Deployment status is verified separately after the authorized GitHub push; a successful local build alone is not a live-site confirmation.

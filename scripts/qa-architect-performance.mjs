@@ -81,13 +81,11 @@ try {
   await page.locator(".aa-module h1").waitFor();
   const project = sampleProject();
   project.preferences.module = "workflow";
-  await page
-    .locator('input[type="file"]')
-    .setInputFiles({
-      name: "fixture.json",
-      mimeType: "application/json",
-      buffer: Buffer.from(JSON.stringify(project)),
-    });
+  await page.locator('input[type="file"]').setInputFiles({
+    name: "fixture.json",
+    mimeType: "application/json",
+    buffer: Buffer.from(JSON.stringify(project)),
+  });
   await page
     .getByRole("dialog")
     .getByRole("button", { name: "Replace workspace", exact: true })

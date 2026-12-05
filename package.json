@@ -30,7 +30,8 @@
     "test:architect-engine": "node scripts/qa-architect-engine.mjs",
     "test:architect-browser": "node scripts/qa-architect-browser.mjs",
     "test:architect-exports": "node scripts/qa-architect-exports.mjs",
-    "test:architect-performance": "node scripts/qa-architect-performance.mjs"
+    "test:architect-performance": "node scripts/qa-architect-performance.mjs",
+    "test:architect-touch": "node scripts/qa-architect-touch.mjs"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "5.3.0",
