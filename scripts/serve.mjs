@@ -25,6 +25,7 @@ const types = {
   ".svg": "image/svg+xml",
   ".woff": "font/woff",
   ".woff2": "font/woff2",
+  ".ttf": "font/ttf",
   ".txt": "text/plain",
   ".xml": "application/xml",
 };
@@ -34,6 +35,10 @@ const server = http
     res.setHeader("Referrer-Policy", "strict-origin-when-cross-origin");
     res.setHeader("Cache-Control", "no-cache");
     const pathname = req.url?.split("?", 1)[0];
+    if (/^\/labs\/automation-architect\/studio\/?$/.test(pathname || "")) {
+      res.setHeader("X-Robots-Tag", "noindex, nofollow, noarchive, nosnippet");
+      res.setHeader("Cache-Control", "no-store");
+    }
     if (pathname === "/api/enquiry/" || pathname === "/api/enquiry") {
       try {
         const request = new Request("http://127.0.0.1/api/enquiry/", {

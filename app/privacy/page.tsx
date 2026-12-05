@@ -90,6 +90,28 @@ export default function PrivacyPage() {
         </p>
       </section>
       <section className="content-section">
+        <h2>HAMID Labs Automation Architect</h2>
+        <p>
+          The Automation Architect studio plans and simulates workflows locally.
+          It saves a modest project in this browser and does not synchronize it
+          across devices. The studio excludes the website’s marketing analytics,
+          session recording and third-party account connections. Downloads are
+          generated on your device without an email gate. Use synthetic examples
+          and operational estimates; do not enter customer records, patient
+          information, passwords or API credentials. Browser clearing, private
+          browsing or storage limits can remove local work, so keep a JSON
+          backup.
+        </p>
+        <p>
+          Clear saved project removes this tool’s stored project from this
+          browser. Nothing is automatically sent to Hamid. If you explicitly
+          open a reviewed WhatsApp summary, WhatsApp receives the text you
+          chose. Contacting Hamid without sharing a project is also available.
+          Normal hosting request logs still apply to page and asset requests;
+          they do not contain studio inputs.
+        </p>
+      </section>
+      <section className="content-section">
         <h2>Ask about your information</h2>
         <p>
           Contact me to ask what enquiry information I have, correct it or

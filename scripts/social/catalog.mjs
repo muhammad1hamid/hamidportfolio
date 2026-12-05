@@ -95,6 +95,8 @@ export async function socialCatalog() {
       "/testimonials/abdullah-abbasii/": ["Abdullah", "Abbasii."],
       "/testimonials/usman/": ["Usman.", "Prestige Media."],
       "/editorial-policy/": ["Clear examples.", "Honest context."],
+      "/labs/": ["Useful ideas.", "Working tools."],
+      "/labs/automation-architect/": ["Build a smarter", "way to work."],
     };
     records.push({
       path: page.path,
@@ -104,9 +106,11 @@ export async function socialCatalog() {
       line: page.path.includes("testimonials")
         ? "Supplied client video perspectives"
         : "Practical decisions · Clear next steps",
-      nodes: page.path.includes("testimonials")
-        ? ["A conversation", "A perspective", "A real person"]
-        : ["Question", "Context", "Next step"],
+      nodes: page.path.startsWith("/labs/")
+        ? ["Discover", "Design & test", "Keep the blueprint"]
+        : page.path.includes("testimonials")
+          ? ["A conversation", "A perspective", "A real person"]
+          : ["Question", "Context", "Next step"],
       alt: `${page.title.replace(/ \| Hamid$/, "")} — a dedicated HAMID editorial preview.`,
     });
   }

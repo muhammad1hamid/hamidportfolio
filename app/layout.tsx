@@ -3,6 +3,10 @@ import { site } from "@/data/site";
 import { Navigation } from "@/components/layout/Navigation";
 import { Footer } from "@/components/layout/Footer";
 import { RouteFooter } from "@/components/layout/RouteFooter";
+import {
+  PortfolioChrome,
+  PublicAnalyticsScript,
+} from "@/components/layout/PortfolioChrome";
 import { Experience } from "@/components/motion/Experience";
 import { SignatureIntro } from "@/components/motion/SignatureIntro";
 import { originBootstrap } from "@/components/motion/origin-session";
@@ -30,6 +34,7 @@ import "./projects.css";
 
 const tagManager = `
   (function (w, d) {
+    if (/^\\/labs\\/automation-architect\\/studio\\/?$/.test(w.location.pathname)) return;
     if (w.location.origin !== ${JSON.stringify(site.url)}) return;
 
     w.dataLayer = w.dataLayer || [];
@@ -123,27 +128,32 @@ export default function RootLayout({
             dangerouslySetInnerHTML={{ __html: tagManager }}
           />
         )}
-        {!site.noindex && (
-          <script
-            src="https://analytics.ahrefs.com/analytics.js"
-            data-key="L1aEAAdlomx6G0yGbFaaUA"
-            async
-          />
-        )}
+        {!site.noindex && <PublicAnalyticsScript />}
       </head>
       <body suppressHydrationWarning>
-        <SignatureIntro />
-        <a href="#main" className="skip-link">
-          Skip to content
-        </a>
-        <Navigation />
-        <Experience />
-        {children}
-        <RouteFooter>
-          <Footer />
-        </RouteFooter>
+        <PortfolioChrome
+          header={
+            <>
+              <SignatureIntro />
+              <a href="#main" className="skip-link">
+                Skip to content
+              </a>
+              <Navigation />
+              <Experience />
+            </>
+          }
+          footer={
+            <>
+              <RouteFooter>
+                <Footer />
+              </RouteFooter>
+              {!site.noindex && <Analytics />}
+            </>
+          }
+        >
+          {children}
+        </PortfolioChrome>
         <JsonLd data={entityGraph} />
-        {!site.noindex && <Analytics />}
       </body>
     </html>
   );

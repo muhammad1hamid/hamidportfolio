@@ -32,13 +32,20 @@ try {
     await page.addInitScript(() => {
       window.lab = { lcp: 0, cls: 0, longTasks: [] };
       window.tapDurations = [];
-      new PerformanceObserver(list => {
-        for (const entry of list.getEntries()) if (entry.interactionId) window.tapDurations.push(entry.duration);
+      new PerformanceObserver((list) => {
+        for (const entry of list.getEntries())
+          if (entry.interactionId) window.tapDurations.push(entry.duration);
       }).observe({ type: "event", buffered: true, durationThreshold: 16 });
       new PerformanceObserver((list) => {
         for (const entry of list.getEntries()) {
           window.lab.lcp = entry.startTime;
-          window.lab.lcpElement = { tag: entry.element?.tagName, className: entry.element?.className, url: entry.url, loadTime: entry.loadTime, renderTime: entry.renderTime };
+          window.lab.lcpElement = {
+            tag: entry.element?.tagName,
+            className: entry.element?.className,
+            url: entry.url,
+            loadTime: entry.loadTime,
+            renderTime: entry.renderTime,
+          };
         }
       }).observe({ type: "largest-contentful-paint", buffered: true });
       let sessionStart = 0,
@@ -89,30 +96,37 @@ try {
             .filter((t) => t.start < 10000)
             .reduce((total, t) => total + Math.max(0, t.duration - 50), 0),
           portrait: document.querySelector(".hero-portrait img")?.currentSrc,
-          resourceTimings: resources.map(resource => ({ url: resource.name, start: resource.startTime, end: resource.responseEnd, bytes: resource.transferSize })),
+          resourceTimings: resources.map((resource) => ({
+            url: resource.name,
+            start: resource.startTime,
+            end: resource.responseEnd,
+            bytes: resource.transferSize,
+          })),
         };
       }),
     );
     if (label !== "baseline") {
       await page.getByRole("button", { name: "Open navigation" }).click();
       await page.getByRole("button", { name: "Close navigation" }).click();
-      await page.locator(".faq-item button").first().click();
-      await page.locator(".faq-item button").first().click();
+      await page.locator("[data-faq-item] button").first().click();
+      await page.locator("[data-faq-item] button").first().click();
       await page.waitForTimeout(300);
-      runs.at(-1).sampledTapLatencyMs = await page.evaluate(() => Math.max(0, ...window.tapDurations));
+      runs.at(-1).sampledTapLatencyMs = await page.evaluate(() =>
+        Math.max(0, ...window.tapDurations),
+      );
     }
     await context.close();
   }
 } finally {
   await browser.close();
 }
-const median = (key) => runs.map((r) => r[key]).sort((a, b) => a - b)[Math.floor(runs.length / 2)];
+const median = (key) =>
+  runs.map((r) => r[key]).sort((a, b) => a - b)[Math.floor(runs.length / 2)];
 const result = {
   label,
   base,
   date: new Date().toISOString(),
-  conditions:
-    `Chrome, cold contexts, 390×844, 4× CPU throttle, 150ms latency, 1.6Mbps download, ${runCount} runs; local static server`,
+  conditions: `Chrome, cold contexts, 390×844, 4× CPU throttle, 150ms latency, 1.6Mbps download, ${runCount} runs; local static server`,
   median: Object.fromEntries(
     [
       "lcp",

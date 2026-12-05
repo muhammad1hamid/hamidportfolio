@@ -40,5 +40,17 @@
     "title": "How Portfolio Examples & Guides Are Presented | Hamid",
     "description": "How Hamid distinguishes demo projects, client testimonials, planning advice and measured results, and how to request a correction.",
     "label": "Content standards"
+  },
+  {
+    "path": "/labs/",
+    "title": "HAMID LABS — Practical Business Tools",
+    "description": "Explore browser-based planning tools by Muhammad Hamid. Design a business automation workflow, test a simulation and download a useful implementation blueprint.",
+    "label": "HAMID LABS"
+  },
+  {
+    "path": "/labs/automation-architect/",
+    "title": "Free Business Automation Planner — AI Automation Architect | Hamid",
+    "description": "Discover automation opportunities, edit workflows, simulate business requests and estimate operational time value. Free browser-local planning with PDF and JSON exports.",
+    "label": "AI Business Automation Architect"
   }
 ]

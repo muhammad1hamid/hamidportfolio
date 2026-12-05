@@ -21,6 +21,16 @@
   ],
   "headers": [
     {
+      "source": "/labs/automation-architect/studio/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive, nosnippet"
+        },
+        { "key": "Cache-Control", "value": "no-store" }
+      ]
+    },
+    {
       "source": "/images/social/(.*)",
       "headers": [
         {

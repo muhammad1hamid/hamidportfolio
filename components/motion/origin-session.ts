@@ -23,6 +23,9 @@ declare global {
 // skip button even while React starts. The watchdog also works without React.
 export const originBootstrap = `
 (() => {
+  // Labs is an immediate-use product workspace. Keep the cinematic portfolio
+  // entrance on the existing portfolio routes, without gating the new tool.
+  if (/^\\/labs(?:\\/|$)/.test(location.pathname)) return;
   const root = document.documentElement;
   const preference = matchMedia(${JSON.stringify(originMotionQuery)});
   const connection = navigator.connection;

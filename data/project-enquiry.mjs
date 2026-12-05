@@ -87,6 +87,7 @@ const sources = Object.freeze([
   "work",
   "growth",
   "planner",
+  "architect",
   "agency",
 ]);
 const control = /[\x00-\x1f\x7f]/;

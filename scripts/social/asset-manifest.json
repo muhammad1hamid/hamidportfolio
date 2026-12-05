@@ -3980,6 +3980,198 @@
           "size": 20
         }
       ]
+    },
+    {
+      "path": "/labs/",
+      "kind": "diagram",
+      "headline": [
+        "Useful ideas.",
+        "Working tools."
+      ],
+      "label": "HAMID LABS",
+      "line": "Practical decisions · Clear next steps",
+      "nodes": [
+        "Discover",
+        "Design & test",
+        "Keep the blueprint"
+      ],
+      "alt": "HAMID LABS — Practical Business Tools — a dedicated HAMID editorial preview.",
+      "image": "/images/social/hamid-labs-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 58448,
+      "sha256": "32ad53d99cb488c1542b61515f6cde9bcccc399d234d5744628e996011119ba9",
+      "textFrames": [
+        {
+          "text": "Discover",
+          "x": 736,
+          "y": 190,
+          "width": 102,
+          "height": 18,
+          "size": 25
+        },
+        {
+          "text": "Design & test",
+          "x": 736,
+          "y": 310,
+          "width": 155,
+          "height": 24,
+          "size": 25
+        },
+        {
+          "text": "Keep the blueprint",
+          "x": 736,
+          "y": 430,
+          "width": 218,
+          "height": 24,
+          "size": 25
+        },
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "HAMID LABS",
+          "x": 66,
+          "y": 151,
+          "width": 96,
+          "height": 13,
+          "size": 17
+        },
+        {
+          "text": "Useful ideas.",
+          "x": 62,
+          "y": 226,
+          "width": 395,
+          "height": 52,
+          "size": 68
+        },
+        {
+          "text": "Working tools.",
+          "x": 64,
+          "y": 342,
+          "width": 412,
+          "height": 85,
+          "size": 88
+        },
+        {
+          "text": "Practical decisions · Clear next steps",
+          "x": 66,
+          "y": 509,
+          "width": 301,
+          "height": 17,
+          "size": 18
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
+      "path": "/labs/automation-architect/",
+      "kind": "diagram",
+      "headline": [
+        "Build a smarter",
+        "way to work."
+      ],
+      "label": "AI Business Automation Architect",
+      "line": "Practical decisions · Clear next steps",
+      "nodes": [
+        "Discover",
+        "Design & test",
+        "Keep the blueprint"
+      ],
+      "alt": "Free Business Automation Planner — AI Automation Architect — a dedicated HAMID editorial preview.",
+      "image": "/images/social/hamid-labs-automation-architect-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 57442,
+      "sha256": "d0c918c5aaa130925112a2ee6686656ab71dfb59e6e5edab4ba42d3139903c88",
+      "textFrames": [
+        {
+          "text": "Discover",
+          "x": 736,
+          "y": 190,
+          "width": 102,
+          "height": 18,
+          "size": 25
+        },
+        {
+          "text": "Design & test",
+          "x": 736,
+          "y": 310,
+          "width": 155,
+          "height": 24,
+          "size": 25
+        },
+        {
+          "text": "Keep the blueprint",
+          "x": 736,
+          "y": 430,
+          "width": 218,
+          "height": 24,
+          "size": 25
+        },
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "AI Business Automation Architect",
+          "x": 66,
+          "y": 151,
+          "width": 265,
+          "height": 13,
+          "size": 17
+        },
+        {
+          "text": "Build a smarter",
+          "x": 62,
+          "y": 226,
+          "width": 463,
+          "height": 51,
+          "size": 68
+        },
+        {
+          "text": "way to work.",
+          "x": 64,
+          "y": 342,
+          "width": 378,
+          "height": 85,
+          "size": 88
+        },
+        {
+          "text": "Practical decisions · Clear next steps",
+          "x": 66,
+          "y": 509,
+          "width": 301,
+          "height": 17,
+          "size": 18
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
     }
   ]
 }

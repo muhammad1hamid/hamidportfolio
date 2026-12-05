@@ -36,6 +36,7 @@ export function Footer() {
           ["Guides", "/blog/"],
           ["Questions", "/answers/"],
           ["Website planner", "/plan/"],
+          ["HAMID Labs", "/labs/"],
           ["Enquiry demo", "/demos/enquiry-assistant/"],
           ["About Hamid", "/about/"],
           ["Contact", "/contact/"],

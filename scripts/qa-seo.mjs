@@ -208,6 +208,21 @@ try {
     for (const href of record.links) {
       const url = new URL(href, base + record.path);
       if (![new URL(base).origin, origin].includes(url.origin)) continue;
+      if (/^\/labs\/automation-architect\/studio\/?$/.test(url.pathname)) {
+        const response = await fetch(base + url.pathname);
+        assert.equal(response.status, 200, "linked private studio resolves");
+        const html = await response.text();
+        assert.match(
+          html,
+          /name="robots" content="[^"]*noindex/,
+          "studio explicitly noindex",
+        );
+        assert.ok(
+          !paths.includes(url.pathname),
+          "private studio excluded from sitemap",
+        );
+        continue;
+      }
       // Downloadable evidence and images are public assets, not sitemap pages.
       // They still have to resolve successfully in the asset check below.
       const isPublicEvidence =

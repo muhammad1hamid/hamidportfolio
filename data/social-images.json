@@ -369,5 +369,19 @@
     "width": 1200,
     "height": 630,
     "type": "image/jpeg"
+  },
+  "/labs/": {
+    "image": "/images/social/hamid-labs-v2.jpg",
+    "alt": "HAMID LABS — Practical Business Tools — a dedicated HAMID editorial preview.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg"
+  },
+  "/labs/automation-architect/": {
+    "image": "/images/social/hamid-labs-automation-architect-v2.jpg",
+    "alt": "Free Business Automation Planner — AI Automation Architect — a dedicated HAMID editorial preview.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg"
   }
 }

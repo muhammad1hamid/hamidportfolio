@@ -104,6 +104,7 @@ async function fixtureExport() {
   for (const entry of [
     "app",
     "api",
+    "automation-architect",
     "components",
     "data",
     "public",
