@@ -19,6 +19,23 @@ const compiled = ts.transpileModule(
 const { projects, storyProjects, projectProofLabels } = await import(
   `data:text/javascript;base64,${Buffer.from(compiled).toString("base64")}`
 );
+// Homepage hover captures are separate from the static archive/story thumbnails.
+for (const project of projects) {
+  if (!project.scrollPreview) continue;
+  const source = `public${project.scrollPreview.src}`;
+  const metadata = await sharp(source).metadata();
+  if (
+    metadata.width !== 1440 ||
+    metadata.height !== project.scrollPreview.height
+  )
+    throw new Error(`Scrolling capture dimensions mismatch for ${project.id}`);
+  for (const width of [640, 960]) {
+    await sharp(source)
+      .resize({ width })
+      .webp({ quality: 82 })
+      .toFile(source.replace(".webp", `-${width}.webp`));
+  }
+}
 const notesModule = ts.transpileModule(
   await readFile("data/project-details.ts", "utf8"),
   { compilerOptions: { module: ts.ModuleKind.ESNext } },

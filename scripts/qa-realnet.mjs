@@ -262,7 +262,13 @@ try {
   );
   await page.goto(base);
   assert.equal(
-    await page.locator('.selected-intro a[href="' + pathname + '"]').count(),
+    await page
+      .locator(
+        '.selected-project-grid [data-project="realnet-property"] a[href="' +
+          pathname +
+          '"]',
+      )
+      .count(),
     1,
   );
   checks.push(

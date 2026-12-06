@@ -14,6 +14,8 @@ export type Project = {
   industry: string;
   proofType: ProjectProofType;
   featuredRank?: number;
+  scrollPreview?: { src: string; height: number };
+  featuredDescription?: string;
   thumbnail: string;
   mobileThumbnail: string;
   screenSubject?: string;
@@ -31,6 +33,8 @@ type WebsiteInput = Pick<
   | "industry"
   | "description"
   | "featuredRank"
+  | "scrollPreview"
+  | "featuredDescription"
   | "screenSubject"
   | "crop"
   | "liveUrl"
@@ -60,6 +64,13 @@ export const projects: Project[] = [
       "A real estate website demo with property filters, a saved shortlist and a guided preferences flow. Designed and developed by Hamid.",
     liveUrl: "https://realnetproperty-itshamid.vercel.app/",
     proofType: "self-directed-demo",
+    featuredRank: 2,
+    featuredDescription:
+      "A property discovery demo with focused search, saved homes and a guided preferences flow.",
+    scrollPreview: {
+      src: "/images/projects/scroll/realnet-property.webp",
+      height: 2880,
+    },
     screenSubject:
       "the fictional Demo Net brand, architectural hero and property discovery controls",
   }),
@@ -72,6 +83,10 @@ export const projects: Project[] = [
     liveUrl: "https://bridal-house-canvas-main.vercel.app/",
     proofType: "self-directed-demo",
     featuredRank: 1,
+    scrollPreview: {
+      src: "/images/projects/scroll/bridal-house.webp",
+      height: 2880,
+    },
     screenSubject: "bridal couture photography and collection navigation",
   }),
   website({
@@ -82,7 +97,11 @@ export const projects: Project[] = [
       "A tattoo studio website showcasing custom artwork, tattoo styles, the artist, and consultation enquiries.",
     liveUrl: "https://ink-grail-canvas.vercel.app/",
     proofType: "experience-notes",
-    featuredRank: 2,
+    featuredRank: 3,
+    scrollPreview: {
+      src: "/images/projects/scroll/ink-grail.webp",
+      height: 2880,
+    },
     screenSubject: "black-and-white tattoo artwork and studio typography",
   }),
   website({
@@ -93,6 +112,11 @@ export const projects: Project[] = [
       "A showroom concept for exploring gold, diamond and bridal collections and planning a visit.",
     liveUrl: "https://qadeerjewellers.vercel.app/",
     proofType: "self-directed-demo",
+    featuredRank: 4,
+    scrollPreview: {
+      src: "/images/projects/scroll/qadeer-jewellers.webp",
+      height: 2880,
+    },
     screenSubject: "jewellery photography and collection browsing",
   }),
   website({
@@ -102,6 +126,13 @@ export const projects: Project[] = [
     description:
       "An automotive detailing website covering ceramic coating, paint protection film, paint correction, and custom quote requests.",
     liveUrl: "https://apex-detailing-studio-phi.vercel.app/",
+    featuredRank: 6,
+    featuredDescription:
+      "An automotive detailing website for exploring treatments, transformations and custom quotes.",
+    scrollPreview: {
+      src: "/images/projects/scroll/classic-detailers.webp",
+      height: 2880,
+    },
   }),
   website({
     id: "aurelia-beauty",
@@ -127,7 +158,11 @@ export const projects: Project[] = [
       "A photographer’s portfolio showcasing wedding, fashion, corporate, and destination photography.",
     liveUrl: "https://photography-studio-green.vercel.app/",
     proofType: "experience-notes",
-    featuredRank: 4,
+    featuredRank: 5,
+    scrollPreview: {
+      src: "/images/projects/scroll/dylan-seedin.webp",
+      height: 2880,
+    },
     screenSubject: "the photography portfolio’s image-led opening",
   }),
   website({
@@ -194,7 +229,6 @@ export const projects: Project[] = [
       "A video editor’s portfolio concept that connects featured edits with services and an enquiry path.",
     liveUrl: "https://editingjulian.com/",
     proofType: "self-directed-demo",
-    featuredRank: 3,
     screenSubject: "the editor’s opening headline and portfolio links",
     crop: { desktop: 600, mobile: 470 },
   }),

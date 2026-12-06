@@ -5,6 +5,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import {
   projects,
+  homepageProjects,
   storyProjects,
   demoProjects,
   demoDetails,
@@ -192,21 +193,21 @@ await check(
   },
 );
 await check(
-  "Home has four selected projects with loaded previews and live links",
+  "Home has the selected projects with loaded previews and live links",
   async () => {
     assert.equal(
       await page.locator(".selected-project-grid .project").count(),
-      4,
+      homepageProjects.length,
     );
     assert.equal(
       await page.locator(".selected-project-grid .project-live-link").count(),
-      4,
+      homepageProjects.length,
     );
     assert.doesNotMatch(
       await page.locator(".selected-project-grid").innerText(),
       /Presentation preview/,
     );
-    await checkProjectImages(".selected-project-grid", 4);
+    await checkProjectImages(".selected-project-grid", homepageProjects.length);
   },
 );
 await page.evaluate(() => window.scrollTo(0, 0));

@@ -99,22 +99,11 @@ export function Work({ archive = false }: { archive?: boolean }) {
             </h2>
             <div className="selected-intro">
               <p>
-                A closer look at the websites, digital experiences and decisions
-                behind my work.
+                Six selected websites. Explore the details, then take a closer
+                look at the work behind them.
               </p>
               <Link className="project-overview-link" href="/work/">
                 Explore all work <Arrow diagonal />
-              </Link>
-              <Link
-                className="project-overview-link"
-                href="/work/realnet-property/"
-                {...projectLinkData(
-                  "realnet-property",
-                  "home_selected",
-                  "story",
-                )}
-              >
-                RealNet Property · New demo <Arrow diagonal />
               </Link>
             </div>
           </div>
@@ -141,12 +130,11 @@ export function Work({ archive = false }: { archive?: boolean }) {
               <ProjectVisual
                 project={project}
                 eager={archive && index === 0}
+                scrollPreview={!archive}
                 sizes={
                   archive
                     ? "(max-width: 560px) 88vw, (max-width: 1080px) 42vw, 400px"
-                    : index === 0
-                      ? "(max-width: 760px) 88vw, (max-width: 1440px) 59vw, 850px"
-                      : undefined
+                    : "(max-width: 767px) 88vw, (max-width: 1440px) 42vw, 620px"
                 }
               />
               <span className="preview-badge">
@@ -156,10 +144,11 @@ export function Work({ archive = false }: { archive?: boolean }) {
             <div className="project-entry-copy">
               <ProjectMeta project={project} />
               {archive ? <h2>{project.title}</h2> : <h3>{project.title}</h3>}
-              <p className="project-hook">{project.description}</p>
-              {!archive && project.proofType === "self-directed-demo" && (
-                <p className="project-role">Website development by Hamid</p>
-              )}
+              <p className="project-hook">
+                {!archive && project.featuredDescription
+                  ? project.featuredDescription
+                  : project.description}
+              </p>
               {project.liveStatus === "unavailable" && (
                 <p className="project-source-note">
                   Saved screenshots · Live website unavailable
