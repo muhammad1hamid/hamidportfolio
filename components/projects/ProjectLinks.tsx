@@ -25,7 +25,9 @@ export function ProjectStoryLink({
   const label =
     project.proofType === "self-directed-demo"
       ? "Explore demo story"
-      : "Read experience notes";
+      : project.proofType === "own-agency-website"
+        ? "Explore agency website"
+        : "Read experience notes";
   return (
     <Link
       href={project.detailUrl}

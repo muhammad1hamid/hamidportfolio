@@ -12,9 +12,8 @@ async function sourceUrl(filename, imports = {}) {
 }
 const projectUrl = await sourceUrl("data/projects.ts");
 const detailsUrl = await sourceUrl("data/project-details.ts");
-export const { projects, storyProjects, homepageProjects } = await import(
-  projectUrl
-);
+export const { projects, storyProjects, homepageProjects, projectProofLabels } =
+  await import(projectUrl);
 export const { projectDetails } = await import(detailsUrl);
 export const { corridorProjects } = await import(
   await sourceUrl("components/curve/projects.ts", {

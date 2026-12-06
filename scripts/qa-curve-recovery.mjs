@@ -191,11 +191,17 @@ try {
   await state(deep.page, "DETAIL");
   assert.match(
     await deep.page.locator(".curve-story-header").innerText(),
-    /Elevate X/,
+    /ElevateX Lab/,
   );
-  assert.match(
+  assert.doesNotMatch(
     await deep.page.locator(".curve-story").innerText(),
     /currently unavailable/,
+  );
+  assert.equal(
+    await deep.page
+      .locator('.curve-story a[href="https://elevatexlab.org/"]')
+      .count(),
+    1,
   );
   await deep.page
     .getByRole("button", { name: "Close project", exact: true })
@@ -217,7 +223,7 @@ try {
   assert.equal(await deep.page.locator("html[data-origin-intro]").count(), 0);
   await deep.context.close();
   checks.push(
-    "Direct project hash, honest unavailable destination, route unmount and homepage return to Work without intro replay",
+    "Direct project hash, current official agency destination, route unmount and homepage return to Work without intro replay",
   );
   assert.deepEqual(errors, []);
 } finally {

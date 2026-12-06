@@ -13,6 +13,7 @@ import { ResponsiveImage } from "@/components/seo/ResponsiveImage";
 import { Arrow } from "@/components/ui/Arrow";
 import { agencyExamples } from "@/data/agency-partnerships";
 import { enquiryHref } from "@/data/project-enquiry.mjs";
+import { site } from "@/data/site";
 
 export const dynamicParams = false;
 
@@ -69,7 +70,13 @@ export default async function ProjectPage({
         { label: project.title, href: path },
       ]}
       className="project-story-page"
-      mainEntity={demo ? absolute(`${path}#project`) : undefined}
+      mainEntity={
+        demo
+          ? absolute(`${path}#project`)
+          : project.proofType === "own-agency-website"
+            ? `${site.agency.url}#organization`
+            : undefined
+      }
     >
       <div className="story-header-tools">
         <dl className="story-facts">
@@ -77,10 +84,10 @@ export default async function ProjectPage({
             <dt>Industry</dt>
             <dd>{project.industry}</dd>
           </div>
-          {demo && (
+          {(demo?.role || notes.role) && (
             <div>
               <dt>Role</dt>
-              <dd>{demo.role}</dd>
+              <dd>{demo?.role ?? notes.role}</dd>
             </div>
           )}
           <div>

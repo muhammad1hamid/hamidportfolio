@@ -33,11 +33,7 @@ export default function AboutPage() {
           <a href={site.instagram} target="_blank" rel="noopener noreferrer">
             Hamid on Instagram ↗
           </a>
-          <a
-            href="https://www.elevatexlab.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a href={site.agency.url} target="_blank" rel="noopener noreferrer">
             ElevateX ↗
           </a>
         </div>

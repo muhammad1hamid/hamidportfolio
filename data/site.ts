@@ -30,4 +30,9 @@ export const site = {
   whatsapp: "https://wa.me/923356709222",
   linkedin: "https://www.linkedin.com/in/muhammad-hamid-2072b6401/",
   instagram: "https://www.instagram.com/m.hamid_2006/?hl=en",
+  agency: {
+    name: "ElevateX",
+    alternateName: "ElevateX Lab",
+    url: "https://elevatexlab.org/",
+  },
 };

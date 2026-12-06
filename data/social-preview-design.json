@@ -1,5 +1,8 @@
 {
   "version": 2,
+  "pageVersions": {
+    "/work/elevate-x/": 3
+  },
   "home": {
     "title": "Hamid — Web Development, SEO & AI Automation",
     "description": "Independent developer building distinctive websites, improving search visibility, and creating practical AI systems for businesses.",

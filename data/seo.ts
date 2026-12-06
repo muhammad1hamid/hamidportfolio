@@ -155,9 +155,10 @@ export const entityGraph = {
     },
     {
       "@type": "Organization",
-      "@id": "https://www.elevatexlab.com/#organization",
-      name: "ElevateX",
-      url: "https://www.elevatexlab.com/",
+      "@id": `${site.agency.url}#organization`,
+      name: site.agency.name,
+      alternateName: site.agency.alternateName,
+      url: site.agency.url,
       founder: { "@id": absolute("/#person") },
     },
     {

@@ -28,6 +28,8 @@ After an edit, run `npm run build`. This regenerates the static pages, metadata,
 
 Social previews use `data/social-preview-design.json`, `scripts/social/catalog.mjs` and `scripts/social-assets.mjs`. The build refreshes `data/social-images.json` and `scripts/social/asset-manifest.json` before Next resolves metadata. A new article or public route must have a corresponding catalog entry and genuine supporting visual. Increment the social design version when changing already-published images; retain their prior files. See [the social preview implementation](docs/social-preview-system.md) and run `npm run test:social` before publishing.
 
+For a single refreshed page, `pageVersions` in the social design file overrides the shared version without invalidating unrelated banners. ElevateX Lab uses `/work/elevate-x/` with a v3 preview. It is Hamid’s owner-confirmed official agency website at `https://elevatexlab.org/`, classified as `own-agency-website`; his confirmed role is agency founder and website owner. The agency’s own concept projects and illustrative workflows retain their separate proof boundaries.
+
 ## Search intent map
 
 | Route                              | Primary visitor need                                 | Related topics                                                                  |

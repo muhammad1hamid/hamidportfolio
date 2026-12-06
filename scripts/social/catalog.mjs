@@ -5,7 +5,7 @@ export const design = JSON.parse(
   await readFile("data/social-preview-design.json", "utf8"),
 );
 export const imagePath = (route) =>
-  `/images/social/hamid-${route === "/" ? "home" : route.split("/").filter(Boolean).join("-")}-v${design.version}.jpg`;
+  `/images/social/hamid-${route === "/" ? "home" : route.split("/").filter(Boolean).join("-")}-v${design.pageVersions?.[route] ?? design.version}.jpg`;
 
 async function sourceModule(filename) {
   const code = ts.transpileModule(await readFile(filename, "utf8"), {

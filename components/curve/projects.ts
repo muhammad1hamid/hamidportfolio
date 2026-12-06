@@ -46,7 +46,7 @@ const invitations: Record<string, string> = {
   "defence-marquee": "Take a look around your next occasion.",
   luxwatch: "Make time for the finer details.",
   "hamid-design-services": "Explore a different side of the work.",
-  "elevate-x": "See the pieces of a digital business.",
+  "elevate-x": "Step inside Hamid’s own agency.",
 };
 // Preserve the gallery's end clearance as the inventory grows. The last frame
 // stays at or before its original 80.5m station, inside the 84m camera walk.

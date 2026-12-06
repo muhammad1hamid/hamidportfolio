@@ -16,6 +16,7 @@ type ProjectStoryNotes = {
   metaTitle?: string;
   metaDescription?: string;
   reviewedAt?: string;
+  role?: string;
   questionsTitle?: string;
   captures?: {
     src: string;
@@ -458,41 +459,132 @@ export const projectDetails: Record<string, ProjectStoryNotes> = {
       "The opening captures show how the portfolio and booking paths are presented.",
   },
   "elevate-x": {
-    idea: "The saved agency site shows how a visitor could move from the web development and chatbot offer to examples or a project enquiry. These notes use the captured interface.",
+    metaTitle: "Digital Agency Website — ElevateX Lab | Hamid",
+    metaDescription:
+      "Explore Hamid’s official ElevateX Lab agency website: web development, AI automation and chatbot service journeys, with real desktop and mobile screenshots.",
+    reviewedAt: "2026-12-06",
+    role: "Agency founder and website owner",
+    questionsTitle: "About the ElevateX Lab agency website.",
+    idea: "ElevateX Lab is Hamid’s official agency website for web development, AI automation, chatbots and landing pages. It gives a business owner several ways to understand the offer: inspect the service, explore a working concept, read the process and start a conversation. The website brings those paths together in a dark, warm-gold identity, with a laptop-led opening and practical interface illustrations. This walkthrough documents the live agency presence at elevatexlab.org and the decisions visible in its public pages.",
     highlights: [
-      "Monochrome agency presentation",
-      "Web development and chatbot service sections",
-      "Separate work and enquiry paths",
+      "Four dedicated service pages with contextual enquiry links",
+      "Selected website concepts with live external previews",
+      "An illustrative restaurant message-to-order-draft sequence",
+      "Five process stages, from discovery through launch and handover",
+      "A founder introduction and practical insights library",
+      "Project enquiry and WhatsApp destinations",
     ],
     journey: [
-      "Explore services",
-      "See work examples",
-      "Open the project enquiry",
+      "Choose the relevant service and inspect its scope.",
+      "Explore the examples, process and founder context.",
+      "Start a project enquiry or continue on WhatsApp.",
     ],
     desktop:
-      "The saved desktop opening uses a headline and action pair beside the agency’s profile graphic.",
+      "The live opening pairs a large centered service message with Discuss a Project and See Our Work. Warm gold architectural lighting and a laptop composition give the charcoal interface its own identity.",
     mobile:
-      "In the saved mobile opening the headline and actions are centered as a vertical sequence.",
+      "The mobile opening keeps the service message and project actions in a narrow vertical composition. A compact navigation control replaces the desktop menu, while the same gold-toned artwork anchors the page.",
     decisions: [
       {
-        title: "Summarize the practical offer near the headline",
+        title: "Let visitors choose the service before writing a brief",
         reason:
-          "A visitor needs to know which kinds of website or chatbot requests they can bring.",
+          "A business owner may arrive with a website problem, a workflow bottleneck or a customer-support question. Each needs a different explanation before a useful enquiry is possible.",
         implementation:
-          "The opening uses one supporting line near the headline to name the service areas.",
+          "The homepage separates Web Development, AI Automation, AI Chatbots and Landing Pages. Each has its own dedicated page and a discussion path tied to the service.",
         inspect:
-          "Read the service line directly beneath the opening message in the desktop capture.",
+          "Follow a service from the homepage to its scope page, then inspect the project enquiry destination.",
       },
       {
-        title: "Separate examples from starting an enquiry",
+        title: "Show the work at the point of explanation",
         reason:
-          "Visitors exploring the offer can look through examples before choosing when to get in touch.",
+          "A service name alone leaves a visitor to imagine the result. Interface examples make the differences between a website, a workflow and a conversation easier to understand.",
         implementation:
-          "The saved interface pairs Start Your Project with View Our Work and stacks the actions on mobile.",
-        inspect: "Compare the action placement in the two saved captures.",
+          "Website, campaign, workflow and chat illustrations accompany the service descriptions. The selected-work section links to concept websites that visitors can explore directly.",
+        inspect:
+          "Compare the web-development page with the automation page and the concept-project labels in the work archive.",
+      },
+      {
+        title: "Make the automation example understandable in one sequence",
+        reason:
+          "A visitor needs to see what enters a workflow, what it produces and where a person remains responsible for the decision.",
+        implementation:
+          "The restaurant example moves from a customer message to an illustrative order draft marked Awaiting confirmation. The interface identifies fictional sample data and restaurant review before acceptance.",
+        inspect:
+          "Read the incoming message, structured items and confirmation status together. The example states that no order is submitted.",
+      },
+      {
+        title: "Put a named founder behind the enquiry path",
+        reason:
+          "Visitors assessing an agency need to understand who is behind it and how a first conversation can become an agreed scope.",
+        implementation:
+          "The site introduces Hamid as Founder, ElevateX. Discovery, strategy, design, development and launch are explained as adaptable stages, followed by project questions and contact options.",
+        inspect:
+          "Read the founder introduction, the process and the contact page in sequence. Timelines and pricing depend on the project scope.",
       },
     ],
     evidence:
-      "The saved captures document the opening and enquiry placement. The supplied domain currently displays an expiry notice.",
+      "The current public site, dedicated service pages, work archive and contact destinations were reviewed on 6 December 2026. Hamid confirmed that ElevateX Lab is his official agency website. The captures show the actual interface and service-to-enquiry paths. Selected website concepts and the restaurant ordering illustration retain their own labels. Email delivery, completed orders, search rankings and business outcomes were not measured in this review.",
+    captures: [
+      {
+        src: "/images/projects/elevate-x-service.webp",
+        alt: "ElevateX web-development service page with its service introduction and project discussion action",
+        caption:
+          "The web-development page gives the website service its own introduction and next step, separate from the wider agency offer.",
+        width: 1440,
+        height: 960,
+      },
+      {
+        src: "/images/projects/elevate-x-automation.webp",
+        alt: "ElevateX AI-automation service page introducing its workflow scope and enquiry path",
+        caption:
+          "The automation page explains a different service need. Its illustrations describe workflow concepts rather than measured client results.",
+        width: 1440,
+        height: 960,
+      },
+      {
+        src: "/images/projects/elevate-x-contact.webp",
+        alt: "ElevateX contact page showing how a visitor can begin a project conversation",
+        caption:
+          "The live contact interface is shown as captured. No enquiry was submitted during the portfolio review.",
+        width: 1280,
+        height: 1747,
+      },
+    ],
+    answers: [
+      {
+        question: "Is ElevateX Lab Hamid’s own agency website?",
+        answer:
+          "Yes. ElevateX Lab is Hamid’s official agency website at elevatexlab.org. Hamid is the agency founder and website owner. The site also uses the shorter ElevateX brand name.",
+      },
+      {
+        question: "What services does the ElevateX website present?",
+        answer:
+          "The site presents web development, landing pages, AI automation and AI chatbots. Its dedicated service pages explain the relevant scope and provide a path to discussing a project.",
+      },
+      {
+        question:
+          "Are the portfolio examples and ordering flow client results?",
+        answer:
+          "The selected websites are labelled concept projects on the agency site. The restaurant-ordering flow uses fictional sample data to illustrate an order draft awaiting human confirmation. Neither is evidence of a completed order, a client relationship or a measured business result.",
+      },
+      {
+        question: "How can a business start a conversation with ElevateX?",
+        answer:
+          "Open the live agency website and choose Discuss a Project, a service-specific discussion link or the WhatsApp option on the contact page. Describe the goal, existing tools and the next step you want visitors or staff to take; scope and delivery arrangements can then be discussed.",
+      },
+    ],
+    relatedReading: [
+      {
+        title: "A service-page checklist for search and AI answers",
+        href: "/insights/ai-search-service-page-checklist/",
+      },
+      {
+        title: "How to choose the first workflow to automate",
+        href: "/insights/first-workflow-to-automate/",
+      },
+      {
+        title: "What to include in a business website brief",
+        href: "/blog/business-website-brief/",
+      },
+    ],
   },
 };

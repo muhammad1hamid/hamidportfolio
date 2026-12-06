@@ -10,6 +10,7 @@ import {
   demoProjects,
   demoDetails,
   projectDetails,
+  projectProofLabels,
 } from "./lib/project-inventory.mjs";
 
 const baseURL = process.env.QA_BASE_URL || "http://127.0.0.1:3000";
@@ -32,7 +33,7 @@ const projectURLs = [
   "https://editingjulian.com/",
   "https://service-site-project1.netlify.app/",
   "https://watch-project4.netlify.app/",
-  "https://www.elevatexlab.com/",
+  "https://elevatexlab.org/",
   "https://realnetproperty-itshamid.vercel.app/",
 ];
 const output = path.resolve("qa-output");
@@ -636,7 +637,7 @@ await check("Mobile menu opens, navigates and restores focus", async () => {
 });
 await page.goto(new URL("/work/", baseURL).href, { waitUntil: "networkidle" });
 await check(
-  "Archive keeps all supplied URLs and identifies the saved preview",
+  "Archive keeps all supplied URLs and identifies the official agency website",
   async () => {
     const links = page.locator(".project-archive-grid .project-live-link");
     const actual = await links.evaluateAll((elements) =>
@@ -653,10 +654,11 @@ await check(
       /Presentation preview/,
     );
     const elevate = page.locator('[data-project="elevate-x"]');
-    assert.match(await elevate.innerText(), /Live website unavailable/);
+    assert.match(await elevate.innerText(), /Official agency website/);
+    assert.doesNotMatch(await elevate.innerText(), /unavailable/);
     assert.match(
       await elevate.locator(".project-live-link").innerText(),
-      /Original URL/,
+      /Live preview/,
     );
   },
 );
@@ -756,7 +758,6 @@ await check(
   "Project stories explain visible decisions and preserve evidence labels",
   async () => {
     const demoSlugs = demoProjects.map((project) => project.slug);
-    const notesSlugs = ["ink-grail", "dylan-seedin", "elevate-x"];
     await page.goto(new URL("/case-studies/", baseURL).href);
     assert.equal(
       await page.locator(".story-index-item").count(),
@@ -772,28 +773,39 @@ await check(
       await page
         .locator('.story-index-item [data-proof="experience-notes"]')
         .count(),
-      3,
+      storyProjects.filter(
+        (project) => project.proofType === "experience-notes",
+      ).length,
     );
-    for (const slug of [...demoSlugs, ...notesSlugs]) {
+    assert.equal(
+      await page
+        .locator('.story-index-item [data-proof="own-agency-website"]')
+        .count(),
+      1,
+    );
+    for (const project of storyProjects) {
+      const slug = project.slug;
       const path = `/work/${slug}/`;
       const response = await page.goto(new URL(path, baseURL).href, {
         waitUntil: "domcontentloaded",
       });
       const demo = demoSlugs.includes(slug);
       assert.equal(response.status(), 200);
-      assert.match(
-        await page.locator(".content-hero .eyebrow").innerText(),
-        demo ? /Self-directed demo/i : /Experience notes/i,
+      assert.equal(
+        (await page.locator(".content-hero .eyebrow").innerText()).trim(),
+        `${projectProofLabels[project.proofType]} / Hamid`,
       );
       assert.equal(
         await page
           .locator(".story-facts")
           .getByText(
-            demo ? demoDetails[slug].role : "Website development by Hamid",
+            demo
+              ? demoDetails[slug].role
+              : (projectDetails[slug].role ?? "Website development by Hamid"),
             { exact: true },
           )
           .count(),
-        demo ? 1 : 0,
+        demo || projectDetails[slug].role ? 1 : 0,
       );
       assert.equal(
         await page.locator(".story-decisions article").count(),

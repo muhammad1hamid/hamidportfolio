@@ -9,7 +9,7 @@ import { storyProjects } from "@/data/projects";
 import { pageMeta } from "@/data/seo";
 import { ContentPage, ProjectCta } from "@/components/seo/ContentPage";
 
-const title = "Project Stories — Website Demos & Experience Notes | Hamid";
+const title = "Project Stories — Agency Website, Demos & Design Notes | Hamid";
 const description = `Explore ${storyProjects.length} website stories with real desktop and mobile captures, design decisions and visitor journeys. Self-directed demos are labelled on each story.`;
 export const metadata = pageMeta(title, description, "/case-studies/");
 
@@ -51,7 +51,8 @@ export default function ProjectStoriesPage() {
           <p>
             Self-directed demos show what a concept explores. Experience notes
             describe what visitors can inspect in a website or saved capture.
-            Business outcomes need separate evidence.
+            ElevateX Lab is Hamid’s own official agency website. Business
+            outcomes need separate evidence.
           </p>
           <Link className="text-link" href="/editorial-policy/">
             Read the editorial standards <Arrow diagonal />

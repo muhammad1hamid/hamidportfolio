@@ -3381,19 +3381,19 @@
       "path": "/work/elevate-x/",
       "kind": "project",
       "headline": [
-        "Elevate X"
+        "ElevateX Lab"
       ],
-      "label": "Experience notes",
+      "label": "Official agency website",
       "line": "Digital agency",
       "source": "/images/projects/elevate-x.webp",
-      "proof": "Experience notes",
-      "alt": "Actual Elevate X website screenshot. Experience notes in Hamid’s portfolio.",
-      "image": "/images/social/hamid-work-elevate-x-v2.jpg",
+      "proof": "Official agency website",
+      "alt": "Actual ElevateX Lab website screenshot. Official agency website in Hamid’s portfolio.",
+      "image": "/images/social/hamid-work-elevate-x-v3.jpg",
       "width": 1200,
       "height": 630,
       "type": "image/jpeg",
-      "bytes": 48849,
-      "sha256": "e77e00788a9c2202f67e84dd66710a3c76a1c4884c19d09ce262c63beb5b1285",
+      "bytes": 72011,
+      "sha256": "ddab1487cbd938037d9af74d299b30fa5301a76019b3916dc8edffb959f33aac",
       "textFrames": [
         {
           "text": "HAMID",
@@ -3404,18 +3404,18 @@
           "size": 38
         },
         {
-          "text": "Experience notes",
+          "text": "Official agency website",
           "x": 66,
           "y": 151,
-          "width": 136,
+          "width": 181,
           "height": 17,
           "size": 17
         },
         {
-          "text": "Elevate X",
+          "text": "ElevateX Lab",
           "x": 62,
           "y": 220,
-          "width": 285,
+          "width": 396,
           "height": 51,
           "size": 68
         },
@@ -3428,10 +3428,10 @@
           "size": 18
         },
         {
-          "text": "Experience notes",
+          "text": "Official agency website",
           "x": 651,
           "y": 516,
-          "width": 126,
+          "width": 171,
           "height": 16,
           "size": 16
         },

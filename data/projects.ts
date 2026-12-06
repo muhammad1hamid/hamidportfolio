@@ -1,6 +1,7 @@
 export const projectProofLabels = {
   "verified-client-case-study": "Client case study",
   "experience-notes": "Experience notes",
+  "own-agency-website": "Official agency website",
   "self-directed-demo": "Self-directed demo",
   "portfolio-preview": "Portfolio preview",
 } as const;
@@ -261,15 +262,14 @@ export const projects: Project[] = [
   }),
   website({
     id: "elevate-x",
-    title: "Elevate X",
+    title: "ElevateX Lab",
     industry: "Digital agency",
     description:
-      "A digital services website presenting web development, chatbot offerings, project examples, and enquiry options.",
-    liveUrl: "https://www.elevatexlab.com/",
-    liveStatus: "unavailable",
-    proofType: "experience-notes",
-    screenSubject: "the agency’s opening message and project enquiry action",
-    crop: { desktop: 675, mobile: 650 },
+      "Hamid’s official agency website, bringing web development, AI automation, chatbots and landing pages into a clear service-to-enquiry journey.",
+    liveUrl: "https://elevatexlab.org/",
+    proofType: "own-agency-website",
+    screenSubject:
+      "the ElevateX headline, warm gold laptop composition and project enquiry actions",
   }),
 ];
 
