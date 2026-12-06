@@ -16,6 +16,7 @@ type ProjectStoryNotes = {
   metaTitle?: string;
   metaDescription?: string;
   reviewedAt?: string;
+  questionsTitle?: string;
   captures?: {
     src: string;
     alt: string;
@@ -29,7 +30,135 @@ type ProjectStoryNotes = {
 
 // The notes draw on the supplied captures and visible features of each website.
 export const projectDetails: Record<string, ProjectStoryNotes> = {
+  "lumora-dental": {
+    metaTitle: "Dental Clinic Website Design — Lumora Demo | Hamid",
+    metaDescription:
+      "Explore Hamid’s Lumora dental clinic website design demo: treatment pages, a guided appointment preview and real desktop/mobile screenshots with design notes.",
+    reviewedAt: "2026-12-06",
+    questionsTitle: "About this dental clinic website demo.",
+    idea: "Dental clinic website design needs to help people understand their next step before asking them to complete a form. Lumora is a self-directed design and development demo built around that decision: explore the care options, understand what a consultation involves, then try an appointment request. Blue and white surfaces, generous spacing and supplied dental concept imagery give the interface a distinct visual setting. The clinic identity and appointment times belong to a demonstration, rather than an operating practice.",
+    desktop:
+      "An oversized Lumora wordmark sits behind a tooth-and-instruments concept render. The dental-care headline, featured service card and appointment action occupy separate areas of the blue-and-white opening. Treatment discovery continues below it.",
+    mobile:
+      "At 390px the opening reorganises into a readable, compact composition with a menu and appointment action. The same treatment routes and step-by-step appointment demo remain available without depending on desktop hover.",
+    highlights: [
+      "Four service pages: teeth cleaning, cavity treatment, dental implants and orthodontics",
+      "A treatment guide that connects everyday goals with the corresponding service",
+      "Service-specific appointment links that preserve the visitor’s starting choice",
+      "A four-step appointment demo: service, sample time, details and review",
+      "Back/edit controls and a local thank-you preview, with explicit demo disclosure",
+      "A separate sample contact form, first-visit guidance and expandable questions",
+    ],
+    journey: [
+      "Explore the four services, or use the treatment guide to find a starting point.",
+      "Read the matching service page and follow its appointment link with the service already selected.",
+      "Choose an illustrative time, review dummy details and inspect the local thank-you screen; nothing is sent or booked.",
+    ],
+    decisions: [
+      {
+        title: "Start with the visitor’s question",
+        reason:
+          "Someone considering a dental visit may recognise a goal before recognising the name of a treatment. Navigation should support both ways of finding information.",
+        implementation:
+          "The homepage presents four service cards alongside a goal-based treatment guide. Choices such as replacing a missing tooth lead to a matching explanation, relevant discussion points and the corresponding treatment page.",
+        inspect:
+          "Compare A fresher smile with Replace a missing tooth. The guide changes the suggested service and its links. It is navigation through the demo’s content, not a diagnosis or a clinical recommendation.",
+      },
+      {
+        title: "Give each service a useful explanation",
+        reason:
+          "A service name alone leaves people guessing about the next conversation. Clear scope and questions make a dental website easier to explore before contacting a practice.",
+        implementation:
+          "Teeth cleaning, cavity treatment, dental implants and orthodontics each have a dedicated page. The dental implants page separates the introduction, consultation stages, common questions and alternative service links, with a link to further ADA reading.",
+        inspect:
+          "Open Dental Implants from the service navigation. Its content explains that suitability, stages and alternatives need an individual clinical assessment. The portfolio describes that information architecture without offering medical advice.",
+      },
+      {
+        title: "Keep context through the appointment flow",
+        reason:
+          "After exploring a service, selecting it again in a generic form adds an unnecessary step. Preserving that context makes the transition easier to understand.",
+        implementation:
+          "Service links open the appointment route with a service query value. The four-step form shows service, sample time, details and review as distinct stages and provides controls to revisit earlier choices.",
+        inspect:
+          "Follow the dental implants appointment link. Dental Implants is the starting selection. Use sample details to explore the review and edit controls; the dates and times are illustrative, not verified clinic availability.",
+      },
+      {
+        title: "Make the demo boundary part of the interface",
+        reason:
+          "A polished appointment form can be mistaken for a real booking system. That ambiguity matters especially when a visitor could otherwise enter personal or medical information.",
+        implementation:
+          "Both forms identify themselves as demonstrations and ask for dummy details. The appointment interface states that nothing is sent or saved and that no appointment is booked. The footer identifies supplied clinic images as concept visuals.",
+        inspect:
+          "Read the notice before either form and the outcome after a sample interaction. The design demonstrates form states, not secure patient intake, message delivery, live scheduling or an active dental practice.",
+      },
+    ],
+    evidence:
+      "The public Lumora interface was reviewed on 6 December 2026. The screenshots show actual desktop, mobile, treatment and appointment screens. The demonstrated outcome is a connected route from service discovery to an editable appointment preview. The project does not establish patient enquiries, appointment attendance, search positions, AI citations or business growth. Sample scheduling and local thank-you states are separate from real appointment confirmation.",
+    captures: [
+      {
+        src: "/images/projects/lumora-dental-guide.webp",
+        alt: "Lumora’s dental treatment guide showing the missing-tooth goal, Dental Implants explanation and matching treatment and appointment links.",
+        caption:
+          "A goal becomes a route through the website. The missing-tooth choice surfaces the implant service and its next steps; this is a content-navigation example, not clinical triage.",
+        width: 1440,
+        height: 960,
+      },
+      {
+        src: "/images/projects/lumora-dental-service.webp",
+        alt: "The Lumora Dental Implants service page, with an explanation, consultation stages, common questions and a contextual appointment-demo link.",
+        caption:
+          "Service information in context. A dedicated page explains the consultation and gives visitors questions to explore before they enter the appointment demo.",
+        width: 1440,
+        height: 960,
+      },
+      {
+        src: "/images/projects/lumora-dental-appointment.webp",
+        alt: "Lumora’s appointment demo with the selected dental service, an illustrative time and review controls, clearly marked as a local preview.",
+        caption:
+          "Review before the final step. Sample choices can be inspected and edited; the interface explicitly says that nothing is sent or saved and no appointment is booked.",
+        width: 1440,
+        height: 960,
+      },
+    ],
+    answers: [
+      {
+        question: "Who designed and developed the Lumora dental website?",
+        answer:
+          "Hamid designed and developed Lumora Dental Clinic as a self-directed dental website demo. It is part of his portfolio of business websites and is not a commissioned clinic case study or a record of patient results.",
+      },
+      {
+        question: "What does this dental clinic website demonstrate?",
+        answer:
+          "It connects four service pages, a goal-based treatment guide, first-visit information and a four-step appointment preview. The service choice continues into the form, while responsive layouts and clear controls support desktop and mobile browsing.",
+      },
+      {
+        question: "Does the appointment form book a real dental visit?",
+        answer:
+          "No. The Lumora forms are frontend demonstrations that display local thank-you states. Their sample dates do not represent a live calendar, and no message is delivered, patient record saved or appointment confirmed. Use dummy details when exploring them.",
+      },
+      {
+        question: "What would a real dental clinic website need?",
+        answer:
+          "A real commission would need verified practice and clinician information, approved service content, permitted imagery, accessible enquiry forms, privacy requirements and tested delivery to the practice. Real scheduling would also require an authorised calendar or practice-system integration and an explicit confirmation process. Those requirements would be scoped separately.",
+      },
+    ],
+    relatedReading: [
+      {
+        title: "Plan for failed enquiry submissions",
+        href: "/insights/enquiry-form-failure-states/",
+      },
+      {
+        title: "Make service pages useful for search and AI answers",
+        href: "/insights/ai-search-service-page-checklist/",
+      },
+      {
+        title: "Check a website before mobile launch",
+        href: "/insights/mobile-website-launch-checklist/",
+      },
+    ],
+  },
   "realnet-property": {
+    questionsTitle: "About this property website demo.",
     metaTitle: "RealNet Property — Real Estate Website Design Demo | Hamid",
     metaDescription:
       "Explore Hamid’s real estate website design demo: property filters, a saved shortlist and a guided enquiry preview, with real desktop and mobile captures.",

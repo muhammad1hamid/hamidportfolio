@@ -1,4 +1,12 @@
 {
+  "lumora-dental": {
+    "type": "Self-directed demo",
+    "role": "Website design and development by Hamid",
+    "confirmedAt": "2026-12-06",
+    "summary": "Lumora Dental Clinic is Hamid’s self-directed dental clinic website design and development demo. It connects four dental service pages, treatment guidance and a four-step appointment preview in a responsive patient journey.",
+    "scope": "Lumora is a frontend concept, not an operating dental clinic. Clinic imagery is supplied concept material; patient stories are explicitly fictional. Both forms display local thank-you states only: nothing is sent or saved, and no real appointment is booked. There is no verified clinic calendar, patient-record system, message delivery or clinical outcome.",
+    "lesson": "For a real dental practice, confirm the practice identity, clinician details, content approval and image rights. Scope privacy, accessible forms, secure enquiry delivery and authorised scheduling with the practice. Measure actual enquiries separately from button clicks or demo thank-you states."
+  },
   "bridal-house": {
     "type": "Self-directed demo",
     "role": "Website development by Hamid",

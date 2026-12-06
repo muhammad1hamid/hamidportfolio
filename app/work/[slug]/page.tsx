@@ -269,7 +269,9 @@ export default async function ProjectPage({
           id="project-questions"
           aria-labelledby="story-questions-title"
         >
-          <h2 id="story-questions-title">About this property website demo.</h2>
+          <h2 id="story-questions-title">
+            {notes.questionsTitle ?? "About this website project."}
+          </h2>
           <div className="story-project-questions">
             {notes.answers.map(({ question, answer }) => (
               <article key={question}>

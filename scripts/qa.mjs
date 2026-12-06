@@ -14,6 +14,7 @@ import {
 
 const baseURL = process.env.QA_BASE_URL || "http://127.0.0.1:3000";
 const projectURLs = [
+  "https://dental-projeect-itshamid-com.vercel.app/",
   "https://bridal-house-canvas-main.vercel.app/",
   "https://safa-s-beauty-unveiled.vercel.app/",
   "https://infinity-salon-swart.vercel.app/",

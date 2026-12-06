@@ -2902,6 +2902,74 @@
       ]
     },
     {
+      "path": "/work/lumora-dental/",
+      "kind": "project",
+      "headline": [
+        "Lumora Dental Clinic"
+      ],
+      "label": "Self-directed demo",
+      "line": "Dental & healthcare",
+      "source": "/images/projects/lumora-dental.webp",
+      "proof": "Self-directed demo",
+      "alt": "Actual Lumora Dental Clinic website screenshot. Self-directed demo in Hamid’s portfolio.",
+      "image": "/images/social/hamid-work-lumora-dental-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 100591,
+      "sha256": "ea5ecd5aa8d48f10259d254067666f9301357d57f2a340ba3a5b6368d624c6a6",
+      "textFrames": [
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 66,
+          "y": 151,
+          "width": 153,
+          "height": 13,
+          "size": 17
+        },
+        {
+          "text": "Lumora Dental Clinic",
+          "x": 62,
+          "y": 220,
+          "width": 455,
+          "height": 145,
+          "size": 68
+        },
+        {
+          "text": "Dental & healthcare",
+          "x": 66,
+          "y": 509,
+          "width": 163,
+          "height": 13,
+          "size": 18
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 651,
+          "y": 516,
+          "width": 142,
+          "height": 12,
+          "size": 16
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
       "path": "/work/realnet-property/",
       "kind": "project",
       "headline": [

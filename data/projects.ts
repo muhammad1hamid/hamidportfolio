@@ -57,6 +57,17 @@ function website(input: WebsiteInput): Project {
 // Names and descriptions reflect the supplied live websites.
 export const projects: Project[] = [
   website({
+    id: "lumora-dental",
+    title: "Lumora Dental Clinic",
+    industry: "Dental & healthcare",
+    description:
+      "A dental clinic website design demo with treatment guidance, four service pages and a four-step appointment preview. Designed and developed by Hamid.",
+    liveUrl: "https://dental-projeect-itshamid-com.vercel.app/",
+    proofType: "self-directed-demo",
+    screenSubject:
+      "the Lumora wordmark, dental care headline, concept clinic imagery and appointment action",
+  }),
+  website({
     id: "realnet-property",
     title: "RealNet Property",
     industry: "Real estate",

@@ -6,6 +6,7 @@ import {
   projects,
   storyProjects,
   corridorProjects,
+  demoProjects,
 } from "./lib/project-inventory.mjs";
 
 const base = (process.env.QA_BASE_URL || "http://127.0.0.1:3000").replace(
@@ -235,7 +236,7 @@ try {
   assert.equal(await page.locator("dialog[open]").count(), 0);
   for (const [name, expected] of [
     ["With stories", storyProjects.length],
-    ["Self-directed demos", 4],
+    ["Self-directed demos", demoProjects.length],
   ]) {
     await page.getByRole("button", { name: new RegExp("^" + name) }).click();
     assert.equal(
