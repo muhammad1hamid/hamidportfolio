@@ -248,9 +248,20 @@ try {
         `${path}: direct link clears header`,
       );
       const region = live.locator(".service-buyer-guide .comparison-table");
-      await region.focus();
-      await live.keyboard.press("ArrowRight");
-      await live.waitForTimeout(350);
+      await region.press("ArrowRight");
+      await live.waitForFunction(
+        () => {
+          const region = document.querySelector(
+            ".service-buyer-guide .comparison-table",
+          );
+          return (
+            region &&
+            (region.scrollWidth <= region.clientWidth || region.scrollLeft > 0)
+          );
+        },
+        undefined,
+        { timeout: 3000 },
+      );
       assert.ok(
         await region.evaluate(
           (n) => n.scrollWidth <= n.clientWidth || n.scrollLeft > 0,
