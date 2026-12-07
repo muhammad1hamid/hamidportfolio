@@ -34,6 +34,30 @@ try {
     const response = await page.goto(base + `/${service.slug}/`);
     assert.equal(response.status(), 200);
     assert.equal(await page.title(), service.title);
+    await page.evaluate(() => document.fonts.ready);
+    assert.equal(
+      await page
+        .locator(
+          'link[rel="preload"][as="font"][href="/fonts/manrope-latin-wght-normal.woff2"]',
+        )
+        .count(),
+      1,
+      "The main font is preloaded once in the document",
+    );
+    assert.equal(
+      await page.evaluate(
+        () =>
+          performance
+            .getEntriesByType("resource")
+            .filter(
+              (entry) =>
+                new URL(entry.name).pathname ===
+                "/fonts/manrope-latin-wght-normal.woff2",
+            ).length,
+      ),
+      1,
+      "CSS and preload share one main-font request",
+    );
     const raw = await response.text();
     assert.ok(raw.includes(markets[service.slug].heading));
     assert.equal(await page.locator(".service-local-context").count(), 1);

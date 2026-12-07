@@ -6,6 +6,7 @@ import { RouteFooter } from "@/components/layout/RouteFooter";
 import {
   PortfolioChrome,
   PublicAnalyticsScript,
+  MainFontPreload,
 } from "@/components/layout/PortfolioChrome";
 import { Experience } from "@/components/motion/Experience";
 import { SignatureIntro } from "@/components/motion/SignatureIntro";
@@ -114,13 +115,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        <link
-          rel="preload"
-          href="/fonts/manrope-latin-wght-normal.woff2"
-          as="font"
-          type="font/woff2"
-          crossOrigin="anonymous"
-        />
+        <MainFontPreload />
         <script
           id="hamid-work-bootstrap"
           dangerouslySetInnerHTML={{ __html: curveBootstrap }}

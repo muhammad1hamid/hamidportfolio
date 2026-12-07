@@ -2,6 +2,16 @@
 
 import { usePathname } from "next/navigation";
 import type { ReactNode } from "react";
+import { preload } from "react-dom";
+
+export function MainFontPreload() {
+  preload("/fonts/manrope-latin-wght-normal.woff2", {
+    as: "font",
+    type: "font/woff2",
+    crossOrigin: "anonymous",
+  });
+  return null;
+}
 
 export function isPrivateStudio(pathname: string) {
   return /^\/labs\/automation-architect\/studio\/?$/.test(pathname);

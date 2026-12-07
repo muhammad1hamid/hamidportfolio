@@ -13,7 +13,7 @@ Baseline: cbc080b, 7 December 2026. Tests run against a clean source export, exc
 
 | Executed check | Actual result |
 | --- | --- |
-| Installed production lifecycle: seo-assets, social-assets, origin-assets, Next build --webpack, postbuild-seo | Pass: 75 generated routes, 69 canonical pages, 369 precompressed assets. Final Next build includes successful TypeScript checking. |
+| Installed production lifecycle: seo-assets, social-assets, origin-assets, Next build --webpack, postbuild-seo | Pass: 75 generated routes, 69 canonical pages, 368 precompressed assets. Final Next build includes successful TypeScript checking. |
 | Standalone tsc --noEmit | Pass. |
 | Targeted Prettier checking | Pass for changed code/data. No repository lint task or ESLint configuration exists; this is a formatting check, not an ESLint pass. |
 | qa-local-search.mjs | Pass: 11 service contexts, 66 responsive combinations (320/360/390/430/768/1440px), 11 scoped Axe scans, factual area/contact schema, metadata and source content. Invalid/private Web Vitals inputs are rejected; native consented events observed; canonical-origin GTM fixture verifies query cleaning and one tag across consent changes; denied/granted/revoked email/phone actions verified without addresses/messages. |
@@ -40,6 +40,7 @@ Final lab measurements completed: eighteen DevTools navigations and six paired L
 | app/about/page.tsx; app/services/page.tsx; components/contact/ContactSections.tsx; app/llms.txt/route.ts | Consistent visible market/meeting information and ordinary internal service links. |
 | app/content.css; app/first-conversation.css | Small scoped reading/spacing rules using existing typography and colours. |
 | app/globals.css; app/layout.tsx; scripts/seo-assets.mjs; public/fonts/ | Preload the exact existing Manrope font using one shared CSS/HTML URL, with its original license. |
+| components/layout/PortfolioChrome.tsx | Use React’s supported preload API so the server emits one main-font resource hint; CSS and preload share one verified request. |
 | components/hero/Hero.tsx; components/sections/HumanBehindWork.tsx; public/images/responsive/hamid-hero-warm-960.webp | Add an intermediate portrait candidate; no composition, face, layout or motion redesign. |
 | components/seo/Analytics.tsx; data/google-analytics.ts; app/layout.tsx | One consented contact handler, safe default event context and clean initial tag context on public routes; existing tag IDs retained. |
 | components/seo/WebVitals.tsx; data/web-vitals.ts | Lazy installed Next reporter, bounded numeric fields, sanitised public path and consent/deduplication gates. |
@@ -50,3 +51,7 @@ Final lab measurements completed: eighteen DevTools navigations and six paired L
 ## Scope of evidence
 
 Local consent and form-success fixtures are not provider acceptance or inbox verification. Emulated mobile is not a physical phone. Lab LCP/CLS/TBT are not field p75 or actual GA4 ingestion. No consumer AI recommendation, GBP verification, external listing or search ranking is claimed. Future dates in the editorial calendar represent work to do.
+
+## Production release check
+
+The main SEO implementation was pushed as `0c618be`; Vercel reported successful deployment. Direct production checks verified all 69 canonical HTTP responses, eleven service metadata/content/schema records, representative mobile layouts, unchanged crawler rules, private-studio noindex, a genuine missing-route 404 and the new asset responses. That check also detected two identical literal preload tags in rendered HTML. The follow-up uses React’s supported preload API and adds explicit checks for one hint and one font request; the local build, 11-service suite, all-page SEO and 43/43 regression rerun passed. Final host/commit verification is retained under `qa-output/seo-growth-dec07/live/` and the delivery chat.

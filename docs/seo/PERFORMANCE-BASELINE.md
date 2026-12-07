@@ -21,6 +21,8 @@ Targets for the field review remain LCP ≤2500ms, INP ≤200ms and CLS ≤0.1 a
 
 ## Final before/after comparison
 
+These recorded performance runs correspond to the main SEO release `0c618be`. Its subsequent resource-hint cleanup removes duplicated preload markup using React’s supported API. It has a separate successful single-hint/single-request regression; the numeric lab results below are not represented as new measurements of that cleanup.
+
 Three cold navigations per route/device were recorded for the final release on port 3013. These separate batches are sensitive to host load and cache conditions; differences are observations, not a causal or field-speed claim. The preloaded font and portrait candidate preserve the actual design. All values below are local.
 
 | Route | Profile | Before LCP median ms | After LCP median ms | Before max CLS | After max CLS | Before / after median JS bytes |

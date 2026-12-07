@@ -10,6 +10,8 @@
 4. If using a URL-prefix HTML tag instead, store only the supplied public value as GOOGLE_SITE_VERIFICATION in Vercel, rebuild and verify. DNS verification does not need code changes.
 5. Add/import the same site in Bing Webmaster Tools using supported ownership verification. If an HTML tag is chosen, BING_SITE_VERIFICATION is supported. Review the real sitemap and coverage there.
 
+For a representative public URL, also inspect [Schema.org’s validator](https://validator.schema.org/) for general entity relationships, then [Google’s Rich Results Test](https://search.google.com/test/rich-results) for Google-supported features. A valid generic Service/Person graph does not imply eligibility for a rich result. Automated repository checks parse every JSON-LD block and verify the actual IDs, type boundaries and visible service area; no external validator acceptance is claimed.
+
 ## 2. Confirm measurement and inbox delivery
 
 1. Open the existing GTM container and GA4 web stream named in ANALYTICS-SETUP.md. Verify the stream’s canonical origin and one Google tag.

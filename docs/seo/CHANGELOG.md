@@ -12,3 +12,5 @@
 - Followed actual lab diagnostics with the original Manrope font preload and a 960px portrait candidate; both reuse existing source assets and preserve the design. Native measurements and Lighthouse diagnostics are reported with their limits.
 
 Local build, regression, contact/analytics gates and lab comparison completed; see TESTING-REPORT.md and PERFORMANCE-BASELINE.md. Production verification is recorded separately after publication. External accounts and actions remain listed in MANUAL-ACTIONS.md.
+
+Main implementation: `0c618be`, deployed successfully to Vercel. Live checks exposed duplicate literal font hints; the follow-up uses React’s supported preload API, with a one-hint/one-request regression and unchanged font file. The clean build, eleven service/analytics checks, all-page SEO and 43/43 regression passed after this cleanup.
