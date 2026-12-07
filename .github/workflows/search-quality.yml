@@ -1,0 +1,32 @@
+name: Search quality
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  production-search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node node_modules/playwright-core/cli.js install --with-deps chromium
+      - run: npm run build
+      - run: npm run typecheck
+      - run: npm run test:search-ci
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: search-quality-results
+          path: |
+            qa-output/seo*
+            qa-output/answer-readiness/
+          retention-days: 14

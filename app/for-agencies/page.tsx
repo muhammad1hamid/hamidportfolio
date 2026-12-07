@@ -472,6 +472,7 @@ export default function AgencyPage() {
         <JsonLd
           data={pageSchema(agencyPath, heroTitle, description, {
             mainEntity: `${agencyPath}#service`,
+            breadcrumb: true,
           })}
         />
         <JsonLd

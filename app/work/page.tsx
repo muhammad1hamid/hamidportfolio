@@ -52,6 +52,7 @@ export default function WorkPage() {
       <JsonLd
         data={pageSchema("/work/", title, description, {
           type: "CollectionPage",
+          breadcrumb: true,
         })}
       />
     </main>

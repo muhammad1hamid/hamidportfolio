@@ -7,6 +7,10 @@ import { ContentPage, ProjectCta } from "@/components/seo/ContentPage";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ServiceDecisions } from "@/components/seo/ServiceDecisions";
 import { ServiceLocalContext } from "@/components/seo/ServiceLocalContext";
+import {
+  ServiceBuyerGuide,
+  ServiceSectionLinks,
+} from "@/components/seo/ServiceBuyerGuide";
 import { GrowthEngine } from "@/components/seo/GrowthEngine";
 import { EditorialFAQ } from "@/components/ui/EditorialFAQ";
 
@@ -54,21 +58,22 @@ export default async function ServicePage({
           Explore actual website work ↗
         </Link>
       </div>
+      <ServiceSectionLinks slug={service.slug} />
       <ServiceDecisions slug={service.slug} />
       <ServiceLocalContext slug={service.slug} />
       <div className="content-two-columns">
         <section>
-          <h2>The problem to solve</h2>
+          <h2 id="problem">The problem to solve</h2>
           <p>{service.problem}</p>
         </section>
         <section>
-          <h2>Who it suits</h2>
+          <h2 id="audience">Who it suits</h2>
           <p>{service.audience}</p>
         </section>
       </div>
       <section className="content-section">
         <span className="eyebrow">An agreed scope</span>
-        <h2>What we can build around.</h2>
+        <h2 id="service-scope">What we can build around.</h2>
         <ul className="feature-grid">
           {service.features.map((feature, i) => (
             <li key={feature}>
@@ -79,7 +84,7 @@ export default async function ServicePage({
         </ul>
       </section>
       <section className="content-section">
-        <h2>How the work moves forward</h2>
+        <h2 id="delivery-process">How the work moves forward</h2>
         <ol className="content-steps">
           {service.flow.map((step, i) => (
             <li key={step}>
@@ -91,18 +96,20 @@ export default async function ServicePage({
       </section>
       <div className="content-two-columns">
         <section>
-          <h2>A practical use case</h2>
+          <h2 id="use-case">A practical use case</h2>
           <p>{service.example}</p>
         </section>
         <section>
-          <h2>Tools and integration decisions</h2>
+          <h2 id="integration-decisions">Tools and integration decisions</h2>
           <p>{service.integration}</p>
         </section>
       </div>
       {service.slug === "web-development" ||
       service.slug === "landing-page-development" ? (
         <aside className="content-proof">
-          <h2>See the work, then discuss your direction.</h2>
+          <h2 id="project-examples">
+            See the work, then discuss your direction.
+          </h2>
           <p>
             Explore supplied live websites, actual desktop and mobile
             screenshots, and the experience notes behind selected projects.
@@ -121,7 +128,7 @@ export default async function ServicePage({
         </aside>
       ) : (
         <aside className="content-proof">
-          <h2>Start with your process.</h2>
+          <h2 id="project-examples">Start with your process.</h2>
           <p>
             Bring an example of the enquiry or task you want to improve. We can
             assess feasibility and define a small pilot. Published website work
@@ -133,12 +140,13 @@ export default async function ServicePage({
           </Link>
         </aside>
       )}
+      <ServiceBuyerGuide slug={service.slug} />
       <EditorialFAQ
         context={service.slug}
         items={service.faqs.map((faq) => ({ question: faq.q, answer: faq.a }))}
       />
       <section className="content-section">
-        <h2>Connected services</h2>
+        <h2 id="connected-services">Connected services</h2>
         <div className="related-links">
           {service.related.map((slug) => {
             const related = serviceBySlug(slug)!;

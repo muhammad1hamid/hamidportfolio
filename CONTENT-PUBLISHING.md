@@ -55,6 +55,8 @@ On 7 December 2026 the owner confirmed design and development of thirteen additi
 
 Pakistan is the factual base. On 7 December 2026 the owner confirmed in-person client meetings as well as remote work. Islamabad is a service market, with meetings by arrangement; no public office address, opening hours or Google Business Profile is verified. Keep this distinction in visible copy and schema. Do not create near-duplicate city pages or invent an office. The current programme and evidence are in `docs/seo/`; `data/service-markets.json` owns the service-specific local buying guidance.
 
+Phase 6 adds `data/service-guidance.json` for the web/AI commissioning comparisons and planning answers. Keep the published question IDs in that file and `data/service-markets.json` stable when revising wording. Reuse the established service URLs and link to useful answer fragments. Run `npm run test:search-ci` after a production build to check all-page SEO, connected schema and internal fragment targets. The incremental audit and account dependencies are in `docs/seo/phase-6/`.
+
 ## Verified case-study template
 
 This template is for future editorial use, not an unfinished public page. Omit sections whose facts are unavailable.

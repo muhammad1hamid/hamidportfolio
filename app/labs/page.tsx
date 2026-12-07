@@ -64,6 +64,7 @@ export default function LabsPage() {
           "/labs/",
           "HAMID LABS",
           "Browser-based planning tools by Hamid.",
+          { breadcrumb: true },
         )}
       />
     </main>

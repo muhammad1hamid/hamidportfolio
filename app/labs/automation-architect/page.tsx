@@ -256,6 +256,10 @@ export default function ArchitectPage() {
           "/labs/automation-architect/",
           "AI Business Automation Architect",
           "A free browser-local automation planner and workflow simulation tool.",
+          {
+            mainEntity: "/labs/automation-architect/#application",
+            breadcrumb: true,
+          },
         )}
       />
       <JsonLd

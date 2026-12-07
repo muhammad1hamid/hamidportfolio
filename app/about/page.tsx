@@ -20,7 +20,9 @@ export default function AboutPage() {
     >
       <About />
       <section className="content-section">
-        <h2>Working together in Islamabad and remotely.</h2>
+        <h2 id="working-together">
+          Working together in Islamabad and remotely.
+        </h2>
         <p>{site.meetingNote}</p>
         <p>
           Start with your current website or process and the change you need. We
@@ -31,7 +33,7 @@ export default function AboutPage() {
         </Link>
       </section>
       <section className="content-section">
-        <h2>Work with a builder, directly.</h2>
+        <h2 id="independent-practice">Work with a builder, directly.</h2>
         <p>
           My work connects visual direction with practical implementation:
           websites that explain an offer, pages that answer the questions buyers
@@ -50,16 +52,22 @@ export default function AboutPage() {
         </div>
       </section>
       <section className="content-section">
-        <h2>Explore before we talk.</h2>
+        <h2 id="portfolio-proof">Explore before we talk.</h2>
         <p>
           The portfolio includes actual website captures and live links. Project
           walkthroughs explain visible features and visitor journeys.
           Self-directed demos identify my confirmed contribution on their
-          project pages; ElevateX Lab is my official agency website. Client
-          video testimonials have their own watch pages.
+          project pages; their fictional business details and sample results are
+          not client outcomes. ElevateX Lab is my official agency website.
+          Client video testimonials have their own watch pages, separate from
+          the demos.
         </p>
         <div className="related-links">
           <Link href="/work/">Website portfolio ↗</Link>
+          <Link href="/work/realnet-property/">
+            RealNet design and development demo ↗
+          </Link>
+          <Link href="/work/elevate-x/">My official agency website ↗</Link>
           <Link href="/services/">Explore services ↗</Link>
           <Link href="/growth/">Search and AI visibility ↗</Link>
           <Link href="/testimonials/">Client video testimonials ↗</Link>

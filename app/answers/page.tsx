@@ -54,7 +54,7 @@ export default function AnswersPage() {
       />
       <p className="article-byline">
         By <Link href="/about/">{site.personName}</Link> · Updated{" "}
-        <time dateTime="2026-11-22">22 November 2026</time> ·{" "}
+        <time dateTime="2026-12-07">7 December 2026</time> ·{" "}
         <Link href="/editorial-policy/">Content standards</Link>
       </p>
       <ProjectCta />

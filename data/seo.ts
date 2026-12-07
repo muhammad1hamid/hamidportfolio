@@ -182,7 +182,11 @@ export function pageSchema(
   path: string,
   name: string,
   description: string,
-  { type = "WebPage", mainEntity }: { type?: string; mainEntity?: string } = {},
+  {
+    type = "WebPage",
+    mainEntity,
+    breadcrumb = false,
+  }: { type?: string; mainEntity?: string; breadcrumb?: boolean } = {},
 ) {
   return {
     "@context": "https://schema.org",
@@ -192,6 +196,10 @@ export function pageSchema(
     name,
     description,
     isPartOf: { "@id": absolute("/#website") },
+    about: { "@id": absolute(mainEntity || "/#organization") },
+    ...(breadcrumb && {
+      breadcrumb: { "@id": absolute(`${path}#breadcrumb`) },
+    }),
     primaryImageOfPage: {
       "@type": "ImageObject",
       "@id": absolute(`${path === "/about/" ? "/" : path}#primaryimage`),

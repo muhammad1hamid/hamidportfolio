@@ -14,6 +14,8 @@
     "start": "node scripts/serve.mjs",
     "test:browser": "node scripts/qa.mjs",
     "test:seo": "node scripts/qa-seo.mjs",
+    "test:answer-readiness": "node scripts/qa-answer-readiness.mjs",
+    "test:search-ci": "node scripts/qa-search-ci.mjs",
     "test:seo-foundation": "node scripts/qa-seo-foundation.mjs",
     "test:local-search": "node scripts/qa-local-search.mjs",
     "test:social": "node scripts/qa-social-preview.mjs",

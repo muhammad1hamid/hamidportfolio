@@ -111,7 +111,7 @@ export function ServiceDecisions({ slug }: { slug: string }) {
   if (!item) return null;
   return (
     <section className="content-proof service-decisions">
-      <h2>{item.title}</h2>
+      <h2 id="scope-decisions">{item.title}</h2>
       <p>{item.intro}</p>
       {item.example && <p>{item.example}</p>}
       <ul className="plain-list">

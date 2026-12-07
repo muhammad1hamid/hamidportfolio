@@ -70,15 +70,41 @@
 .content-section > p {
   max-width: 840px;
 }
-.service-local-context h3 {
+.service-local-context h3,
+.service-buyer-guide h3 {
   margin: 28px 0 12px;
   max-width: 46ch;
   font-size: clamp(18px, 1.7vw, 23px);
   line-height: 1.4;
   font-weight: 600;
 }
-.service-local-context > div > p {
+.service-local-context > div > p,
+.service-buyer-guide > div > p {
   max-width: 74ch;
+}
+.service-buyer-guide > div > .text-link {
+  display: inline-block;
+  margin-top: 12px;
+}
+.service-section-links {
+  margin-top: 28px;
+}
+.service-buyer-guide .comparison-table table {
+  min-width: 680px;
+}
+.service-buyer-guide .service-table-hint {
+  display: none;
+}
+@media (max-width: 767px) {
+  .service-buyer-guide .service-table-hint {
+    display: block;
+    margin-top: 16px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+}
+.content-page :is(h2, h3)[id] {
+  scroll-margin-top: 120px;
 }
 .content-section > .eyebrow {
   display: block;

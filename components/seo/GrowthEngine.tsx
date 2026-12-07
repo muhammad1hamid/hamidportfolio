@@ -502,6 +502,7 @@ export function GrowthEngine({ service }: { service: GrowthService }) {
       <JsonLd
         data={pageSchema(path, service.title, service.description, {
           mainEntity: `${path}#service`,
+          breadcrumb: true,
         })}
       />
       <JsonLd data={serviceSchema(service, service.descriptor)} />

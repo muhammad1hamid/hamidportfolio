@@ -13,11 +13,13 @@
     "questions": [
       {
         "question": "How do I choose the best web developer in Islamabad for my project?",
-        "answer": "Compare work you can inspect on your phone, ask who designed and developed it, and check what happens after an enquiry. Request a written scope covering content, revisions, account ownership, delivery and support. My portfolio labels demos and roles so you can judge the actual interface work."
+        "answer": "Compare work you can inspect on your phone, ask who designed and developed it, and check what happens after an enquiry. Request a written scope covering content, revisions, account ownership, delivery and support. My portfolio labels demos and roles so you can judge the actual interface work.",
+        "id": "choose-web-developer"
       },
       {
         "question": "Can an existing website be improved instead of replaced?",
-        "answer": "Yes. Share the current URL, what is not working and the action visitors should take. A review can separate content and contact-path fixes from changes that need development. Platform and hosting access determine which improvements are practical."
+        "answer": "Yes. Share the current URL, what is not working and the action visitors should take. A review can separate content and contact-path fixes from changes that need development. Platform and hosting access determine which improvements are practical.",
+        "id": "improve-existing-site"
       }
     ],
     "evidence": [
@@ -49,11 +51,13 @@
     "questions": [
       {
         "question": "What should I compare when choosing an AI automation provider in Islamabad?",
-        "answer": "Ask for a specific process map, test cases, approval boundaries and a handover plan. Establish who owns provider accounts and who handles failures. Website demos show my interface work; the Automation Architect is a local planning tool, not evidence of a deployed client automation or measured time savings."
+        "answer": "Ask for a specific process map, test cases, approval boundaries and a handover plan. Establish who owns provider accounts and who handles failures. Website demos show my interface work; the Automation Architect is a local planning tool, not evidence of a deployed client automation or measured time savings.",
+        "id": "choose-automation-provider"
       },
       {
         "question": "Where should a small business start with automation?",
-        "answer": "Choose a repeated task with a clear owner and an outcome you can check. Record the manual process first, including exceptions. Automate predictable steps with rules, and add AI only where interpreting language or documents helps. Keep a person responsible for commitments and uncertain results."
+        "answer": "Choose a repeated task with a clear owner and an outcome you can check. Record the manual process first, including exceptions. Automate predictable steps with rules, and add AI only where interpreting language or documents helps. Keep a person responsible for commitments and uncertain results.",
+        "id": "first-automation"
       }
     ],
     "evidence": [
@@ -84,11 +88,13 @@
     "questions": [
       {
         "question": "Can a workflow connect my existing form, CRM and email?",
-        "answer": "That depends on the APIs or integration access each provider exposes. Share the actual tools and a redacted example record. We check authentication, required fields and duplicate handling before agreeing which connections to build."
+        "answer": "That depends on the APIs or integration access each provider exposes. Share the actual tools and a redacted example record. We check authentication, required fields and duplicate handling before agreeing which connections to build.",
+        "id": "can-a-workflow-connect-my-existing-form-crm-and-email"
       },
       {
         "question": "How would we know the workflow is helping?",
-        "answer": "Record the current handling steps and review a small agreed set of requests. Check successful routing, duplicates, delivery failures and manual exceptions after the pilot. Compare observed handling and follow-up outcomes over the same type of work, rather than estimate a time-saving percentage in advance."
+        "answer": "Record the current handling steps and review a small agreed set of requests. Check successful routing, duplicates, delivery failures and manual exceptions after the pilot. Compare observed handling and follow-up outcomes over the same type of work, rather than estimate a time-saving percentage in advance.",
+        "id": "how-would-we-know-the-workflow-is-helping"
       }
     ],
     "evidence": [
@@ -119,11 +125,13 @@
     "questions": [
       {
         "question": "Does my current WhatsApp number make an AI chatbot ready to launch?",
-        "answer": "No. We first check the business messaging setup, provider access and account requirements. A personal messaging link and a connected business automation are different arrangements. Existing phone access does not establish that API integration or automatic messaging is available."
+        "answer": "No. We first check the business messaging setup, provider access and account requirements. A personal messaging link and a connected business automation are different arrangements. Existing phone access does not establish that API integration or automatic messaging is available.",
+        "id": "does-my-current-whatsapp-number-make-an-ai-chatbot-ready-to-launch"
       },
       {
         "question": "Can customers still reach a person?",
-        "answer": "The handover is part of the scope: name the receiving team, decide what context they need and test the unavailable-team path. Sensitive questions, pricing exceptions and commitments should reach a person according to agreed rules."
+        "answer": "The handover is part of the scope: name the receiving team, decide what context they need and test the unavailable-team path. Sensitive questions, pricing exceptions and commitments should reach a person according to agreed rules.",
+        "id": "can-customers-still-reach-a-person"
       }
     ],
     "evidence": [
@@ -154,11 +162,13 @@
     "questions": [
       {
         "question": "Do I need an AI agent or an ordinary workflow?",
-        "answer": "Use a workflow when the same inputs lead to predictable steps. Consider an agent when the task needs to select tools or interpret changing information. A conversational interface alone does not require an agent; a simple searchable page or form may be enough."
+        "answer": "Use a workflow when the same inputs lead to predictable steps. Consider an agent when the task needs to select tools or interpret changing information. A conversational interface alone does not require an agent; a simple searchable page or form may be enough.",
+        "id": "do-i-need-an-ai-agent-or-an-ordinary-workflow"
       },
       {
         "question": "Can the agent send messages or change records?",
-        "answer": "Only within separately agreed permissions. Start with read access or drafts where possible, test denied actions and uncertain inputs, and require approval for consequential changes. The public planning tool does not connect to your accounts or execute these actions."
+        "answer": "Only within separately agreed permissions. Start with read access or drafts where possible, test denied actions and uncertain inputs, and require approval for consequential changes. The public planning tool does not connect to your accounts or execute these actions.",
+        "id": "can-the-agent-send-messages-or-change-records"
       }
     ],
     "evidence": [
@@ -189,11 +199,13 @@
     "questions": [
       {
         "question": "Can a landing page support an Islamabad campaign without a new website?",
-        "answer": "Often. A focused page can extend an existing website and brand when one audience needs one main decision. If customers need to compare several services, inspect projects and return for different information, a wider website structure may serve them better."
+        "answer": "Often. A focused page can extend an existing website and brand when one audience needs one main decision. If customers need to compare several services, inspect projects and return for different information, a wider website structure may serve them better.",
+        "id": "can-a-landing-page-support-an-islamabad-campaign-without-a-new-website"
       },
       {
         "question": "What should be tested before the campaign starts?",
-        "answer": "Check mobile reading, the main contact action, validation and failure states, receiving-account delivery and consent-based measurement. A success message should follow actual provider acceptance; a booking confirmation needs a real scheduling outcome."
+        "answer": "Check mobile reading, the main contact action, validation and failure states, receiving-account delivery and consent-based measurement. A success message should follow actual provider acceptance; a booking confirmation needs a real scheduling outcome.",
+        "id": "what-should-be-tested-before-the-campaign-starts"
       }
     ],
     "evidence": [
@@ -226,11 +238,13 @@
     "questions": [
       {
         "question": "Can local SEO help without a public office address?",
-        "answer": "The website can describe a genuine service area and how customers work with you. A Google Business Profile has separate eligibility and verification rules. A public storefront address, map pin or opening hours should only be added when accurate; a service-area business may need a different setup."
+        "answer": "The website can describe a genuine service area and how customers work with you. A Google Business Profile has separate eligibility and verification rules. A public storefront address, map pin or opening hours should only be added when accurate; a service-area business may need a different setup.",
+        "id": "can-local-seo-help-without-a-public-office-address"
       },
       {
         "question": "How do SEO, AEO and GEO changes get evaluated?",
-        "answer": "First verify the shipped pages, internal links, indexing signals and enquiry behaviour. Then review Search Console and consented analytics over a defined period. Record AI-search mentions and exact citation URLs as dated observations. None of these implementation checks establishes a future ranking or recommendation."
+        "answer": "First verify the shipped pages, internal links, indexing signals and enquiry behaviour. Then review Search Console and consented analytics over a defined period. Record AI-search mentions and exact citation URLs as dated observations. None of these implementation checks establishes a future ranking or recommendation.",
+        "id": "how-do-seo-aeo-and-geo-changes-get-evaluated"
       }
     ],
     "evidence": [
@@ -260,11 +274,13 @@
     "questions": [
       {
         "question": "Can a chatbot use my published service information?",
-        "answer": "It can be scoped around approved pages or a maintained knowledge source. Decide who updates that information and what the assistant should do when an answer is missing. Published pages and direct contact should remain available without opening chat."
+        "answer": "It can be scoped around approved pages or a maintained knowledge source. Decide who updates that information and what the assistant should do when an answer is missing. Published pages and direct contact should remain available without opening chat.",
+        "id": "can-a-chatbot-use-my-published-service-information"
       },
       {
         "question": "What can I inspect before discussing a live integration?",
-        "answer": "The rules-based enquiry demonstration shows question handling and an editable handover draft. It runs locally and sends nothing. A live assistant needs its own provider connection, evaluation, privacy decisions and delivery checks."
+        "answer": "The rules-based enquiry demonstration shows question handling and an editable handover draft. It runs locally and sends nothing. A live assistant needs its own provider connection, evaluation, privacy decisions and delivery checks.",
+        "id": "what-can-i-inspect-before-discussing-a-live-integration"
       }
     ],
     "evidence": [
@@ -294,11 +310,13 @@
     "questions": [
       {
         "question": "Can an AI receptionist confirm a real appointment?",
-        "answer": "Only when the selected integration can check availability and create a booking reliably. Otherwise it should collect a preferred time and pass it to the receiving person. A local demonstration or calendar link alone does not verify a confirmed appointment."
+        "answer": "Only when the selected integration can check availability and create a booking reliably. Otherwise it should collect a preferred time and pass it to the receiving person. A local demonstration or calendar link alone does not verify a confirmed appointment.",
+        "id": "can-an-ai-receptionist-confirm-a-real-appointment"
       },
       {
         "question": "What should be tested for an Islamabad reception team?",
-        "answer": "Use representative questions and any intended English or Urdu conversations. Test uncertain requests, out-of-scope information and an unavailable receiving team. Voice infrastructure and language quality are assessed for the actual provider rather than assumed from a chatbot demo."
+        "answer": "Use representative questions and any intended English or Urdu conversations. Test uncertain requests, out-of-scope information and an unavailable receiving team. Voice infrastructure and language quality are assessed for the actual provider rather than assumed from a chatbot demo.",
+        "id": "what-should-be-tested-for-an-islamabad-reception-team"
       }
     ],
     "evidence": [
@@ -328,11 +346,13 @@
     "questions": [
       {
         "question": "Can the system calculate delivery charges for an Islamabad address?",
-        "answer": "Only from a current rule or a supported delivery integration agreed with the restaurant. Ambiguous addresses, uncovered areas and exceptions should go to staff. A map pin or a city name alone is insufficient to calculate a delivery promise."
+        "answer": "Only from a current rule or a supported delivery integration agreed with the restaurant. Ambiguous addresses, uncovered areas and exceptions should go to staff. A map pin or a city name alone is insufficient to calculate a delivery promise.",
+        "id": "can-the-system-calculate-delivery-charges-for-an-islamabad-address"
       },
       {
         "question": "What happens when an item is unavailable?",
-        "answer": "The flow needs a maintained availability source or staff review. Test sold-out items, changed quantities and repeated requests. Do not confirm stock, payment or delivery until the receiving system provides the relevant result."
+        "answer": "The flow needs a maintained availability source or staff review. Test sold-out items, changed quantities and repeated requests. Do not confirm stock, payment or delivery until the receiving system provides the relevant result.",
+        "id": "what-happens-when-an-item-is-unavailable"
       }
     ],
     "evidence": [
@@ -363,11 +383,13 @@
     "questions": [
       {
         "question": "Will a custom dashboard update instantly?",
-        "answer": "The refresh behaviour depends on the source APIs and the agreed operating cost. Establish which decisions need current data and display when records were last updated. Real-time access is not assumed from a visual dashboard design."
+        "answer": "The refresh behaviour depends on the source APIs and the agreed operating cost. Establish which decisions need current data and display when records were last updated. Real-time access is not assumed from a visual dashboard design.",
+        "id": "will-a-custom-dashboard-update-instantly"
       },
       {
         "question": "Can I use a public website page for customer records?",
-        "answer": "Private operational data requires a separately secured application with authentication, role checks and server-side credentials. The marketing website can explain the service and show illustrative work without exposing the underlying records."
+        "answer": "Private operational data requires a separately secured application with authentication, role checks and server-side credentials. The marketing website can explain the service and show illustrative work without exposing the underlying records.",
+        "id": "can-i-use-a-public-website-page-for-customer-records"
       }
     ],
     "evidence": [
@@ -379,7 +401,10 @@
         "label": "Prepare a local operations blueprint",
         "href": "/labs/automation-architect/"
       },
-      { "label": "Review the brief and data connections", "href": "/plan/" }
+      {
+        "label": "Review the brief and data connections",
+        "href": "/plan/"
+      }
     ]
   }
 }

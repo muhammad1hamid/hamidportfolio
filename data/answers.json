@@ -36,7 +36,7 @@
     "group": "Choosing a website",
     "question": "Should I redesign my website or improve the existing one?",
     "answer": "Identify the problem first. Unclear messaging, a broken enquiry path or slow loading may have a focused fix. A broader redesign is useful when the structure no longer fits your services or editing needs. Bring your current URL and the journey you want to improve.",
-    "href": "/web-development/",
+    "href": "/web-development/#improve-existing-site",
     "label": "Discuss web development"
   },
   {
@@ -124,14 +124,14 @@
     "group": "Chatbots and automation",
     "question": "How should I measure whether automation helps?",
     "answer": "Choose one task and record a baseline, such as handling time or correctly routed enquiries. Run representative cases, record mistakes and account for review time. Compare the same task and conditions after the pilot rather than treating a demo as evidence of business savings.",
-    "href": "/ai-automation/",
+    "href": "/ai-automation/#first-automation",
     "label": "Scope an automation pilot"
   },
   {
     "id": "demo-projects",
     "group": "Work and evidence",
     "question": "Are the portfolio examples client projects or demos?",
-    "answer": "Bridal House, Editing Julian and Qadeer Jewellers are self-directed demo websites built by Hamid. Their pages explain the visible experience and development contribution. They are not presented as commissioned client work or measured business results. Other portfolio entries retain their available project context.",
+    "answer": "The portfolio separates self-directed demo websites, interface notes and Hamid’s official ElevateX Lab agency website. Demo pages identify his confirmed design or development contribution and show real interface captures. Fictional demo businesses, sample data and local-only form results are not commissioned client work, delivered enquiries or measured business outcomes.",
     "href": "/case-studies/",
     "label": "Read project walkthroughs"
   },
@@ -182,5 +182,37 @@
     "answer": "Start with the pages buyers need most. Check that each preferred URL returns a usable page, allows crawling, answers a specific buyer question and leads to a contact action a visitor can use.",
     "href": "/growth/",
     "label": "See the Growth Engine audit scope"
+  },
+  {
+    "id": "template-or-custom",
+    "group": "Choosing a website",
+    "question": "Should I choose a template, redesign or custom website?",
+    "answer": "Use a template when its structure fits the offer and your team can maintain it. Improve an existing site when the platform is sound and the problem is specific. Consider a custom build when the visitor journey, integrations or editing requirements need a different structure. Review the current site before deciding.",
+    "href": "/web-development/#compare-approaches",
+    "label": "Compare website approaches"
+  },
+  {
+    "id": "existing-design",
+    "group": "Planning the work",
+    "question": "Can you build from an existing design?",
+    "answer": "Yes. Share the design files, mobile layouts, font and image licenses, and notes for interactive states. We can identify missing screens, content and integration requirements before estimating development. For agency work, the scope also needs to state who approves changes and how review and handover will work.",
+    "href": "/web-development/#existing-design",
+    "label": "Plan development from an existing design"
+  },
+  {
+    "id": "automation-failure",
+    "group": "Chatbots and automation",
+    "question": "What should happen when an AI workflow fails?",
+    "answer": "A failed or uncertain step should leave a visible record and a route to a person. Keep the original request, record the failed stage and prevent a retry from creating a duplicate. Agree who receives alerts, which steps can retry safely and when staff must take over before the pilot goes live.",
+    "href": "/ai-automation/#automation-failure",
+    "label": "Read the failure and recovery approach"
+  },
+  {
+    "id": "human-approvals",
+    "group": "Chatbots and automation",
+    "question": "How are approvals and human handoffs handled?",
+    "answer": "Agree which actions the system may perform and which require a named person to approve them. Quotes, bookings, payments and unusual requests need explicit boundaries. A handoff should include the request, relevant source information and the reason for escalation; test that it reaches the receiving team rather than just producing a draft.",
+    "href": "/ai-automation/#human-approvals",
+    "label": "Plan human approval boundaries"
   }
 ]

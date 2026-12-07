@@ -12,11 +12,11 @@ export function ServiceLocalContext({ slug }: { slug: string }) {
     >
       <h2 id="service-market-title">{market.heading}</h2>
       <p>{market.summary}</p>
-      <h3>What shapes the quote?</h3>
+      <h3 id="quote-factors">What shapes the quote?</h3>
       <p>{market.costFactors}</p>
-      {market.questions.map(({ question, answer }) => (
-        <div key={question}>
-          <h3>{question}</h3>
+      {market.questions.map(({ id, question, answer }) => (
+        <div key={id}>
+          <h3 id={id}>{question}</h3>
           <p>{answer}</p>
         </div>
       ))}

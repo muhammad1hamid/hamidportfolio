@@ -290,6 +290,8 @@ try {
   });
   assert.equal(await tagged.locator("#hamid-gtm-container").count(), 1);
   assert.equal(tagRequests, 1);
+  // Complete in-flight local transport fixtures before disposing API responses.
+  await canonical.unrouteAll({ behavior: "wait" });
   await canonical.close();
   report.checks.push(
     "11 unique service contexts, 66 responsive combinations and 11 scoped accessibility scans; factual service area and provider identities; no fabricated local-business or FAQ markup.",

@@ -28,6 +28,7 @@ export function Breadcrumbs({ items }: { items: Crumb[] }) {
         data={{
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
+          "@id": absolute(`${items.at(-1)?.href || "/"}#breadcrumb`),
           itemListElement: crumbs.map((item, i) => ({
             "@type": "ListItem",
             position: i + 1,
@@ -73,7 +74,13 @@ export function ContentPage({
         <p>{intro}</p>
       </header>
       {children}
-      <JsonLd data={pageSchema(path, title, intro, { type, mainEntity })} />
+      <JsonLd
+        data={pageSchema(path, title, intro, {
+          type,
+          mainEntity,
+          breadcrumb: true,
+        })}
+      />
     </>
   );
   return (

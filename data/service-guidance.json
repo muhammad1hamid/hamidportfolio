@@ -1,0 +1,100 @@
+{
+  "web-development": {
+    "comparisonHeading": "Template, redesign or custom build?",
+    "comparisonAnswer": "Use a template when its structure fits the offer and your team can maintain it. Improve an existing site when the platform is sound and the problem is specific. Consider a custom build when the visitor journey, integrations or editing requirements need a different structure. Review the current site before deciding.",
+    "headers": ["Approach", "When it fits", "Check before committing"],
+    "rows": [
+      [
+        "Adapt a template",
+        "A familiar page structure and standard features cover the brief.",
+        "Editing access, accessibility, ongoing licenses and the limits of customisation."
+      ],
+      [
+        "Improve or redesign",
+        "The current site can support the changes to messaging, layout or enquiry handling.",
+        "Platform access, existing search URLs and whether the underlying problems can be fixed."
+      ],
+      [
+        "Custom build or rebuild",
+        "The existing structure cannot reasonably support the required experience or connections.",
+        "Content migration, redirects, integration testing and a documented handover."
+      ]
+    ],
+    "reading": {
+      "href": "/insights/ai-website-builder-vs-custom-development/",
+      "label": "Compare an AI website builder with custom development"
+    },
+    "questions": [
+      {
+        "id": "website-timeline",
+        "question": "How long does a custom website take?",
+        "answer": "A useful schedule follows an agreed scope, approved content and confirmed integration access. The page types, custom interactions, review rounds and migration work determine the stages. Share your target launch date and identify who approves each stage; we can then agree a schedule rather than promise the same turnaround for every website.",
+        "href": "/plan/",
+        "label": "Prepare a scope and target date"
+      },
+      {
+        "id": "existing-design",
+        "question": "Can you build from an existing design?",
+        "answer": "Yes. Share the design files, mobile layouts, font and image licenses, and notes for interactive states. We can identify missing screens, content and integration requirements before estimating development. For agency work, the scope also needs to state who approves changes and how review and handover will work.",
+        "href": "/for-agencies/",
+        "label": "See the agency collaboration approach"
+      },
+      {
+        "id": "website-brief",
+        "question": "What should I provide before website development starts?",
+        "answer": "Provide the business goal, intended audience, required pages, approved copy, brand assets and images you have permission to use. List existing URLs that must be preserved and any booking, payment or CRM connections. Name the person who approves the work and flag content or account access that is still missing.",
+        "href": "/blog/business-website-brief/#pages",
+        "label": "Read the website brief checklist"
+      }
+    ]
+  },
+  "ai-automation": {
+    "comparisonHeading": "Which parts of the process need AI?",
+    "comparisonAnswer": "AI automation uses a model to interpret or produce information inside a defined business process. A rules-based workflow is usually a better starting point when the next step is already known. Use AI for a specific language or document task, and consider an agent only when choosing steps is part of the requirement.",
+    "headers": ["Approach", "Useful task", "Boundary to agree"],
+    "rows": [
+      [
+        "Rules-based workflow",
+        "Send a validated enquiry to the owner selected by a service field.",
+        "Duplicate handling, delivery confirmation and a manual retry path."
+      ],
+      [
+        "AI-assisted step",
+        "Summarise an incoming brief or suggest a category for review.",
+        "Approved data, representative test cases and handling uncertain output."
+      ],
+      [
+        "Bounded AI agent",
+        "Select permitted tools or steps within an agreed task.",
+        "Least-privilege access, approval before commitments and an auditable stop condition."
+      ]
+    ],
+    "reading": {
+      "href": "/blog/ai-agent-chatbot-workflow/#choose",
+      "label": "Compare chatbots, fixed workflows and agents"
+    },
+    "questions": [
+      {
+        "id": "connect-business-tools",
+        "question": "Can AI connect WhatsApp, website forms, a CRM and a dashboard?",
+        "answer": "These tools can be connected when the providers support the required interfaces and the business has suitable account access. AI is optional: many transfers need only validation and routing rules. Define which system owns each record, how delivery is confirmed and who handles errors before agreeing an integration.",
+        "href": "/workflow-automation/",
+        "label": "Scope the workflow connections"
+      },
+      {
+        "id": "automation-failure",
+        "question": "What should happen when an AI workflow fails?",
+        "answer": "A failed or uncertain step should leave a visible record and a route to a person. Keep the original request, record the failed stage and prevent a retry from creating a duplicate. Agree who receives alerts, which steps can retry safely and when staff must take over before the pilot goes live.",
+        "href": "/insights/first-workflow-to-automate/#lead-routing-test",
+        "label": "Inspect the labelled lead-routing test example"
+      },
+      {
+        "id": "human-approvals",
+        "question": "How are approvals and human handoffs handled?",
+        "answer": "Agree which actions the system may perform and which require a named person to approve them. Quotes, bookings, payments and unusual requests need explicit boundaries. A handoff should include the request, relevant source information and the reason for escalation; test that it reaches the receiving team rather than just producing a draft.",
+        "href": "/blog/chatbot-human-handover/#states",
+        "label": "Distinguish drafts, delivery and confirmed handover"
+      }
+    ]
+  }
+}
