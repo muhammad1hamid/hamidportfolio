@@ -1,6 +1,6 @@
 # Phase 6 completion report
 
-7 December 2026. Read the [implementation inventory](PHASE-6-IMPLEMENTATION.md) for every changed file and the [QA report](PHASE-6-QA-REPORT.md) for actual measurements and limitations.
+7–8 December 2026. Read the [implementation inventory](PHASE-6-IMPLEMENTATION.md) for every changed file and the [QA report](PHASE-6-QA-REPORT.md) for actual measurements and limitations.
 
 ## A. Executive summary
 

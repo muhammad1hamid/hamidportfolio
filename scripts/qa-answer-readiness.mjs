@@ -184,12 +184,43 @@ try {
     await live.evaluate(() => document.fonts.ready);
     for (const width of widths) {
       await live.setViewportSize({ width, height: 960 });
-      assert.equal(
-        await live.evaluate(
-          () => document.documentElement.scrollWidth > innerWidth + 1,
-        ),
-        false,
-        `${path}: page overflow at ${width}px`,
+      // Let responsive observers and browser layout settle before measuring.
+      await live.evaluate(
+        () =>
+          new Promise((resolve) =>
+            requestAnimationFrame(() => requestAnimationFrame(resolve)),
+          ),
+      );
+      const layout = await live.evaluate(() => ({
+        viewport: innerWidth,
+        width: document.documentElement.scrollWidth,
+        outside: [...document.querySelectorAll("body *")]
+          .filter((node) => {
+            const rect = node.getBoundingClientRect();
+            return rect.width && rect.right > innerWidth + 1;
+          })
+          .slice(0, 15)
+          .map((node) => ({
+            tag: node.tagName,
+            id: node.id,
+            className: node.getAttribute("class"),
+            right: node.getBoundingClientRect().right,
+            width: node.getBoundingClientRect().width,
+            text: node.textContent?.trim().slice(0, 80),
+          })),
+      }));
+      if (layout.width > width + 1) {
+        await live.screenshot({
+          path: `${output}/${path.split("/")[1]}-${width}-overflow.png`,
+        });
+        await writeFile(
+          `${output}/overflow.json`,
+          JSON.stringify({ path, ...layout }, null, 2),
+        );
+      }
+      assert.ok(
+        layout.width <= width + 1,
+        `${path}: page overflow at ${width}px: ${JSON.stringify(layout)}`,
       );
       report.responsive.push({ path, width, overflow: false });
     }

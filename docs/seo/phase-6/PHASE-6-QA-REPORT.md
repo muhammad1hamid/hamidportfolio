@@ -1,6 +1,6 @@
 # Phase 6 validation
 
-Date: 7 December 2026. Baseline `0a66e6c`; final source is built in `D:/Hamid/hamid portfolio/phase-6-release`. The clean export excludes the pre-existing process/timeline edits and untracked process artwork. Ports 3013/3015 serve baseline/final exports; the CI runner starts its own local server at 3014.
+Dates: 7–8 December 2026. Baseline `0a66e6c`; final source is built in `D:/Hamid/hamid portfolio/phase-6-release`. The clean export excludes the pre-existing process/timeline edits and untracked process artwork. Ports 3013/3015 serve baseline/final exports; the CI runner starts its own local server at 3014.
 
 ## Executed checks
 
@@ -32,6 +32,12 @@ The first full local-search test reached all eleven services but failed while di
 The baseline live HTML and local source export were identical. Main H1 remained `Build. Grow. Automate.` before and after hydration. No-JS visible words were 978, versus SAGE's inconsistent 230/27 samples. Chrome accessible StaticText yielded 930 words without JS and 819 after FAQ enhancement; extraction details are in [PHASE-6-BASELINE.md](PHASE-6-BASELINE.md).
 
 Fresh production baseline requests verified priority public pages, robots, sitemap and llms HTTP 200, private studio noindex headers and a genuine missing-path 404. The post-publish check and performance sample are recorded with the release evidence below.
+
+## Production release and cross-platform follow-up
+
+Implementation commit `01f8b8be7f311f51f2d3d7b8873fc512420b4aa5` was pushed to main and Vercel reported a successful deployment. Direct live verification passed all 69 canonical pages, their page-subject/breadcrumb relationships, new service/library anchors, unchanged robots policy, private studio noindex and a genuine 404. Five live routes fit 390px without runtime errors. Detailed output is in `qa-output/phase-6/live/results.json`; no form submission was performed.
+
+The first actual GitHub Actions run completed dependency/browser installation, the Linux production build, TypeScript and the 69-page/191-asset SEO suite. Its hydrated Answers check then reported horizontal overflow at 320px on bundled Chromium 153. Local Chrome is version 158. The answer test now allows two animation frames after each viewport resize and retains exact overflow geometry plus a screenshot on failure; the overflow threshold is unchanged. This follow-up distinguishes responsive scheduling from persistent layout defects. The local pass is not represented as a successful Linux run until that separate workflow passes.
 
 ## Paired mobile Lighthouse diagnostics
 
