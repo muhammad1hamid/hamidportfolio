@@ -14,6 +14,9 @@ import {
 } from "./lib/project-inventory.mjs";
 
 const baseURL = process.env.QA_BASE_URL || "http://127.0.0.1:3000";
+const socialRegistry = JSON.parse(
+  await readFile("data/social-images.json", "utf8"),
+);
 const projectURLs = [
   "https://dental-projeect-itshamid-com.vercel.app/",
   "https://bridal-house-canvas-main.vercel.app/",
@@ -681,6 +684,10 @@ await check(
       const filter = page.getByRole("button", {
         name: new RegExp(`^${category}`),
       });
+      if (count === 0) {
+        assert.equal(await filter.count(), 0);
+        continue;
+      }
       await filter.click();
       assert.equal(await filter.getAttribute("aria-pressed"), "true");
       assert.equal(
@@ -694,7 +701,13 @@ await check(
       );
     }
     await page.getByRole("button", { name: /^All/ }).click();
-    assert.equal(await page.locator(".project-filters button").count(), 4);
+    assert.equal(
+      await page.locator(".project-filters button").count(),
+      3 +
+        Number(
+          projects.some((project) => project.proofType === "portfolio-preview"),
+        ),
+    );
   },
 );
 for (const width of [320, 375, 390, 430, 768, 1024, 1440, 1920]) {
@@ -744,9 +757,9 @@ await check("Archive SEO is route-specific", async () => {
     await page.locator("link[rel=canonical]").getAttribute("href"),
     /\/work\/$/,
   );
-  assert.match(
+  assert.equal(
     await page.locator('meta[property="og:image"]').getAttribute("content"),
-    /\/images\/social\/hamid-work-v2\.jpg$/,
+    `https://itshamid.com${socialRegistry["/work/"].image}`,
   );
   assert.equal(
     await page.locator('meta[name="twitter:card"]').getAttribute("content"),

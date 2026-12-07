@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ContentPage } from "@/components/seo/ContentPage";
 import { experienceMeta } from "@/data/experience";
+import { projects } from "@/data/projects";
 export const metadata = experienceMeta("/editorial-policy/");
 export default function EditorialPage() {
   return (
@@ -13,10 +14,22 @@ export default function EditorialPage() {
       <section className="content-section">
         <h2>Project examples</h2>
         <p>
-          Bridal House, Editing Julian and Qadeer Jewellers are self-directed
-          demo websites built by Hamid. They are labelled as demos on their
-          project pages and portfolio cards. Showing a named business or its
-          media in a demo does not imply a commission or endorsement.
+          The portfolio includes{" "}
+          {
+            projects.filter(
+              (project) => project.proofType === "self-directed-demo",
+            ).length
+          }{" "}
+          owner-confirmed self-directed demo websites. They are labelled as
+          demos on their project pages and portfolio cards. Showing a named
+          business or its media in a demo does not imply a commission or
+          endorsement.
+        </p>
+        <p>
+          ElevateX Lab is Hamid’s official agency website. Interface notes are
+          used where the available evidence supports a walkthrough of the
+          presentation rather than a confirmed development role or client
+          result.
         </p>
         <p>
           Project walkthroughs describe the visible interface and supplied

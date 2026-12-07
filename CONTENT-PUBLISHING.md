@@ -32,6 +32,8 @@ For a single refreshed page, `pageVersions` in the social design file overrides 
 
 ## Search intent map
 
+On 7 December 2026 the owner confirmed design and development of thirteen additional self-directed demos: Classic Detailers, Aurelia, Carpe Diem, Dylan Photography, Fortress, Infinity, Defence Marquee, Bespoke Tailors, The Luxury Florist, Iron Lodge, Davis, M. Hamid Design Services and LuxWatch. Their records are in `data/demo-projects.json`; the portfolio now has 18 demos, one interface-notes project and the official agency website. All 20 projects have documented routes. Fresh public-interface captures support the dated walkthroughs; sample business details, media and credentials are not measured client results. See [the project search-intent and release record](docs/project-stories-dec07.md).
+
 | Route                              | Primary visitor need                                 | Related topics                                                                  |
 | ---------------------------------- | ---------------------------------------------------- | ------------------------------------------------------------------------------- |
 | `/`                                | Identify Hamid and assess the work                   | Independent developer, Pakistan, remote collaboration                           |

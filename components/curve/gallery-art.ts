@@ -2,6 +2,33 @@ import * as THREE from "three";
 import { corridorHalfWidth, pathFrame } from "./geometry";
 import type { CorridorProject } from "./projects";
 
+/** An inset floor bay follows the same curve and station range as its frame. */
+export function floorBayOutline(start: number, end: number, halfWidth: number) {
+  const points: THREE.Vector3[] = [];
+  const first = start + 0.12,
+    last = end - 0.12;
+  const at = (station: number, side: number) => {
+    const f = pathFrame(station);
+    return f.position
+      .clone()
+      .addScaledVector(
+        f.right,
+        side * (corridorHalfWidth(station, halfWidth) - 0.2),
+      )
+      .setY(0.008);
+  };
+  points.push(at(first, -1), at(first, 1), at(last, -1), at(last, 1));
+  for (const side of [-1, 1]) {
+    for (let step = 0; step < 12; step++) {
+      points.push(
+        at(first + ((last - first) * step) / 12, side),
+        at(first + ((last - first) * (step + 1)) / 12, side),
+      );
+    }
+  }
+  return new THREE.BufferGeometry().setFromPoints(points);
+}
+
 /** A floor inscription: strong expanded type, with optical depth compensation. */
 export function floorInscription(project: CorridorProject, anisotropy: number) {
   const canvas = document.createElement("canvas");

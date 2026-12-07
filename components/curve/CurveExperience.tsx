@@ -278,7 +278,13 @@ export function CurveExperience({ children }: { children: ReactNode }) {
     element.addEventListener(
       "pointerdown",
       (event) => {
-        if (event.pointerType === "touch")
+        if (
+          event.pointerType === "touch" &&
+          !(
+            event.target instanceof Element &&
+            event.target.closest("button, a, input, select, textarea")
+          )
+        )
           touch = { x: event.clientX, y: event.clientY };
       },
       { signal: abort.signal },
@@ -394,13 +400,20 @@ export function CurveExperience({ children }: { children: ReactNode }) {
       setSelected(null);
       selectedRef.current = null;
       send("RESTORED");
-      const trigger = origin.current?.matches(
-        `.curve-frame-control[data-project-index="${returningIndex}"]`,
-      )
-        ? origin.current
-        : region.current?.querySelector<HTMLButtonElement>(
-            `.curve-frame-control[data-project-index="${returningIndex}"]`,
-          );
+      const mobileTrigger =
+        origin.current?.matches(".curve-mobile-current") &&
+        origin.current.getClientRects().length
+          ? origin.current
+          : null;
+      const trigger =
+        mobileTrigger ??
+        (origin.current?.matches(
+          `.curve-frame-control[data-project-index="${returningIndex}"]`,
+        )
+          ? origin.current
+          : region.current?.querySelector<HTMLButtonElement>(
+              `.curve-frame-control[data-project-index="${returningIndex}"]`,
+            ));
       restoringFocus.current = true;
       if (trigger?.isConnected && trigger !== document.body)
         trigger.focus({ preventScroll: true });
@@ -499,6 +512,15 @@ export function CurveExperience({ children }: { children: ReactNode }) {
     else dismiss();
   };
   const project = selected === null ? null : corridorProjects[selected];
+  const nearbyIndex = nearby.reduce(
+    (best, index) =>
+      Math.abs(corridorProjects[index].distance - progress * walkLength - 6.5) <
+      Math.abs(corridorProjects[best].distance - progress * walkLength - 6.5)
+        ? index
+        : best,
+    nearby[0] ?? corridorProjects.length - 1,
+  );
+  const nearbyProject = corridorProjects[nearbyIndex];
   return (
     <div
       className="curve-experience"
@@ -562,13 +584,36 @@ export function CurveExperience({ children }: { children: ReactNode }) {
                 </button>
               ))}
             </div>
+            {progress <= 0.96 && (
+              <button
+                className="curve-mobile-current"
+                aria-label={`Preview nearby project: ${nearbyProject.title}`}
+                onClick={() => select(nearbyIndex)}
+              >
+                <img
+                  src={`/images/curve/${nearbyProject.id}-960.webp`}
+                  alt=""
+                  width={64}
+                  height={44}
+                />
+                <span className="curve-mobile-current-copy">
+                  <small>
+                    {nearbyProject.wallSide === "left"
+                      ? "Left wall"
+                      : "Right wall"}{" "}
+                    · Tap to preview
+                  </small>
+                  <strong>{nearbyProject.title}</strong>
+                  <span>{nearbyProject.invitation}</span>
+                </span>
+                <span aria-hidden="true">↗</span>
+              </button>
+            )}
             <div className="curve-hud">
               <div>
                 <span className="curve-counter">
-                  {String(
-                    (nearby[0] ?? corridorProjects.length - 1) + 1,
-                  ).padStart(2, "0")}{" "}
-                  / {corridorProjects.length}
+                  {String(nearbyIndex + 1).padStart(2, "0")} /{" "}
+                  {corridorProjects.length}
                 </span>
                 <p className="curve-hint">
                   {progress > 0.96

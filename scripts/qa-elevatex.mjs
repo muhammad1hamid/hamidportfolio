@@ -195,7 +195,7 @@ try {
   );
 
   assert.equal(projects.length, 20);
-  assert.equal(storyProjects.length, 8);
+  assert.equal(storyProjects.length, projects.length);
   assert.equal(homepageProjects.length, 6);
   await page.goto(base + "/case-studies/");
   const card = page.locator('.story-index-item[data-project="elevate-x"]');
@@ -231,7 +231,7 @@ try {
     assert.doesNotMatch(text, /elevatexlab\.com/);
   }
   checks.push(
-    "Existing project URL retained once across archive/story indexes; 20 projects, eight stories and six homepage cards remain. About link and discovery files use current data.",
+    `Existing project URL retained once across archive/story indexes; ${projects.length} projects, ${storyProjects.length} stories and six homepage cards remain. About link and discovery files use current data.`,
   );
   await context.close();
 

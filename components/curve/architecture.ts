@@ -1,7 +1,11 @@
 import * as THREE from "three";
 import { corridorHalfWidth, pathFrame, ribbonGeometry } from "./geometry";
 import type { CorridorProject } from "./projects";
-import { floorInscription, wallArtGeometry } from "./gallery-art";
+import {
+  floorInscription,
+  floorBayOutline,
+  wallArtGeometry,
+} from "./gallery-art";
 
 type Mount = {
   project: CorridorProject;
@@ -165,12 +169,6 @@ export function populateArchitecture(
       ),
     );
     addBox(
-      frame.position.clone().setY(0.003),
-      q,
-      new THREE.Vector3(h * 2, 0.006, 0.012),
-      seam,
-    );
-    addBox(
       frame.position.clone().setY(height - 0.025),
       q,
       new THREE.Vector3(h * 2, 0.045, 0.04),
@@ -231,7 +229,7 @@ export function populateArchitecture(
     plaque.quaternion.copy(anchor.quaternion);
     plaque.userData.title = project.title;
     root.add(plaque);
-    const floorFrame = pathFrame(project.distance - 3.2);
+    const floorFrame = pathFrame(project.floorBay.center);
     const floorMaterial = new THREE.MeshBasicMaterial({
       map: floorInscription(project, anisotropy),
       transparent: true,
@@ -251,9 +249,40 @@ export function populateArchitecture(
     );
     floorLabel.userData.floorTitle = project.title;
     floorLabel.userData.invitation = project.invitation;
-    floorLabel.userData.station = project.distance - 3.2;
+    floorLabel.userData.projectId = project.id;
+    floorLabel.userData.station = project.floorBay.center;
+    floorLabel.userData.bayStart = project.floorBay.start;
+    floorLabel.userData.bayEnd = project.floorBay.end;
     root.add(floorLabel);
   });
+
+  const bayVertices: number[] = [];
+  root.userData.floorBays = frames.map(({ project }) => {
+    const outline = floorBayOutline(
+      project.floorBay.start,
+      project.floorBay.end,
+      half,
+    );
+    bayVertices.push(...outline.getAttribute("position").array);
+    outline.dispose();
+    return { id: project.id, side: project.wallSide, ...project.floorBay };
+  });
+  const bayGeometry = new THREE.BufferGeometry();
+  bayGeometry.setAttribute(
+    "position",
+    new THREE.Float32BufferAttribute(bayVertices, 3),
+  );
+  const bayLines = new THREE.LineSegments(
+    bayGeometry,
+    new THREE.LineBasicMaterial({
+      color: 0x666965,
+      transparent: true,
+      opacity: 0.48,
+      depthWrite: false,
+      toneMapped: false,
+    }),
+  );
+  root.add(bayLines);
 
   // Original homepage marks printed onto the curved walls, between the exhibits.
   // Four shared textures/materials; no extra lighting, scroll engine or render loop.

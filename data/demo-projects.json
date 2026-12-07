@@ -38,5 +38,109 @@
     "summary": "RealNet Property is Hamid’s self-directed real estate website design and development demo. The live interface uses fictional Demo Net branding to demonstrate property discovery, shortlisting and a guided enquiry preview.",
     "scope": "The six property records, brand, specialist, contact details and prices are fictional. Architectural imagery is supplied illustration or stock reference. Shortlists stay in the browser; enquiries and viewing requests are local previews, with no delivery or confirmed appointments. This is not a commissioned client result or a record of property sales.",
     "lesson": "For a commissioned property website, agree who verifies listings and image rights, how inventory is updated, where enquiries are delivered and who confirms viewings. Test empty results and saved-state behaviour before connecting live data or contact channels."
+  },
+  "classic-detailers": {
+    "type": "Self-directed demo",
+    "role": "Website design and development by Hamid",
+    "confirmedAt": "2026-12-07",
+    "summary": "Classic Detailers is Hamid’s self-directed car detailing website design and development demo. It connects treatment comparisons, coating and PPF services, vehicle-gallery categories and a staged quote enquiry.",
+    "scope": "Vehicle imagery, transformation examples, reviews and credentials are demonstration content. This review does not establish actual treatment results, commercial enquiries or bookings.",
+    "lesson": "A production detailing site needs approved vehicle imagery and treatment descriptions, a defined quote destination, privacy controls and an operator who confirms the inspection and price."
+  },
+  "aurelia-beauty": {
+    "type": "Self-directed demo",
+    "role": "Website design and development by Hamid",
+    "confirmedAt": "2026-12-07",
+    "summary": "Aurelia Beauty Lounge is Hamid’s self-directed beauty salon website design and development demo. It combines hair, skin, nails and bridal discovery with a lookbook, branch choices and appointment requests.",
+    "scope": "The salon setting, offers, imagery and placeholder review content belong to the demonstration. Real branch availability, treatment claims and delivered appointments are not verified.",
+    "lesson": "Confirm the salon identity, approved services, branch schedules, image rights and request-handling process. Keep a preferred time distinct from an accepted appointment."
+  },
+  "carpe-diem": {
+    "type": "Self-directed demo",
+    "role": "Website design and development by Hamid",
+    "confirmedAt": "2026-12-07",
+    "summary": "Carpe Diem is Hamid’s self-directed barbershop website design and development demo. A grooming menu, demo barber profiles and a category-filtered gallery lead toward booking entry points.",
+    "scope": "The source identifies demo profiles, sample testimonials and reference imagery. Displayed awards, ratings, opening hours and booking outcomes are not independently verified.",
+    "lesson": "Replace demonstration profiles and media with approved shop information, verify the booking destination and service availability, and test the complete journey on a phone."
+  },
+  "dylan-seedin": {
+    "type": "Self-directed demo",
+    "role": "Website design and development by Hamid",
+    "confirmedAt": "2026-12-07",
+    "summary": "This photography portfolio website is Hamid’s self-directed design and development demo. It combines image-led work discovery, service information and a date-enquiry entry across desktop and mobile.",
+    "scope": "The confirmed contribution is the website, not the photography. A commission from the named photographer, media rights, event history, testimonials and completed bookings are not established.",
+    "lesson": "Approve every image and attribution, set sensible image-loading rules, verify the date-enquiry destination and confirm how a real photographer maintains availability."
+  },
+  "fortress-events": {
+    "type": "Self-directed demo",
+    "role": "Website design and development by Hamid",
+    "confirmedAt": "2026-12-07",
+    "summary": "Fortress Events Complex is Hamid’s self-directed wedding venue website design and development demo. Hall discovery, event categories and venue imagery lead into an event-date and guest-count enquiry.",
+    "scope": "The website is a venue interface concept. Real hall inventory, capacity, venue operations, event photography rights and booked dates require separate verification.",
+    "lesson": "Use approved venue information and imagery, maintain current hall details, protect enquiry data and leave date acceptance with an authorised venue operator."
+  },
+  "infinity-salon": {
+    "type": "Self-directed demo",
+    "role": "Website design and development by Hamid",
+    "confirmedAt": "2026-12-07",
+    "summary": "Infinity Salon is Hamid’s self-directed hair and beauty salon website design and development demo. A detailed service menu, studio imagery and expert-profile layouts support an appointment-request journey.",
+    "scope": "The site’s brand presentation, review totals, credentials, imagery and appointment fields are demo material. No operating salon or completed appointment is established by the portfolio review.",
+    "lesson": "Confirm actual service and staff details, obtain image permissions, agree who receives requests and connect appointment preferences to a staffed confirmation process."
+  },
+  "defence-marquee": {
+    "type": "Self-directed demo",
+    "role": "Website design and development by Hamid",
+    "confirmedAt": "2026-12-07",
+    "summary": "Defence Marquee is Hamid’s self-directed wedding marquee website design and development demo. It connects event categories, a filtered venue gallery and a structured visit-request interface.",
+    "scope": "Venue details, capacity figures, reviews and event imagery are not independently verified operating-business facts. The visible form does not demonstrate a reserved date or delivered visit request.",
+    "lesson": "Approve the venue details and gallery, agree which fields help a real event enquiry, and verify secure delivery and staff confirmation of dates and visits."
+  },
+  "bespoke-tailors": {
+    "type": "Self-directed demo",
+    "role": "Website design and development by Hamid",
+    "confirmedAt": "2026-12-07",
+    "summary": "Bespoke Tailors Islamabad is Hamid’s self-directed tailor website design and development demo. It connects suit discovery, a fabric library, lookbook references and a style-direction exercise with consultation entry points.",
+    "scope": "Lookbook and fabric imagery are references within the concept. Cloth inventory, supplier relationships, measurements, fitting availability and garment delivery are not verified.",
+    "lesson": "Obtain imagery and fabric permissions, maintain actual cloth information, identify the fitting operator and keep visual preference previews distinct from measurements and accepted orders."
+  },
+  "luxury-florist": {
+    "type": "Self-directed demo",
+    "role": "Website design and development by Hamid",
+    "confirmedAt": "2026-12-07",
+    "summary": "The Luxury Florist is Hamid’s self-directed florist website design and development demo. Occasion-led browsing, sample arrangements and gift preferences lead into a personalised request.",
+    "scope": "The source labels demo arrangements, placeholder prices and review slots. No product purchase, stock confirmation, payment or flower delivery was verified.",
+    "lesson": "Replace sample products with an approved catalogue, maintain current prices and delivery rules, and clearly distinguish a prepared request from an accepted order."
+  },
+  "iron-lodge": {
+    "type": "Self-directed demo",
+    "role": "Website design and development by Hamid",
+    "confirmedAt": "2026-12-07",
+    "summary": "Iron Lodge is Hamid’s self-directed gym website design and development demo. Training-zone explanations, membership comparisons and coach-profile layouts lead toward a trial-pass enquiry.",
+    "scope": "The gym identity, plan prices, member counts, coaching credentials, testimonials and transformation claims are concept content. A live membership, issued pass or fitness outcome is not established.",
+    "lesson": "Use operator-approved plans, facilities, staff credentials and media. Connect the trial request to a real confirmation process and measure actual qualified enquiries separately from clicks."
+  },
+  "davis-portfolio": {
+    "type": "Self-directed demo",
+    "role": "Website design and development by Hamid",
+    "confirmedAt": "2026-12-07",
+    "summary": "Davis is Hamid’s self-directed designer portfolio website design and development demo. A fictional visual-designer persona connects an introduction, service information, project entries, résumé and contact.",
+    "scope": "The persona, employment, education, testimonials and sample project claims are not Hamid’s professional history. Contact delivery and nested external destinations require separate verification.",
+    "lesson": "Publish only the real designer’s approved biography, projects and credentials, verify résumé and project destinations, and connect contact fields to secure delivery."
+  },
+  "hamid-design-services": {
+    "type": "Self-directed demo",
+    "role": "Website design and development by Hamid",
+    "confirmedAt": "2026-12-07",
+    "summary": "M. Hamid — Design Services is Hamid’s self-directed graphic design services website design and development demo. The interface connects portfolio imagery, process explanations, offer cards and contact actions.",
+    "scope": "Legacy promotional metrics, testimonials, timing promises, subscription/account-access plans and guarantees are demonstration content, not verified current offers or third-party authorisation.",
+    "lesson": "Replace legacy offers with an approved service scope and genuine work samples, verify the contact destination and publish clear, current terms for any real offer."
+  },
+  "luxwatch": {
+    "type": "Self-directed demo",
+    "role": "Website design and development by Hamid",
+    "confirmedAt": "2026-12-07",
+    "summary": "LuxWatch is Hamid’s self-directed watch store website design and development demo. It presents a featured catalogue, new arrivals, product-card actions and a cart-facing retail journey.",
+    "scope": "The brand story, heritage, prices, stock labels and testimonials are sample retail content. Product authenticity, transactions, payment security and fulfilment have not been verified.",
+    "lesson": "Connect an approved product catalogue to actual inventory and secure commerce infrastructure; define payment, delivery, returns, privacy and customer-support responsibilities before launch."
   }
 }

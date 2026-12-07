@@ -316,12 +316,12 @@
       "label": "Selected portfolio",
       "line": "Real website captures · Demos & experience notes",
       "alt": "Actual Bridal House, Ink Grail and Qadeer Jewellers website captures in Hamid’s portfolio.",
-      "image": "/images/social/hamid-work-v2.jpg",
+      "image": "/images/social/hamid-work-v3.jpg",
       "width": 1200,
       "height": 630,
       "type": "image/jpeg",
-      "bytes": 125248,
-      "sha256": "106b1dac32ce2c5454920b77dd5e36b1970353c00f4fc4dbf4ca22276bcddede",
+      "bytes": 124143,
+      "sha256": "e85faa78cc689cfa151b743f7ac927327d79641787d62b5124e77f8f98f91c86",
       "textFrames": [
         {
           "text": "HAMID",
@@ -383,12 +383,12 @@
       "label": "Project walkthroughs",
       "line": "Demos clearly labelled · Decisions explained",
       "alt": "Actual website captures with Hamid’s project walkthroughs.",
-      "image": "/images/social/hamid-case-studies-v2.jpg",
+      "image": "/images/social/hamid-case-studies-v3.jpg",
       "width": 1200,
       "height": 630,
       "type": "image/jpeg",
-      "bytes": 122307,
-      "sha256": "48b2203c7fbd8a35af77c71a9478450d3af842ec3033ff0b8f3a5d8ebed1a7d2",
+      "bytes": 121259,
+      "sha256": "36044bfbf6a11049a5cf54dd135422efc28083f39c33f641de45481ac350ef38",
       "textFrames": [
         {
           "text": "HAMID",
@@ -1552,12 +1552,12 @@
         "Human review"
       ],
       "alt": "Web development by Hamid, illustrated with his Bridal House self-directed demo screenshot.",
-      "image": "/images/social/hamid-web-development-v2.jpg",
+      "image": "/images/social/hamid-web-development-v3.jpg",
       "width": 1200,
       "height": 630,
       "type": "image/jpeg",
-      "bytes": 89307,
-      "sha256": "e08c7ef9176f3f5c8a508d116734a568ccc7ae2ebc404ec4d5c78b93eb627548",
+      "bytes": 85409,
+      "sha256": "73c4ab8bc099ba70f2782f9d0a52d197f080078b60684ffc1d36279220be128a",
       "textFrames": [
         {
           "text": "HAMID",
@@ -1625,12 +1625,12 @@
         "Human review"
       ],
       "alt": "Landing page development by Hamid, illustrated with his Bridal House self-directed demo screenshot.",
-      "image": "/images/social/hamid-landing-page-development-v2.jpg",
+      "image": "/images/social/hamid-landing-page-development-v3.jpg",
       "width": 1200,
       "height": 630,
       "type": "image/jpeg",
-      "bytes": 94223,
-      "sha256": "505944c1649ddbc056b84eb210707d052061b017fd69116877ad2672cecc3853",
+      "bytes": 90142,
+      "sha256": "361d65dd9cfc820bda9be4ee25e687a63eab30c306d08723a0e30f8d8c69e398",
       "textFrames": [
         {
           "text": "HAMID",
@@ -3048,12 +3048,12 @@
       "source": "/images/projects/bridal-house.webp",
       "proof": "Self-directed demo",
       "alt": "Actual Bridal House website screenshot. Self-directed demo in Hamid’s portfolio.",
-      "image": "/images/social/hamid-work-bridal-house-v2.jpg",
+      "image": "/images/social/hamid-work-bridal-house-v3.jpg",
       "width": 1200,
       "height": 630,
       "type": "image/jpeg",
-      "bytes": 81674,
-      "sha256": "466e20a4d32bb9ed04d93490620debf9f919f9a80692f44505575d6c6d059d7e",
+      "bytes": 77566,
+      "sha256": "665d30c70504d845d3dcb7bac166562b94210b41fb504a5926f629df446361f2",
       "textFrames": [
         {
           "text": "HAMID",
@@ -3116,12 +3116,12 @@
       "source": "/images/projects/ink-grail.webp",
       "proof": "Experience notes",
       "alt": "Actual Ink Grail Tattoos website screenshot. Experience notes in Hamid’s portfolio.",
-      "image": "/images/social/hamid-work-ink-grail-v2.jpg",
+      "image": "/images/social/hamid-work-ink-grail-v3.jpg",
       "width": 1200,
       "height": 630,
       "type": "image/jpeg",
-      "bytes": 66831,
-      "sha256": "23a9801f6623af4f776aca19c1ed49a92ce2f160b474aa529375340f12235b2e",
+      "bytes": 66830,
+      "sha256": "581e69dc5c09bf8b6973e1e399916f9539404d2080c42bb0eb7acb11c2b00624",
       "textFrames": [
         {
           "text": "HAMID",
@@ -3184,12 +3184,12 @@
       "source": "/images/projects/qadeer-jewellers.webp",
       "proof": "Self-directed demo",
       "alt": "Actual Qadeer Jewellers website screenshot. Self-directed demo in Hamid’s portfolio.",
-      "image": "/images/social/hamid-work-qadeer-jewellers-v2.jpg",
+      "image": "/images/social/hamid-work-qadeer-jewellers-v3.jpg",
       "width": 1200,
       "height": 630,
       "type": "image/jpeg",
-      "bytes": 100736,
-      "sha256": "ce6ddb98e60cdab6ec88706e149f5e3485abd9a4ec2d947c70146004cbe57db7",
+      "bytes": 100704,
+      "sha256": "0fd487addeddbd1df2628033bcf912a8da71b5dfbf04bf47add81579fdf4ef23",
       "textFrames": [
         {
           "text": "HAMID",
@@ -3242,22 +3242,22 @@
       ]
     },
     {
-      "path": "/work/dylan-seedin/",
+      "path": "/work/classic-detailers/",
       "kind": "project",
       "headline": [
-        "Dylan Seedin Photography"
+        "Classic Detailers"
       ],
-      "label": "Experience notes",
-      "line": "Photography",
-      "source": "/images/projects/dylan-seedin.webp",
-      "proof": "Experience notes",
-      "alt": "Actual Dylan Seedin Photography website screenshot. Experience notes in Hamid’s portfolio.",
-      "image": "/images/social/hamid-work-dylan-seedin-v2.jpg",
+      "label": "Self-directed demo",
+      "line": "Automotive",
+      "source": "/images/projects/classic-detailers.webp",
+      "proof": "Self-directed demo",
+      "alt": "Actual Classic Detailers website screenshot. Self-directed demo in Hamid’s portfolio.",
+      "image": "/images/social/hamid-work-classic-detailers-v2.jpg",
       "width": 1200,
       "height": 630,
       "type": "image/jpeg",
-      "bytes": 70861,
-      "sha256": "0e1b2111b38ff41e501681433fb002b0598c542fa07e4ad1135874b4b2aa5d3e",
+      "bytes": 67361,
+      "sha256": "9c4faa999bc295e4b3237388773a25c9c0bc66070a7c5143dc36851dea8f0c24",
       "textFrames": [
         {
           "text": "HAMID",
@@ -3268,11 +3268,215 @@
           "size": 38
         },
         {
-          "text": "Experience notes",
+          "text": "Self-directed demo",
           "x": 66,
           "y": 151,
-          "width": 136,
+          "width": 153,
+          "height": 13,
+          "size": 17
+        },
+        {
+          "text": "Classic Detailers",
+          "x": 62,
+          "y": 220,
+          "width": 526,
+          "height": 51,
+          "size": 68
+        },
+        {
+          "text": "Automotive",
+          "x": 66,
+          "y": 509,
+          "width": 97,
+          "height": 13,
+          "size": 18
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 651,
+          "y": 516,
+          "width": 142,
+          "height": 12,
+          "size": 16
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
+      "path": "/work/aurelia-beauty/",
+      "kind": "project",
+      "headline": [
+        "Aurelia Beauty Lounge"
+      ],
+      "label": "Self-directed demo",
+      "line": "Beauty & wellness",
+      "source": "/images/projects/aurelia-beauty.webp",
+      "proof": "Self-directed demo",
+      "alt": "Actual Aurelia Beauty Lounge website screenshot. Self-directed demo in Hamid’s portfolio.",
+      "image": "/images/social/hamid-work-aurelia-beauty-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 63731,
+      "sha256": "9ece11f79b28fe2a19dd50230ce5b1a32659c3be5cc9c1567b135d2e72fe423a",
+      "textFrames": [
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 66,
+          "y": 151,
+          "width": 153,
+          "height": 13,
+          "size": 17
+        },
+        {
+          "text": "Aurelia Beauty Lounge",
+          "x": 62,
+          "y": 220,
+          "width": 458,
+          "height": 161,
+          "size": 68
+        },
+        {
+          "text": "Beauty & wellness",
+          "x": 66,
+          "y": 509,
+          "width": 149,
           "height": 17,
+          "size": 18
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 651,
+          "y": 516,
+          "width": 142,
+          "height": 12,
+          "size": 16
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
+      "path": "/work/carpe-diem/",
+      "kind": "project",
+      "headline": [
+        "Carpe Diem Barbershop"
+      ],
+      "label": "Self-directed demo",
+      "line": "Men’s grooming",
+      "source": "/images/projects/carpe-diem.webp",
+      "proof": "Self-directed demo",
+      "alt": "Actual Carpe Diem Barbershop website screenshot. Self-directed demo in Hamid’s portfolio.",
+      "image": "/images/social/hamid-work-carpe-diem-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 75172,
+      "sha256": "721dd609a5ea801125da071ce4d6898d66b95a941cd12134987a4c7143d730ea",
+      "textFrames": [
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 66,
+          "y": 151,
+          "width": 153,
+          "height": 13,
+          "size": 17
+        },
+        {
+          "text": "Carpe Diem Barbershop",
+          "x": 62,
+          "y": 220,
+          "width": 365,
+          "height": 160,
+          "size": 68
+        },
+        {
+          "text": "Men’s grooming",
+          "x": 66,
+          "y": 509,
+          "width": 129,
+          "height": 17,
+          "size": 18
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 651,
+          "y": 516,
+          "width": 142,
+          "height": 12,
+          "size": 16
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
+      "path": "/work/dylan-seedin/",
+      "kind": "project",
+      "headline": [
+        "Dylan Seedin Photography"
+      ],
+      "label": "Self-directed demo",
+      "line": "Photography",
+      "source": "/images/projects/dylan-seedin.webp",
+      "proof": "Self-directed demo",
+      "alt": "Actual Dylan Seedin Photography website screenshot. Self-directed demo in Hamid’s portfolio.",
+      "image": "/images/social/hamid-work-dylan-seedin-v3.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 71577,
+      "sha256": "d61a4c464d8590e487e3bc2149dabfe1013ab13fdb739807b81c68722ecaa648",
+      "textFrames": [
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 66,
+          "y": 151,
+          "width": 153,
+          "height": 13,
           "size": 17
         },
         {
@@ -3292,11 +3496,487 @@
           "size": 18
         },
         {
-          "text": "Experience notes",
+          "text": "Self-directed demo",
           "x": 651,
           "y": 516,
-          "width": 126,
-          "height": 16,
+          "width": 142,
+          "height": 12,
+          "size": 16
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
+      "path": "/work/fortress-events/",
+      "kind": "project",
+      "headline": [
+        "Fortress Events Complex"
+      ],
+      "label": "Self-directed demo",
+      "line": "Weddings & events",
+      "source": "/images/projects/fortress-events.webp",
+      "proof": "Self-directed demo",
+      "alt": "Actual Fortress Events Complex website screenshot. Self-directed demo in Hamid’s portfolio.",
+      "image": "/images/social/hamid-work-fortress-events-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 81882,
+      "sha256": "5310d593cd56274e7b491db5780774a9664a893bfbb86db79b9d198a1506e7ad",
+      "textFrames": [
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 66,
+          "y": 151,
+          "width": 153,
+          "height": 13,
+          "size": 17
+        },
+        {
+          "text": "Fortress Events Complex",
+          "x": 62,
+          "y": 220,
+          "width": 489,
+          "height": 160,
+          "size": 68
+        },
+        {
+          "text": "Weddings & events",
+          "x": 66,
+          "y": 509,
+          "width": 160,
+          "height": 17,
+          "size": 18
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 651,
+          "y": 516,
+          "width": 142,
+          "height": 12,
+          "size": 16
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
+      "path": "/work/infinity-salon/",
+      "kind": "project",
+      "headline": [
+        "Infinity Salon"
+      ],
+      "label": "Self-directed demo",
+      "line": "Beauty & wellness",
+      "source": "/images/projects/infinity-salon.webp",
+      "proof": "Self-directed demo",
+      "alt": "Actual Infinity Salon website screenshot. Self-directed demo in Hamid’s portfolio.",
+      "image": "/images/social/hamid-work-infinity-salon-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 76575,
+      "sha256": "77cd24b66c16c1e3726cba01058badd73c5c471c8371e2a97db2b8edd52280bb",
+      "textFrames": [
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 66,
+          "y": 151,
+          "width": 153,
+          "height": 13,
+          "size": 17
+        },
+        {
+          "text": "Infinity Salon",
+          "x": 62,
+          "y": 220,
+          "width": 410,
+          "height": 67,
+          "size": 68
+        },
+        {
+          "text": "Beauty & wellness",
+          "x": 66,
+          "y": 509,
+          "width": 149,
+          "height": 17,
+          "size": 18
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 651,
+          "y": 516,
+          "width": 142,
+          "height": 12,
+          "size": 16
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
+      "path": "/work/defence-marquee/",
+      "kind": "project",
+      "headline": [
+        "Defence Marquee & Event Complex"
+      ],
+      "label": "Self-directed demo",
+      "line": "Weddings & events",
+      "source": "/images/projects/defence-marquee.webp",
+      "proof": "Self-directed demo",
+      "alt": "Actual Defence Marquee & Event Complex website screenshot. Self-directed demo in Hamid’s portfolio.",
+      "image": "/images/social/hamid-work-defence-marquee-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 103515,
+      "sha256": "6acabdf8086e6089580112eb7602029afc59bad4424d497e46edd16c81b7c94f",
+      "textFrames": [
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 66,
+          "y": 151,
+          "width": 153,
+          "height": 13,
+          "size": 17
+        },
+        {
+          "text": "Defence Marquee & Event Complex",
+          "x": 62,
+          "y": 220,
+          "width": 523,
+          "height": 153,
+          "size": 64
+        },
+        {
+          "text": "Weddings & events",
+          "x": 66,
+          "y": 509,
+          "width": 160,
+          "height": 17,
+          "size": 18
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 651,
+          "y": 516,
+          "width": 142,
+          "height": 12,
+          "size": 16
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
+      "path": "/work/bespoke-tailors/",
+      "kind": "project",
+      "headline": [
+        "Bespoke Tailors Islamabad"
+      ],
+      "label": "Self-directed demo",
+      "line": "Bespoke menswear",
+      "source": "/images/projects/bespoke-tailors.webp",
+      "proof": "Self-directed demo",
+      "alt": "Actual Bespoke Tailors Islamabad website screenshot. Self-directed demo in Hamid’s portfolio.",
+      "image": "/images/social/hamid-work-bespoke-tailors-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 68179,
+      "sha256": "8d1c6f747ef4bb953181f5da88cf4a7953c73564d63ff0f8c5ea1a25f8a81a89",
+      "textFrames": [
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 66,
+          "y": 151,
+          "width": 153,
+          "height": 13,
+          "size": 17
+        },
+        {
+          "text": "Bespoke Tailors Islamabad",
+          "x": 62,
+          "y": 220,
+          "width": 487,
+          "height": 145,
+          "size": 68
+        },
+        {
+          "text": "Bespoke menswear",
+          "x": 66,
+          "y": 509,
+          "width": 161,
+          "height": 17,
+          "size": 18
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 651,
+          "y": 516,
+          "width": 142,
+          "height": 12,
+          "size": 16
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
+      "path": "/work/luxury-florist/",
+      "kind": "project",
+      "headline": [
+        "The Luxury Florist"
+      ],
+      "label": "Self-directed demo",
+      "line": "Flowers & gifts",
+      "source": "/images/projects/luxury-florist.webp",
+      "proof": "Self-directed demo",
+      "alt": "Actual The Luxury Florist website screenshot. Self-directed demo in Hamid’s portfolio.",
+      "image": "/images/social/hamid-work-luxury-florist-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 66041,
+      "sha256": "65a1587203fc6366892afc426b817f65bd2780cf7f0a1e52f268187d3af0048c",
+      "textFrames": [
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 66,
+          "y": 151,
+          "width": 153,
+          "height": 13,
+          "size": 17
+        },
+        {
+          "text": "The Luxury Florist",
+          "x": 62,
+          "y": 220,
+          "width": 349,
+          "height": 145,
+          "size": 68
+        },
+        {
+          "text": "Flowers & gifts",
+          "x": 66,
+          "y": 509,
+          "width": 118,
+          "height": 17,
+          "size": 18
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 651,
+          "y": 516,
+          "width": 142,
+          "height": 12,
+          "size": 16
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
+      "path": "/work/iron-lodge/",
+      "kind": "project",
+      "headline": [
+        "Iron Lodge Gym"
+      ],
+      "label": "Self-directed demo",
+      "line": "Fitness",
+      "source": "/images/projects/iron-lodge.webp",
+      "proof": "Self-directed demo",
+      "alt": "Actual Iron Lodge Gym website screenshot. Self-directed demo in Hamid’s portfolio.",
+      "image": "/images/social/hamid-work-iron-lodge-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 68567,
+      "sha256": "1b89f59c80ddd2325a93d3af975af6d59ff285c9f67ebc8fc17b2cef202b8aaa",
+      "textFrames": [
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 66,
+          "y": 151,
+          "width": 153,
+          "height": 13,
+          "size": 17
+        },
+        {
+          "text": "Iron Lodge Gym",
+          "x": 62,
+          "y": 220,
+          "width": 483,
+          "height": 67,
+          "size": 68
+        },
+        {
+          "text": "Fitness",
+          "x": 66,
+          "y": 509,
+          "width": 59,
+          "height": 13,
+          "size": 18
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 651,
+          "y": 516,
+          "width": 142,
+          "height": 12,
+          "size": 16
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
+      "path": "/work/davis-portfolio/",
+      "kind": "project",
+      "headline": [
+        "Davis — Designer Portfolio"
+      ],
+      "label": "Self-directed demo",
+      "line": "Personal portfolio",
+      "source": "/images/projects/davis-portfolio.webp",
+      "proof": "Self-directed demo",
+      "alt": "Actual Davis — Designer Portfolio website screenshot. Self-directed demo in Hamid’s portfolio.",
+      "image": "/images/social/hamid-work-davis-portfolio-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 63165,
+      "sha256": "a3f1cfc3bdc709663f691d6360efe61eec2381bfab02f39af74ab97f28cacf12",
+      "textFrames": [
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 66,
+          "y": 151,
+          "width": 153,
+          "height": 13,
+          "size": 17
+        },
+        {
+          "text": "Davis — Designer Portfolio",
+          "x": 62,
+          "y": 220,
+          "width": 531,
+          "height": 145,
+          "size": 68
+        },
+        {
+          "text": "Personal portfolio",
+          "x": 66,
+          "y": 509,
+          "width": 147,
+          "height": 17,
+          "size": 18
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 651,
+          "y": 516,
+          "width": 142,
+          "height": 12,
           "size": 16
         },
         {
@@ -3320,12 +4000,12 @@
       "source": "/images/projects/editing-julian.webp",
       "proof": "Self-directed demo",
       "alt": "Actual Editing Julian website screenshot. Self-directed demo in Hamid’s portfolio.",
-      "image": "/images/social/hamid-work-editing-julian-v2.jpg",
+      "image": "/images/social/hamid-work-editing-julian-v3.jpg",
       "width": 1200,
       "height": 630,
       "type": "image/jpeg",
-      "bytes": 43726,
-      "sha256": "305c9cbec159430cee6d62863a01b672e1d17da14722366ba8510b9f92cc95f2",
+      "bytes": 43755,
+      "sha256": "be28c455dffe781360e1a131a457ceea38e46034352ddedfd0172b2bb1e20583",
       "textFrames": [
         {
           "text": "HAMID",
@@ -3357,6 +4037,142 @@
           "y": 509,
           "width": 145,
           "height": 17,
+          "size": 18
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 651,
+          "y": 516,
+          "width": 142,
+          "height": 12,
+          "size": 16
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
+      "path": "/work/hamid-design-services/",
+      "kind": "project",
+      "headline": [
+        "M. Hamid — Design Services"
+      ],
+      "label": "Self-directed demo",
+      "line": "Design & digital products",
+      "source": "/images/projects/hamid-design-services.webp",
+      "proof": "Self-directed demo",
+      "alt": "Actual M. Hamid — Design Services website screenshot. Self-directed demo in Hamid’s portfolio.",
+      "image": "/images/social/hamid-work-hamid-design-services-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 65450,
+      "sha256": "f9d85b092d647d515808a31cb032379ef7cc04c79b6d8e01b8eedf49a7642d2e",
+      "textFrames": [
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 66,
+          "y": 151,
+          "width": 153,
+          "height": 13,
+          "size": 17
+        },
+        {
+          "text": "M. Hamid — Design Services",
+          "x": 62,
+          "y": 220,
+          "width": 503,
+          "height": 161,
+          "size": 68
+        },
+        {
+          "text": "Design & digital products",
+          "x": 66,
+          "y": 509,
+          "width": 208,
+          "height": 17,
+          "size": 18
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 651,
+          "y": 516,
+          "width": 142,
+          "height": 12,
+          "size": 16
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
+      "path": "/work/luxwatch/",
+      "kind": "project",
+      "headline": [
+        "LuxWatch"
+      ],
+      "label": "Self-directed demo",
+      "line": "Watches & retail",
+      "source": "/images/projects/luxwatch.webp",
+      "proof": "Self-directed demo",
+      "alt": "Actual LuxWatch website screenshot. Self-directed demo in Hamid’s portfolio.",
+      "image": "/images/social/hamid-work-luxwatch-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 92362,
+      "sha256": "6ddc78c01082e3a10607cdef9604ffbd5adddc117dd08a1c705e9046a151847e",
+      "textFrames": [
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "Self-directed demo",
+          "x": 66,
+          "y": 151,
+          "width": 153,
+          "height": 13,
+          "size": 17
+        },
+        {
+          "text": "LuxWatch",
+          "x": 62,
+          "y": 220,
+          "width": 310,
+          "height": 51,
+          "size": 68
+        },
+        {
+          "text": "Watches & retail",
+          "x": 66,
+          "y": 509,
+          "width": 136,
+          "height": 13,
           "size": 18
         },
         {

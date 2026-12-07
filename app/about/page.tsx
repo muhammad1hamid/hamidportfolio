@@ -42,10 +42,10 @@ export default function AboutPage() {
         <h2>Explore before we talk.</h2>
         <p>
           The portfolio includes actual website captures and live links. Project
-          walkthroughs explain visible features and visitor journeys. Bridal
-          House, Editing Julian and Qadeer Jewellers are self-directed demo
-          websites I built. Client video testimonials have their own watch
-          pages.
+          walkthroughs explain visible features and visitor journeys.
+          Self-directed demos identify my confirmed contribution on their
+          project pages; ElevateX Lab is my official agency website. Client
+          video testimonials have their own watch pages.
         </p>
         <div className="related-links">
           <Link href="/work/">Website portfolio ↗</Link>

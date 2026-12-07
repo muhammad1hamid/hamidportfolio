@@ -43,7 +43,7 @@ async function open(settings = {}) {
 }
 try {
   assert.equal(projects.length, 20);
-  assert.equal(storyProjects.length, 8);
+  assert.equal(storyProjects.length, projects.length);
   assert.equal(homepageProjects.length, 6);
   const response = await fetch(base + path);
   assert.equal(response.status, 200);
@@ -274,7 +274,7 @@ try {
   const realnet = await (await fetch(base + "/work/realnet-property/")).text();
   assert.ok(realnet.includes("About this property website demo."));
   checks.push(
-    "Archive/story/demo filters include Lumora once; eight stories and 20 projects, six homepage cards retained; sitemap/overview and RealNet heading remain correct.",
+    `Archive/story/demo filters include Lumora once; ${storyProjects.length} stories and ${projects.length} projects, six homepage cards retained; sitemap/overview and RealNet heading remain correct.`,
   );
   await context.close();
 

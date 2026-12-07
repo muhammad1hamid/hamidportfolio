@@ -28,14 +28,14 @@
     "type": "image/jpeg"
   },
   "/work/": {
-    "image": "/images/social/hamid-work-v2.jpg",
+    "image": "/images/social/hamid-work-v3.jpg",
     "alt": "Actual Bridal House, Ink Grail and Qadeer Jewellers website captures in Hamid’s portfolio.",
     "width": 1200,
     "height": 630,
     "type": "image/jpeg"
   },
   "/case-studies/": {
-    "image": "/images/social/hamid-case-studies-v2.jpg",
+    "image": "/images/social/hamid-case-studies-v3.jpg",
     "alt": "Actual website captures with Hamid’s project walkthroughs.",
     "width": 1200,
     "height": 630,
@@ -126,14 +126,14 @@
     "type": "image/jpeg"
   },
   "/web-development/": {
-    "image": "/images/social/hamid-web-development-v2.jpg",
+    "image": "/images/social/hamid-web-development-v3.jpg",
     "alt": "Web development by Hamid, illustrated with his Bridal House self-directed demo screenshot.",
     "width": 1200,
     "height": 630,
     "type": "image/jpeg"
   },
   "/landing-page-development/": {
-    "image": "/images/social/hamid-landing-page-development-v2.jpg",
+    "image": "/images/social/hamid-landing-page-development-v3.jpg",
     "alt": "Landing page development by Hamid, illustrated with his Bridal House self-directed demo screenshot.",
     "width": 1200,
     "height": 630,
@@ -294,36 +294,120 @@
     "type": "image/jpeg"
   },
   "/work/bridal-house/": {
-    "image": "/images/social/hamid-work-bridal-house-v2.jpg",
+    "image": "/images/social/hamid-work-bridal-house-v3.jpg",
     "alt": "Actual Bridal House website screenshot. Self-directed demo in Hamid’s portfolio.",
     "width": 1200,
     "height": 630,
     "type": "image/jpeg"
   },
   "/work/ink-grail/": {
-    "image": "/images/social/hamid-work-ink-grail-v2.jpg",
+    "image": "/images/social/hamid-work-ink-grail-v3.jpg",
     "alt": "Actual Ink Grail Tattoos website screenshot. Experience notes in Hamid’s portfolio.",
     "width": 1200,
     "height": 630,
     "type": "image/jpeg"
   },
   "/work/qadeer-jewellers/": {
-    "image": "/images/social/hamid-work-qadeer-jewellers-v2.jpg",
+    "image": "/images/social/hamid-work-qadeer-jewellers-v3.jpg",
     "alt": "Actual Qadeer Jewellers website screenshot. Self-directed demo in Hamid’s portfolio.",
     "width": 1200,
     "height": 630,
     "type": "image/jpeg"
   },
+  "/work/classic-detailers/": {
+    "image": "/images/social/hamid-work-classic-detailers-v2.jpg",
+    "alt": "Actual Classic Detailers website screenshot. Self-directed demo in Hamid’s portfolio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg"
+  },
+  "/work/aurelia-beauty/": {
+    "image": "/images/social/hamid-work-aurelia-beauty-v2.jpg",
+    "alt": "Actual Aurelia Beauty Lounge website screenshot. Self-directed demo in Hamid’s portfolio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg"
+  },
+  "/work/carpe-diem/": {
+    "image": "/images/social/hamid-work-carpe-diem-v2.jpg",
+    "alt": "Actual Carpe Diem Barbershop website screenshot. Self-directed demo in Hamid’s portfolio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg"
+  },
   "/work/dylan-seedin/": {
-    "image": "/images/social/hamid-work-dylan-seedin-v2.jpg",
-    "alt": "Actual Dylan Seedin Photography website screenshot. Experience notes in Hamid’s portfolio.",
+    "image": "/images/social/hamid-work-dylan-seedin-v3.jpg",
+    "alt": "Actual Dylan Seedin Photography website screenshot. Self-directed demo in Hamid’s portfolio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg"
+  },
+  "/work/fortress-events/": {
+    "image": "/images/social/hamid-work-fortress-events-v2.jpg",
+    "alt": "Actual Fortress Events Complex website screenshot. Self-directed demo in Hamid’s portfolio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg"
+  },
+  "/work/infinity-salon/": {
+    "image": "/images/social/hamid-work-infinity-salon-v2.jpg",
+    "alt": "Actual Infinity Salon website screenshot. Self-directed demo in Hamid’s portfolio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg"
+  },
+  "/work/defence-marquee/": {
+    "image": "/images/social/hamid-work-defence-marquee-v2.jpg",
+    "alt": "Actual Defence Marquee & Event Complex website screenshot. Self-directed demo in Hamid’s portfolio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg"
+  },
+  "/work/bespoke-tailors/": {
+    "image": "/images/social/hamid-work-bespoke-tailors-v2.jpg",
+    "alt": "Actual Bespoke Tailors Islamabad website screenshot. Self-directed demo in Hamid’s portfolio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg"
+  },
+  "/work/luxury-florist/": {
+    "image": "/images/social/hamid-work-luxury-florist-v2.jpg",
+    "alt": "Actual The Luxury Florist website screenshot. Self-directed demo in Hamid’s portfolio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg"
+  },
+  "/work/iron-lodge/": {
+    "image": "/images/social/hamid-work-iron-lodge-v2.jpg",
+    "alt": "Actual Iron Lodge Gym website screenshot. Self-directed demo in Hamid’s portfolio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg"
+  },
+  "/work/davis-portfolio/": {
+    "image": "/images/social/hamid-work-davis-portfolio-v2.jpg",
+    "alt": "Actual Davis — Designer Portfolio website screenshot. Self-directed demo in Hamid’s portfolio.",
     "width": 1200,
     "height": 630,
     "type": "image/jpeg"
   },
   "/work/editing-julian/": {
-    "image": "/images/social/hamid-work-editing-julian-v2.jpg",
+    "image": "/images/social/hamid-work-editing-julian-v3.jpg",
     "alt": "Actual Editing Julian website screenshot. Self-directed demo in Hamid’s portfolio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg"
+  },
+  "/work/hamid-design-services/": {
+    "image": "/images/social/hamid-work-hamid-design-services-v2.jpg",
+    "alt": "Actual M. Hamid — Design Services website screenshot. Self-directed demo in Hamid’s portfolio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg"
+  },
+  "/work/luxwatch/": {
+    "image": "/images/social/hamid-work-luxwatch-v2.jpg",
+    "alt": "Actual LuxWatch website screenshot. Self-directed demo in Hamid’s portfolio.",
     "width": 1200,
     "height": 630,
     "type": "image/jpeg"

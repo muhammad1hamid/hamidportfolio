@@ -9,7 +9,10 @@ export class FrameTextures {
   private disposed = false;
   private wanted = new Set<string>();
 
-  constructor(private invalidate: () => void) {}
+  constructor(
+    private invalidate: () => void,
+    private anisotropy = 2,
+  ) {}
 
   update(
     projects: CorridorProject[],
@@ -67,7 +70,7 @@ export class FrameTextures {
           return;
         }
         texture.colorSpace = THREE.SRGBColorSpace;
-        texture.anisotropy = 2;
+        texture.anisotropy = this.anisotropy;
         this.cache.set(key, texture);
         this.invalidate();
       },

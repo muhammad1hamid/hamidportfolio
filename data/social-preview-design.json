@@ -1,7 +1,16 @@
 {
   "version": 2,
   "pageVersions": {
-    "/work/elevate-x/": 3
+    "/work/elevate-x/": 3,
+    "/work/": 3,
+    "/case-studies/": 3,
+    "/web-development/": 3,
+    "/landing-page-development/": 3,
+    "/work/bridal-house/": 3,
+    "/work/ink-grail/": 3,
+    "/work/qadeer-jewellers/": 3,
+    "/work/dylan-seedin/": 3,
+    "/work/editing-julian/": 3
   },
   "home": {
     "title": "Hamid — Web Development, SEO & AI Automation",
@@ -20,7 +29,10 @@
     {
       "path": "/",
       "kind": "portrait",
-      "headline": ["Build. Grow.", "Automate."],
+      "headline": [
+        "Build. Grow.",
+        "Automate."
+      ],
       "label": "Independent Developer",
       "line": "Web Development · SEO · AI Automation",
       "alt": "Hamid, independent web developer, with the Build. Grow. Automate. headline."
@@ -28,7 +40,10 @@
     {
       "path": "/about/",
       "kind": "portrait",
-      "headline": ["The person", "behind the work."],
+      "headline": [
+        "The person",
+        "behind the work."
+      ],
       "label": "About Hamid",
       "line": "Independent developer · Based in Pakistan",
       "alt": "Natural portrait of Hamid beside The person behind the work."
@@ -36,7 +51,10 @@
     {
       "path": "/contact/",
       "kind": "portrait",
-      "headline": ["Let’s", "talk."],
+      "headline": [
+        "Let’s",
+        "talk."
+      ],
       "label": "A direct conversation",
       "line": "Have an idea? Tell me a little about it.",
       "alt": "Hamid’s portrait with Let’s talk. contact messaging."
@@ -44,7 +62,10 @@
     {
       "path": "/for-agencies/",
       "kind": "portrait",
-      "headline": ["Your vision.", "My build."],
+      "headline": [
+        "Your vision.",
+        "My build."
+      ],
       "label": "For agencies",
       "line": "White-label development · Partner directly with Hamid",
       "alt": "Hamid, independent white-label development partner for agencies."
@@ -52,7 +73,10 @@
     {
       "path": "/work/",
       "kind": "collage",
-      "headline": ["The work.", "The thinking."],
+      "headline": [
+        "The work.",
+        "The thinking."
+      ],
       "label": "Selected portfolio",
       "line": "Real website captures · Demos & experience notes",
       "alt": "Actual Bridal House, Ink Grail and Qadeer Jewellers website captures in Hamid’s portfolio."
@@ -60,7 +84,10 @@
     {
       "path": "/case-studies/",
       "kind": "collage",
-      "headline": ["A closer look", "at the work."],
+      "headline": [
+        "A closer look",
+        "at the work."
+      ],
       "label": "Project walkthroughs",
       "line": "Demos clearly labelled · Decisions explained",
       "alt": "Actual website captures with Hamid’s project walkthroughs."
@@ -68,25 +95,42 @@
     {
       "path": "/services/",
       "kind": "diagram",
-      "headline": ["Build. Grow.", "Connect."],
+      "headline": [
+        "Build. Grow.",
+        "Connect."
+      ],
       "label": "Services",
       "line": "Start with the problem. Define a useful scope.",
-      "nodes": ["Web experiences", "Search visibility", "Smart systems"],
+      "nodes": [
+        "Web experiences",
+        "Search visibility",
+        "Smart systems"
+      ],
       "alt": "HAMID service overview covering websites, search visibility and automation."
     },
     {
       "path": "/growth/",
       "kind": "diagram",
-      "headline": ["Get found.", "Understood."],
+      "headline": [
+        "Get found.",
+        "Understood."
+      ],
       "label": "Growth Engine",
       "line": "SEO · AEO · GEO · Clear conversion paths",
-      "nodes": ["Discover", "Understand", "Enquire"],
+      "nodes": [
+        "Discover",
+        "Understand",
+        "Enquire"
+      ],
       "alt": "Growth Engine search visibility diagram: discover, understand and enquire, without ranking or traffic claims."
     },
     {
       "path": "/blog/",
       "kind": "editorial",
-      "headline": ["Better questions.", "Clearer projects."],
+      "headline": [
+        "Better questions.",
+        "Clearer projects."
+      ],
       "label": "Practical guides",
       "line": "Useful decisions before the build.",
       "source": "/images/insights/portfolio-demo-evidence.webp",
@@ -95,7 +139,10 @@
     {
       "path": "/insights/",
       "kind": "editorial",
-      "headline": ["The thinking", "behind the work."],
+      "headline": [
+        "The thinking",
+        "behind the work."
+      ],
       "label": "HAMID Insights",
       "line": "Websites · Search · Practical automation",
       "source": "/images/insights/first-workflow-to-automate.webp",
@@ -104,10 +151,17 @@
     {
       "path": "/privacy/",
       "kind": "diagram",
-      "headline": ["Your enquiry.", "Your privacy."],
+      "headline": [
+        "Your enquiry.",
+        "Your privacy."
+      ],
       "label": "Privacy notice",
       "line": "How project information is handled.",
-      "nodes": ["Share", "Review", "Respond"],
+      "nodes": [
+        "Share",
+        "Review",
+        "Respond"
+      ],
       "alt": "Hamid’s project enquiry privacy notice."
     }
   ],

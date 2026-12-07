@@ -31,12 +31,45 @@ const {
   coverRect,
   corridorHalfWidth,
 } = await load("components/curve/geometry.ts");
-const { wallArtGeometry } = await load("components/curve/gallery-art.ts", {
-  "./geometry": moduleUrls.get("components/curve/geometry.ts"),
-});
+const { wallArtGeometry, floorBayOutline } = await load(
+  "components/curve/gallery-art.ts",
+  {
+    "./geometry": moduleUrls.get("components/curve/geometry.ts"),
+  },
+);
 for (const [index, project] of corridorProjects.entries()) {
   assert.equal(project.wallSide, index % 2 === 0 ? "left" : "right");
   assert.ok(project.invitation);
+  assert.equal(project.floorBay.center, project.distance);
+  assert.ok(project.floorBay.start < project.distance - 1.2);
+  assert.ok(project.floorBay.end > project.distance + 1.2);
+  if (index > 0)
+    assert.ok(
+      Math.abs(
+        project.floorBay.start - corridorProjects[index - 1].floorBay.end,
+      ) < 1e-9,
+    );
+  const floor = pathFrame(project.floorBay.center);
+  for (const half of [2.12, 3.2]) {
+    const anchor = wallAnchor(project.distance, project.wallSide, half);
+    // The title sits exactly across the corridor from its frame, with no
+    // longitudinal offset; each label's 2.4m depth fits inside its own bay.
+    assert.ok(
+      Math.abs(
+        anchor.position.clone().setY(0).sub(floor.position).dot(floor.tangent),
+      ) < 1e-9,
+    );
+    const outline = floorBayOutline(
+      project.floorBay.start,
+      project.floorBay.end,
+      half,
+    );
+    const vertices = outline.getAttribute("position");
+    assert.equal(vertices.count, 52);
+    for (let n = 0; n < vertices.count; n++)
+      assert.ok(Math.abs(vertices.getY(n) - 0.008) < 1e-6);
+    outline.dispose();
+  }
 }
 // Every vertex must remain 24mm inside its own wall through the right bend.
 for (const half of [2.12, 3.2]) {

@@ -150,6 +150,9 @@ html[data-curve-nav="hidden"] .curve-tools {
   clip-path: inset(50%);
   white-space: nowrap;
 }
+.curve-mobile-current {
+  display: none;
+}
 .curve-frame-control:focus-visible {
   z-index: 4;
   inset: auto auto 92px var(--curve-gutter);
@@ -438,6 +441,11 @@ body:has(.curve-dialog[open]) > .navigation {
   overscroll-behavior-y: contain;
   padding-block: 12px;
 }
+.curve-chapter-copy:focus-visible,
+.curve-cover-copy:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
 .curve-chapter-copy h2 {
   font-size: clamp(28px, 4.1vw, 60px);
   line-height: 1.04;
@@ -589,6 +597,51 @@ body:has(.curve-walk) .cursor {
   display: none;
 }
 @media (max-width: 767px) {
+  .curve-mobile-current {
+    display: grid;
+    grid-template-columns: 56px minmax(0, 1fr) 18px;
+    align-items: center;
+    gap: 12px;
+    position: absolute;
+    bottom: max(94px, calc(env(safe-area-inset-bottom) + 84px));
+    left: var(--curve-gutter);
+    right: var(--curve-gutter);
+    width: calc(100% - var(--curve-gutter) * 2);
+    padding: 12px;
+    border: 1px solid #4a4c4b;
+    border-radius: 12px;
+    background: #17191b;
+    color: var(--text);
+    text-align: left;
+    line-height: 1.35;
+  }
+  .curve-mobile-current:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+  }
+  .curve-mobile-current img {
+    width: 56px;
+    height: 44px;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+  .curve-mobile-current-copy {
+    display: grid;
+    gap: 3px;
+    min-width: 0;
+  }
+  .curve-mobile-current small {
+    color: var(--accent);
+    font-size: 11px;
+  }
+  .curve-mobile-current strong {
+    font-size: 16px;
+    font-weight: 700;
+  }
+  .curve-mobile-current-copy > span {
+    color: var(--soft);
+    font-size: 12px;
+  }
   .curve-experience {
     --curve-story-inset: 10px;
   }

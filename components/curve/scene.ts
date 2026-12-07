@@ -133,11 +133,14 @@ export function createCorridor({
     measured = 0,
     totalFrameMs = 0,
     renderCount = 0;
-  let quality = Math.min(devicePixelRatio, 1.5);
+  let quality = Math.min(devicePixelRatio, innerWidth < 768 ? 2 : 1.5);
   const raycaster = new THREE.Raycaster();
   const pointer = new THREE.Vector2();
   const abort = new AbortController();
-  const textures = new FrameTextures(invalidate);
+  const textures = new FrameTextures(
+    invalidate,
+    Math.min(8, renderer.capabilities.getMaxAnisotropy()),
+  );
 
   // One static 2D copy blurs only the frozen architecture. The same selected
   // Three.js frame stays sharp in the original renderer above it.
@@ -232,9 +235,12 @@ export function createCorridor({
       .add(new THREE.Vector3(0, 1.3, -3).applyQuaternion(camera.quaternion));
     for (const label of floorLabels) {
       const ahead = label.userData.station - progress * walkLength;
-      label.visible = ahead > -1.5 && ahead < 18;
+      // Fade inscriptions before they pass under the camera. Near-plane
+      // foreshortening otherwise turns a previous title into cropped giant type.
+      label.visible = ahead > 2.8 && ahead < 18;
       (label.material as THREE.MeshBasicMaterial).opacity =
-        1 - THREE.MathUtils.smoothstep(ahead, 6, 18);
+        THREE.MathUtils.smoothstep(ahead, 2.8, 4.2) *
+        (1 - THREE.MathUtils.smoothstep(ahead, 6, 18));
     }
     camera.updateMatrixWorld();
     renderer.render(scene, camera);
@@ -576,6 +582,7 @@ export function createCorridor({
           ),
         })),
         architecture: {
+          floorBays: architectural.userData.floorBays,
           floorTitles: architectural.children.filter(
             (node) => node.userData.floorTitle,
           ).length,
@@ -585,9 +592,12 @@ export function createCorridor({
           floorLabels: architectural.children
             .filter((node) => node.userData.floorTitle)
             .map((node) => ({
+              id: node.userData.projectId,
               title: node.userData.floorTitle,
               invitation: node.userData.invitation,
               station: node.userData.station,
+              bayStart: node.userData.bayStart,
+              bayEnd: node.userData.bayEnd,
               position: node.position.toArray(),
               scale: node.scale.toArray(),
             })),

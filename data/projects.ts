@@ -133,10 +133,11 @@ export const projects: Project[] = [
   }),
   website({
     id: "classic-detailers",
+    proofType: "self-directed-demo",
     title: "Classic Detailers",
     industry: "Automotive",
     description:
-      "An automotive detailing website covering ceramic coating, paint protection film, paint correction, and custom quote requests.",
+      "A car detailing website demo with coating and PPF services, transformation comparisons, gallery categories and a guided quote interface.",
     liveUrl: "https://apex-detailing-studio-phi.vercel.app/",
     featuredRank: 6,
     featuredDescription:
@@ -148,18 +149,20 @@ export const projects: Project[] = [
   }),
   website({
     id: "aurelia-beauty",
+    proofType: "self-directed-demo",
     title: "Aurelia Beauty Lounge",
     industry: "Beauty & wellness",
     description:
-      "A beauty salon website presenting hair, skin, nail, and bridal services alongside locations and booking enquiries.",
+      "A beauty salon website demo combining hair, skin, nails and bridal services with lookbook browsing, branch choices and appointment requests.",
     liveUrl: "https://safa-s-beauty-unveiled.vercel.app/",
   }),
   website({
     id: "carpe-diem",
+    proofType: "self-directed-demo",
     title: "Carpe Diem Barbershop",
     industry: "Men’s grooming",
     description:
-      "A barbershop website featuring grooming services, barber profiles, a gallery, and appointment booking links.",
+      "A barbershop website demo with grooming services, sample barber profiles, gallery categories and booking entry points.",
     liveUrl: "https://carpe-diem-digital.vercel.app/",
   }),
   website({
@@ -167,9 +170,9 @@ export const projects: Project[] = [
     title: "Dylan Seedin Photography",
     industry: "Photography",
     description:
-      "A photographer’s portfolio showcasing wedding, fashion, corporate, and destination photography.",
+      "A photography portfolio website demo connecting image-led work discovery, services and a date-enquiry entry.",
     liveUrl: "https://photography-studio-green.vercel.app/",
-    proofType: "experience-notes",
+    proofType: "self-directed-demo",
     featuredRank: 5,
     scrollPreview: {
       src: "/images/projects/scroll/dylan-seedin.webp",
@@ -179,58 +182,65 @@ export const projects: Project[] = [
   }),
   website({
     id: "fortress-events",
+    proofType: "self-directed-demo",
     title: "Fortress Events Complex",
     industry: "Weddings & events",
     description:
-      "A wedding and events venue website with hall details, event types, a gallery, and event enquiries.",
+      "A wedding venue website demo with hall discovery, event categories, venue imagery and a structured event enquiry.",
     liveUrl: "https://fortress-vision.vercel.app/",
   }),
   website({
     id: "infinity-salon",
+    proofType: "self-directed-demo",
     title: "Infinity Salon",
     industry: "Beauty & wellness",
     description:
-      "A salon website showcasing hair, beauty, and bridal services, with a gallery and appointment enquiries.",
+      "A hair and beauty salon website demo with a detailed treatment menu, studio imagery and an appointment-request interface.",
     liveUrl: "https://infinity-salon-swart.vercel.app/",
   }),
   website({
     id: "defence-marquee",
+    proofType: "self-directed-demo",
     title: "Defence Marquee & Event Complex",
     industry: "Weddings & events",
     description:
-      "A wedding and event venue website with venue information, a gallery, and visit enquiries.",
+      "A wedding marquee website demo with event categories, a filtered venue gallery and a visit-enquiry form.",
     liveUrl: "https://defence-marquee.vercel.app/",
   }),
   website({
     id: "bespoke-tailors",
+    proofType: "self-directed-demo",
     title: "Bespoke Tailors Islamabad",
     industry: "Bespoke menswear",
     description:
-      "A custom menswear website presenting suit collections, fabrics, a lookbook, and private fitting enquiries.",
+      "A bespoke tailor website demo with suit collections, fabric browsing, lookbook references and a style-direction exercise.",
     liveUrl: "https://islamabad-tailors-main.vercel.app/",
   }),
   website({
     id: "luxury-florist",
+    proofType: "self-directed-demo",
     title: "The Luxury Florist",
     industry: "Flowers & gifts",
     description:
-      "A flower and gift delivery website with arrangement collections, occasion choices, and custom request forms.",
+      "A florist website demo with occasion-led browsing, sample arrangements, gift preferences and a personalised request builder.",
     liveUrl: "https://bloom-boutique-smoky.vercel.app/",
   }),
   website({
     id: "iron-lodge",
+    proofType: "self-directed-demo",
     title: "Iron Lodge Gym",
     industry: "Fitness",
     description:
-      "A strength and performance gym website presenting facilities, coaching, membership options, and trial-pass enquiries.",
+      "A gym website demo with training zones, membership comparisons, coach-profile layouts and a trial-pass enquiry interface.",
     liveUrl: "https://iron-lodge-ascend.vercel.app/",
   }),
   website({
     id: "davis-portfolio",
+    proofType: "self-directed-demo",
     title: "Davis — Designer Portfolio",
     industry: "Personal portfolio",
     description:
-      "A visual designer’s portfolio website with services, selected work, skills, and a résumé.",
+      "A designer portfolio website demo connecting a fictional persona, service information, project entries, résumé and contact.",
     liveUrl: "https://friendly-haupia-a1f91e.netlify.app/",
   }),
   website({
@@ -246,18 +256,20 @@ export const projects: Project[] = [
   }),
   website({
     id: "hamid-design-services",
+    proofType: "self-directed-demo",
     title: "M. Hamid — Design Services",
     industry: "Design & digital products",
     description:
-      "A graphic design services website with a portfolio, process overview, digital product plans, and enquiry links.",
+      "A graphic design services website demo with portfolio imagery, a process overview, offer-card layouts and contact actions.",
     liveUrl: "https://service-site-project1.netlify.app/",
   }),
   website({
     id: "luxwatch",
+    proofType: "self-directed-demo",
     title: "LuxWatch",
     industry: "Watches & retail",
     description:
-      "A watch storefront showcasing featured collections, product cards, new arrivals, and brand storytelling.",
+      "A watch store website demo with featured collections, new arrivals, product-card controls and retail storytelling.",
     liveUrl: "https://watch-project4.netlify.app/",
   }),
   website({

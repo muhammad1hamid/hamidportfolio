@@ -55,6 +55,7 @@ export const frameSpacing = Math.min(4.3, 73.1 / (sequence.length - 1));
 export const corridorProjects = sequence.map((id, index) => {
   const project = projects.find((item) => item.id === id);
   if (!project) throw new Error(`Missing corridor project ${id}`);
+  const distance = 7.4 + index * frameSpacing;
   return {
     ...project,
     typeLabel: projectProofLabels[project.proofType],
@@ -63,7 +64,12 @@ export const corridorProjects = sequence.map((id, index) => {
     thumbnailAlt: `Desktop screenshot of ${project.title}${project.screenSubject ? `, showing ${project.screenSubject}` : ""}`,
     wallSide: index % 2 === 0 ? ("left" as const) : ("right" as const),
     invitation: invitations[id],
-    distance: 7.4 + index * frameSpacing,
+    distance,
+    floorBay: {
+      start: distance - frameSpacing / 2,
+      center: distance,
+      end: distance + frameSpacing / 2,
+    },
     rank: index,
   };
 });

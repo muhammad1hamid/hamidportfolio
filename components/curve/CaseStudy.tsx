@@ -44,6 +44,9 @@ function CoverContent({
       />
       <div
         className="curve-cover-copy"
+        tabIndex={returning ? -1 : 0}
+        role="region"
+        aria-label={`${project.title} introduction`}
         style={{
           top: `calc(${rect.y + rect.height + 22}px - var(--curve-story-inset))`,
         }}
@@ -118,7 +121,7 @@ export const CaseStudy = forwardRef<
     const wheel = (event: WheelEvent) => {
       if (event.ctrlKey || closing) return;
       const copy = (event.target as Element).closest<HTMLElement>(
-        ".curve-chapter-copy",
+        ".curve-chapter-copy, .curve-cover-copy",
       );
       if (
         copy &&
@@ -180,6 +183,12 @@ export const CaseStudy = forwardRef<
         )
           return;
         if (
+          ["PageDown", "PageUp"].includes(event.key) &&
+          event.target instanceof Element &&
+          event.target.closest(".curve-chapter-copy, .curve-cover-copy")
+        )
+          return;
+        if (
           ["ArrowRight", "ArrowLeft", "PageDown", "PageUp"].includes(event.key)
         ) {
           event.preventDefault();
@@ -226,7 +235,12 @@ export const CaseStudy = forwardRef<
             <div className="curve-chapter-media">
               <img src={cover} alt={project.thumbnailAlt} loading="lazy" />
             </div>
-            <div className="curve-chapter-copy">
+            <div
+              className="curve-chapter-copy"
+              tabIndex={0}
+              role="region"
+              aria-label={`${project.title} context`}
+            >
               <span className="curve-eyebrow">Context</span>
               <h2>Inside the experience.</h2>
               <p>{notes.idea}</p>
@@ -243,7 +257,12 @@ export const CaseStudy = forwardRef<
             <div className="curve-chapter-media">
               <img src={cover} alt={project.thumbnailAlt} loading="lazy" />
             </div>
-            <div className="curve-chapter-copy">
+            <div
+              className="curve-chapter-copy"
+              tabIndex={0}
+              role="region"
+              aria-label={decision.title}
+            >
               <span className="curve-eyebrow">Design decision</span>
               <h2>{decision.title}</h2>
               <p>{decision.reason}</p>
@@ -262,7 +281,12 @@ export const CaseStudy = forwardRef<
               loading="lazy"
             />
           </div>
-          <div className="curve-chapter-copy">
+          <div
+            className="curve-chapter-copy"
+            tabIndex={0}
+            role="region"
+            aria-label={`${project.title} across screens`}
+          >
             <span className="curve-eyebrow">Desktop & mobile</span>
             <h2>Across screens.</h2>
             {notes ? (
@@ -279,7 +303,12 @@ export const CaseStudy = forwardRef<
           </div>
         </section>
         <section className="curve-chapter curve-final-chapter">
-          <div className="curve-chapter-copy">
+          <div
+            className="curve-chapter-copy"
+            tabIndex={0}
+            role="region"
+            aria-label={`${project.title} evidence and links`}
+          >
             <span className="curve-eyebrow">{project.typeLabel}</span>
             <h2>Take a closer look.</h2>
             <p>{notes?.evidence ?? project.description}</p>
