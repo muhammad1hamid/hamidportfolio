@@ -75,7 +75,10 @@
           "A small page count does not always mean a small build. A page connected to booking, payments or a CRM may need more work than several informational pages. Record those connections separately in the brief."
         ],
         "links": [
-          { "label": "Build a website brief", "href": "/plan/" },
+          {
+            "label": "Build a website brief",
+            "href": "/plan/"
+          },
           {
             "label": "Understand cost factors",
             "href": "/blog/what-affects-website-cost/"
@@ -162,15 +165,43 @@
           "You do not need a complete specification to start. An audience, main action, required pages, known integrations and list of missing content give the discussion a clear starting point. Add a target date and any fixed constraints so feasibility can be discussed."
         ],
         "links": [
-          { "label": "Create your brief", "href": "/plan/" },
+          {
+            "label": "Create your brief",
+            "href": "/plan/"
+          },
           {
             "label": "Read the website-brief guide",
             "href": "/blog/business-website-brief/"
           }
         ]
+      },
+      {
+        "id": "islamabad-quote",
+        "heading": "Comparing website quotes for an Islamabad business",
+        "paragraphs": [
+          "Ask each developer to quote the same brief. A five-page service website and a five-page website connected to a CRM or booking provider are different scopes. Separate the one-time build from domain renewal, hosting, paid tools, provider usage and ongoing changes. Confirm which accounts you will own and how access is handed over.",
+          "Compare the review process as well as the price: who supplies copy and images, which mobile screens are checked, how form delivery is verified, and what support follows launch. A meeting can help clarify the brief, but it does not substitute for a written scope. Hamid works with Islamabad businesses remotely and offers in-person discussions by arrangement."
+        ],
+        "items": [
+          "List the page types and the content that is ready.",
+          "Mark each integration as a link, embed or connected backend.",
+          "Request the receiving-inbox and failed-submission checks.",
+          "Agree access ownership, review rounds and the scope of post-launch help."
+        ],
+        "links": [
+          {
+            "label": "Discuss web development for your Islamabad business",
+            "href": "/web-development/"
+          },
+          {
+            "label": "Prepare the same brief for each proposal",
+            "href": "/plan/"
+          }
+        ]
       }
     ],
-    "sources": []
+    "sources": [],
+    "modified": "2026-12-07"
   },
   {
     "slug": "chatbot-human-handover",

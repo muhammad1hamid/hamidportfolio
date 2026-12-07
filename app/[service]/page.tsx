@@ -6,6 +6,7 @@ import { pageMeta, serviceSchema } from "@/data/seo";
 import { ContentPage, ProjectCta } from "@/components/seo/ContentPage";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ServiceDecisions } from "@/components/seo/ServiceDecisions";
+import { ServiceLocalContext } from "@/components/seo/ServiceLocalContext";
 import { GrowthEngine } from "@/components/seo/GrowthEngine";
 import { EditorialFAQ } from "@/components/ui/EditorialFAQ";
 
@@ -35,7 +36,7 @@ export default async function ServicePage({
   return (
     <ContentPage
       path={path}
-      title={service.title.replace(" — Hamid", "")}
+      title={service.heading}
       intro={service.intro}
       label={service.name}
       mainEntity={`${path}#service`}
@@ -54,6 +55,7 @@ export default async function ServicePage({
         </Link>
       </div>
       <ServiceDecisions slug={service.slug} />
+      <ServiceLocalContext slug={service.slug} />
       <div className="content-two-columns">
         <section>
           <h2>The problem to solve</h2>

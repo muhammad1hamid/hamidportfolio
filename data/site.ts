@@ -25,6 +25,11 @@ export const site = {
   url: configuredOrigin.origin,
   noindex: process.env.SEO_NOINDEX === "true",
   telephone: "+923356709222",
+  // Owner confirmed in-person client meetings on 7 December 2026.
+  // A service market is not a claim of a staffed public office.
+  serviceArea: "Islamabad",
+  meetingNote:
+    "Based in Pakistan, working with Islamabad businesses and remote teams worldwide. In-person project meetings are available by arrangement; confirm the time and location before travelling.",
   // Contact destinations supplied by the owner.
   email: "hamidwork360@gmail.com",
   whatsapp: "https://wa.me/923356709222",

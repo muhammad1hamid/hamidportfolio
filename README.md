@@ -15,22 +15,24 @@ Open http://127.0.0.1:3000. `npm run build` creates the deployable static websit
 
 ## SEO and content
 
-The site includes 36 canonical pages: the original service/portfolio pages plus a 20-question answer library, website planner, enquiry-flow demonstration, testimonial directory and two watch pages, content standards, and three additional planning guides. Hamid remains the portfolio brand; ElevateX is his founder affiliation. Bridal House, Editing Julian and Qadeer Jewellers are explicitly identified as self-directed demos built by Hamid.
+The site includes 69 canonical pages, eleven established service URLs and twenty documented project stories. The portfolio contains eighteen owner-confirmed self-directed demos, one interface-notes project and Hamid’s official ElevateX Lab agency website. The answer library, website planner, enquiry demonstration, watch pages, Labs planning tool and editorial guides remain available. Public service content targets genuine Islamabad buyer needs while Pakistan remains the verified base; in-person meetings are by arrangement.
+
+The current [SEO programme](docs/seo/MASTER-STRATEGY.md) includes a fresh technical audit, keyword ownership, evidence-based competitor observations, a 90-day content/review calendar, account setup steps and actual testing results. `npm run test:seo-foundation` checks the public canonical inventory and rendering; `npm run test:local-search` checks service-market content, schema, mobile layouts and consented event handling. Set `QA_BASE_URL` to the production preview being tested.
 
 See `SEO-AUDIT.md` for the baseline, `SEO-REPORT.md` for the completed upgrade, `CONTENT-PUBLISHING.md` for content maintenance, and `MANUAL-SEO-SETUP.md` for domain, verification, analytics and IndexNow setup. No external account or search submission is automatically configured.
 
 See `AEO-GEO-IMPLEMENTATION.md` for the latest work and remaining dependencies, and `DISCOVERY-OPERATIONS.md` for public launch and measurement. `npm run test:discovery` checks the planner, answer links and demonstration; `npm run check:public` inspects the selected public domain without making external changes.
 
-The [social preview system](docs/social-preview-system.md) generates 47 versioned 1200 × 630 JPEG banners using the real Hamid portrait, actual project captures, topic-specific editorial art and bundled website fonts. `npm run assets:social` regenerates them; the normal build also runs it. `npm run test:social` checks raw HTML metadata, image responses, entity images and thumbnail crops. Change the design version when replacing a published banner; keep old URLs available for previously shared links.
+The [social preview system](docs/social-preview-system.md) generates 69 current versioned 1200 × 630 JPEG banners using the real Hamid portrait, actual project captures, topic-specific editorial art and bundled website fonts. `npm run assets:social` regenerates them; the normal build also runs it. `npm run test:social` checks raw HTML metadata, image responses, entity images and thumbnail crops. Change the design version when replacing a published banner; keep old URLs available for previously shared links.
 
 `npm run test:seo` checks exported pages, links, metadata, schemas, assets, mobile layout, accessibility and redirects. `npm run test:performance` records three local mobile lab runs. Both default to the temporary production preview on port 3001; set `QA_BASE_URL=http://127.0.0.1:3000` to use the main local server. `npm run indexnow` is a dry run; submission requires a real ownership key, a matching deployed export and `-- --submit`.
 
 ## Add real content
 
 - `data/site.ts`: contains the supplied WhatsApp, LinkedIn, Instagram and `hamidwork360@gmail.com` contact destinations.
-- `data/projects.ts`: contains the 18 supplied websites with verified brand names and descriptions. Six appear on the homepage; the archive includes all 18. Empty categories are hidden. Only add verified dates, technologies, and results.
+- `data/projects.ts`: contains the 20 supplied websites with verified brand names and descriptions. Six appear on the homepage; the archive includes all 20. Empty categories are hidden. Only add verified dates, technologies, and results.
 - `data/project-details.ts`: experience overviews for the featured projects, describing visible website features without inventing client results or development roles.
-- `public/images/projects/`: compressed desktop and mobile captures of all 18 websites. Featured projects have taller previews that scroll on hover. Use the project's ID for its WebP filename, with `-mobile` and `-preview` suffixes for variants.
+- `public/images/projects/`: compressed desktop and mobile captures of all 20 websites. Featured projects have taller previews that scroll on hover. Use the project's ID for its WebP filename, with `-mobile` and `-preview` suffixes for variants.
 - `data/testimonials.ts`: the two supplied Google Drive video reviews, with portrait sizing and verified durations. The carousel supports buttons, keyboard arrows and swiping its counter area. See `VIDEO-TESTIMONIALS.md` for Drive embeds or direct video files.
 - `data/content.ts`: services, process, and the three FAQs.
 - `public/images/hamid-hero.webp`: the portrait used in both Hero and About.
@@ -48,7 +50,7 @@ On mobile, a small WhatsApp action appears after the hero and stays hidden in di
 
 ## Motion and performance
 
-- The full-screen intro overlay has been removed so it cannot cover the first useful content.
+- The cinematic H-to-HAMID intro is session-aware, preserves its tested transition and has reduced-motion and loading fallbacks.
 - Smooth scrolling, scroll reveals, cursor interpolation, portrait depth, and the monogram honor reduced motion.
 - The monogram loads near its section, skips narrow mobile devices, and pauses offscreen or in a hidden tab. A typographic H remains if WebGL is unavailable.
 - Native dialogs provide focus containment and Escape dismissal. Touch users retain all actions without hover.

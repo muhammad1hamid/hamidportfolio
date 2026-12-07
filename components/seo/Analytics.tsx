@@ -1,6 +1,7 @@
 "use client";
 import { usePathname } from "next/navigation";
-import { useEffect, useRef } from "react";
+import dynamic from "next/dynamic";
+import { useEffect, useRef, useState } from "react";
 import {
   agencyMeasurementLocation,
   analyticsConsentEvent,
@@ -12,17 +13,32 @@ import { isActionEvent, trackSiteEvent } from "@/data/site-events";
 import { projectClickData } from "@/data/project-events";
 import { enquirySource, isEnquiryService } from "@/data/project-enquiry.mjs";
 
+const WebVitals = dynamic(
+  () => import("./WebVitals").then((module) => module.WebVitals),
+  { ssr: false },
+);
+
 export function Analytics() {
   const pathname = usePathname();
   const lastPathname = useRef(pathname);
   const reportedAiLanding = useRef(false);
+  const [collectVitals, setCollectVitals] = useState(false);
+
+  useEffect(() => {
+    const consent = () => {
+      // Mount once, only after opt-in. The callback checks current consent on
+      // every metric, so withdrawing consent never sends queued measurements.
+      if (window.hamidGoogleAnalyticsAllowed) setCollectVitals(true);
+    };
+    consent();
+    window.addEventListener(analyticsConsentEvent, consent);
+    return () => window.removeEventListener(analyticsConsentEvent, consent);
+  }, []);
 
   useEffect(() => {
     const reportLanding = () => {
-      if (
-        !window.hamidGoogleAnalyticsAllowed ||
-        reportedAiLanding.current
-      ) return;
+      if (!window.hamidGoogleAnalyticsAllowed || reportedAiLanding.current)
+        return;
       const landing = browserAiLanding();
       if (!landing) return;
       trackGoogleEvent("ai_referral_landing", {
@@ -35,7 +51,8 @@ export function Analytics() {
     };
     reportLanding();
     window.addEventListener(analyticsConsentEvent, reportLanding);
-    return () => window.removeEventListener(analyticsConsentEvent, reportLanding);
+    return () =>
+      window.removeEventListener(analyticsConsentEvent, reportLanding);
   }, []);
 
   useEffect(() => {
@@ -141,8 +158,20 @@ export function Analytics() {
           intent: "project_enquiry",
         });
       }
-      if (!(target instanceof HTMLAnchorElement) || target.hostname !== "wa.me")
+      if (!(target instanceof HTMLAnchorElement)) return;
+      const method =
+        target.protocol === "mailto:"
+          ? "email"
+          : target.protocol === "tel:"
+            ? "phone"
+            : target.hostname === "wa.me"
+              ? "whatsapp"
+              : null;
+      if (!method) return;
+      if (method !== "whatsapp") {
+        trackGoogleEvent("contact_click", { method, context: "direct_link" });
         return;
+      }
       trackSiteEvent("contact_whatsapp_click");
       trackGoogleEvent("contact_click", {
         method: "whatsapp",
@@ -169,5 +198,5 @@ export function Analytics() {
     document.addEventListener("click", click, true);
     return () => document.removeEventListener("click", click, true);
   }, []);
-  return null;
+  return collectVitals ? <WebVitals /> : null;
 }

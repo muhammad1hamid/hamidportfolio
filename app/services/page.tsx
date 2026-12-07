@@ -15,7 +15,7 @@ export default function ServicesPage() {
     <ContentPage
       path="/services/"
       title="Find the right starting point."
-      intro="I’m Hamid, an independent developer based in Pakistan. Start with the part of your website or business that needs attention, then explore what the work could include."
+      intro="I’m Hamid, an independent developer based in Pakistan, working with Islamabad businesses and remote teams worldwide. Start with the part of your website or business that needs attention, then explore what the work could include."
       label="Services"
       type="CollectionPage"
       className="service-index"

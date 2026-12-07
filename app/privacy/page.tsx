@@ -88,6 +88,15 @@ export default function PrivacyPage() {
           category. These events use the page path and exclude your name, email
           address and project text.
         </p>
+        <p>
+          With Google Analytics enabled, performance events can include loading,
+          interaction and layout-stability measurements with the public page
+          path. Email and phone links record the type of contact action, without
+          their destination address or number. Unrecognised URL query values,
+          fragments and form content are excluded from these custom events;
+          known campaign labels can be retained. Contact clicks indicate intent;
+          they do not confirm that a message or call was received.
+        </p>
       </section>
       <section className="content-section">
         <h2>HAMID Labs Automation Architect</h2>

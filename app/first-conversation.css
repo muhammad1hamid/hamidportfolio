@@ -120,6 +120,13 @@
   margin: 12px 0 0 -35px;
   pointer-events: none;
 }
+.first-conversation .contact-meeting-note {
+  max-width: 50ch;
+  margin-top: 24px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--soft);
+}
 .contact-signal svg {
   display: block;
   width: 100%;

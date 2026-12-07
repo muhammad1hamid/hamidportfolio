@@ -1,0 +1,385 @@
+{
+  "web-development": {
+    "primaryKeyword": "web developer in Islamabad",
+    "secondaryKeywords": [
+      "website developer Islamabad",
+      "custom web development Islamabad",
+      "hire web developer Islamabad",
+      "best web developer in Islamabad"
+    ],
+    "heading": "A website project for your Islamabad business.",
+    "summary": "I work directly with business owners and agency teams on websites that explain the offer and make enquiries easy. For an Islamabad project, we can begin remotely, and discuss an in-person meeting by arrangement. The useful starting point is your audience, content and the work the site needs to do.",
+    "costFactors": "Page types, copy and photography, editing access, custom interactions and integrations shape the quote. Ask whether hosting, domain renewal, provider subscriptions and later updates are included or separate. A dated proposal should state the scope, review stages and handover rather than rely on a per-page price alone.",
+    "questions": [
+      {
+        "question": "How do I choose the best web developer in Islamabad for my project?",
+        "answer": "Compare work you can inspect on your phone, ask who designed and developed it, and check what happens after an enquiry. Request a written scope covering content, revisions, account ownership, delivery and support. My portfolio labels demos and roles so you can judge the actual interface work."
+      },
+      {
+        "question": "Can an existing website be improved instead of replaced?",
+        "answer": "Yes. Share the current URL, what is not working and the action visitors should take. A review can separate content and contact-path fixes from changes that need development. Platform and hosting access determine which improvements are practical."
+      }
+    ],
+    "evidence": [
+      {
+        "label": "RealNet property website — design and development demo",
+        "href": "/work/realnet-property/"
+      },
+      {
+        "label": "Lumora dental website — design and development demo",
+        "href": "/work/lumora-dental/"
+      },
+      {
+        "label": "Compare website quote factors",
+        "href": "/blog/what-affects-website-cost/"
+      }
+    ]
+  },
+  "ai-automation": {
+    "primaryKeyword": "AI automation services in Islamabad",
+    "secondaryKeywords": [
+      "AI automation provider Islamabad",
+      "business process automation Islamabad",
+      "AI integration Islamabad",
+      "best AI automation expert Islamabad"
+    ],
+    "heading": "AI automation for an Islamabad business process.",
+    "summary": "Bring one repeated task: enquiries copied into a sheet, documents summarised for review, or follow-ups waiting for an owner. I can help define a pilot with the inputs, receiving tools and human decisions written down. Discovery can happen remotely; in-person discussion is by arrangement.",
+    "costFactors": "The number of connected systems, access permissions, document preparation, test cases and recovery requirements affect development effort. Model or messaging usage, hosting and maintenance are separate decisions. We agree what a successful pilot must demonstrate before treating it as ready for routine work.",
+    "questions": [
+      {
+        "question": "What should I compare when choosing an AI automation provider in Islamabad?",
+        "answer": "Ask for a specific process map, test cases, approval boundaries and a handover plan. Establish who owns provider accounts and who handles failures. Website demos show my interface work; the Automation Architect is a local planning tool, not evidence of a deployed client automation or measured time savings."
+      },
+      {
+        "question": "Where should a small business start with automation?",
+        "answer": "Choose a repeated task with a clear owner and an outcome you can check. Record the manual process first, including exceptions. Automate predictable steps with rules, and add AI only where interpreting language or documents helps. Keep a person responsible for commitments and uncertain results."
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Try the local Automation Architect planning tool",
+        "href": "/labs/automation-architect/"
+      },
+      {
+        "label": "Inspect the enquiry-routing test example",
+        "href": "/insights/first-workflow-to-automate/#lead-routing-test"
+      },
+      {
+        "label": "Compare fixed workflows and AI agents",
+        "href": "/blog/ai-agent-chatbot-workflow/"
+      }
+    ]
+  },
+  "workflow-automation": {
+    "primaryKeyword": "workflow automation in Islamabad",
+    "secondaryKeywords": [
+      "business workflow automation Islamabad",
+      "lead routing automation Islamabad",
+      "CRM workflow integration Islamabad"
+    ],
+    "heading": "Connect the work between your tools.",
+    "summary": "For an Islamabad team moving enquiries between forms, email and a spreadsheet or CRM, the first step is to map the trigger and receiving owner. A useful flow preserves the request, avoids creating duplicates and makes an unconfirmed delivery visible. Tool selection follows that process map.",
+    "costFactors": "Count the triggers, destinations, field mappings and exception paths. Existing account access, provider limits, retry behaviour and the person maintaining the flow matter as much as the first successful run. Hosting and third-party usage are scoped separately.",
+    "questions": [
+      {
+        "question": "Can a workflow connect my existing form, CRM and email?",
+        "answer": "That depends on the APIs or integration access each provider exposes. Share the actual tools and a redacted example record. We check authentication, required fields and duplicate handling before agreeing which connections to build."
+      },
+      {
+        "question": "How would we know the workflow is helping?",
+        "answer": "Record the current handling steps and review a small agreed set of requests. Check successful routing, duplicates, delivery failures and manual exceptions after the pilot. Compare observed handling and follow-up outcomes over the same type of work, rather than estimate a time-saving percentage in advance."
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Inspect the retry and human-handover example",
+        "href": "/insights/first-workflow-to-automate/"
+      },
+      {
+        "label": "Plan a workflow around your actual tools",
+        "href": "/labs/automation-architect/"
+      },
+      {
+        "label": "Review AI-assisted steps separately",
+        "href": "/ai-automation/"
+      }
+    ]
+  },
+  "whatsapp-ai-chatbot": {
+    "primaryKeyword": "WhatsApp chatbot development in Islamabad",
+    "secondaryKeywords": [
+      "WhatsApp automation Islamabad",
+      "WhatsApp AI chatbot Islamabad",
+      "WhatsApp enquiry automation Pakistan"
+    ],
+    "heading": "A WhatsApp enquiry path your team can operate.",
+    "summary": "For an Islamabad business receiving service questions on WhatsApp, start with the answers your team has approved and the person receiving a handover. Define the supported questions, enquiry fields and escalation route before adding more automated replies. Remote review and in-person discussion can be arranged around the project.",
+    "costFactors": "Knowledge preparation, conversation branches, provider setup, language testing and CRM or inbox connections affect the work. Messaging charges and provider subscriptions depend on the selected account and current terms; they are checked separately from the development quote.",
+    "questions": [
+      {
+        "question": "Does my current WhatsApp number make an AI chatbot ready to launch?",
+        "answer": "No. We first check the business messaging setup, provider access and account requirements. A personal messaging link and a connected business automation are different arrangements. Existing phone access does not establish that API integration or automatic messaging is available."
+      },
+      {
+        "question": "Can customers still reach a person?",
+        "answer": "The handover is part of the scope: name the receiving team, decide what context they need and test the unavailable-team path. Sensitive questions, pricing exceptions and commitments should reach a person according to agreed rules."
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Plan the handover before adding answers",
+        "href": "/blog/chatbot-human-handover/"
+      },
+      {
+        "label": "Try the rules-based enquiry demonstration",
+        "href": "/demos/enquiry-assistant/"
+      },
+      {
+        "label": "Understand what a WhatsApp click measures",
+        "href": "/insights/measure-whatsapp-enquiries/"
+      }
+    ]
+  },
+  "ai-agents": {
+    "primaryKeyword": "AI agent developer for Islamabad businesses",
+    "secondaryKeywords": [
+      "AI agent development Islamabad",
+      "custom AI agents Islamabad",
+      "AI integration services Islamabad"
+    ],
+    "heading": "Choose the task before choosing an agent.",
+    "summary": "An Islamabad business can begin with a narrowly bounded task such as retrieving approved information and preparing an internal summary. I help assess whether tool-using AI is needed, which actions it may take and what stays with a person. The proposal follows a feasibility and access review.",
+    "costFactors": "Tool permissions, the knowledge source, representative test cases, monitoring and the consequences of a mistaken action shape the scope. Model usage and connected-service charges are separate. A pilot should demonstrate the agreed limits before access is expanded.",
+    "questions": [
+      {
+        "question": "Do I need an AI agent or an ordinary workflow?",
+        "answer": "Use a workflow when the same inputs lead to predictable steps. Consider an agent when the task needs to select tools or interpret changing information. A conversational interface alone does not require an agent; a simple searchable page or form may be enough."
+      },
+      {
+        "question": "Can the agent send messages or change records?",
+        "answer": "Only within separately agreed permissions. Start with read access or drafts where possible, test denied actions and uncertain inputs, and require approval for consequential changes. The public planning tool does not connect to your accounts or execute these actions."
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Inspect an AI agent permissions checklist",
+        "href": "/insights/ai-agent-permissions-checklist/"
+      },
+      {
+        "label": "Compare agents, chatbots and workflows",
+        "href": "/blog/ai-agent-chatbot-workflow/"
+      },
+      {
+        "label": "Build a local automation blueprint",
+        "href": "/labs/automation-architect/"
+      }
+    ]
+  },
+  "landing-page-development": {
+    "primaryKeyword": "landing page developer in Islamabad",
+    "secondaryKeywords": [
+      "landing page development Islamabad",
+      "campaign landing page Islamabad",
+      "lead generation landing page Islamabad"
+    ],
+    "heading": "One offer, one useful next step.",
+    "summary": "For an Islamabad service launch or campaign, a landing page can explain one offer, show relevant evidence and lead to an enquiry. We can review your existing brand and content remotely, with meetings by arrangement. The page should work on a phone without relying on hover or a long introduction.",
+    "costFactors": "Messaging, supplied assets, custom motion, form delivery and campaign measurement affect the quote. Hosting, campaign spending, paid tools and later variations are separate decisions. Define which action matters and who follows up before treating button clicks as enquiries.",
+    "questions": [
+      {
+        "question": "Can a landing page support an Islamabad campaign without a new website?",
+        "answer": "Often. A focused page can extend an existing website and brand when one audience needs one main decision. If customers need to compare several services, inspect projects and return for different information, a wider website structure may serve them better."
+      },
+      {
+        "question": "What should be tested before the campaign starts?",
+        "answer": "Check mobile reading, the main contact action, validation and failure states, receiving-account delivery and consent-based measurement. A success message should follow actual provider acceptance; a booking confirmation needs a real scheduling outcome."
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Choose a landing page or a full website",
+        "href": "/blog/landing-page-or-full-website/"
+      },
+      {
+        "label": "Inspect mobile launch checks",
+        "href": "/insights/mobile-website-launch-checklist/"
+      },
+      {
+        "label": "Check enquiry failure states",
+        "href": "/insights/enquiry-form-failure-states/"
+      }
+    ]
+  },
+  "growth": {
+    "primaryKeyword": "SEO services for Islamabad businesses",
+    "secondaryKeywords": [
+      "technical SEO Islamabad",
+      "local SEO Islamabad",
+      "AEO services Islamabad",
+      "AI search visibility Islamabad",
+      "GEO services Islamabad"
+    ],
+    "heading": "Search visibility for Islamabad businesses.",
+    "summary": "Growth Engine starts with the pages and enquiries your business needs, then checks access, content and the route to contact. For an Islamabad service business, I review the real service area and business identity alongside the website. Remote work is available, and meetings are by arrangement.",
+    "costFactors": "The number of priority pages, technical access, content preparation and measurement setup determine the scope. One implementation sprint and ongoing review are different engagements. Search-account access supports a real baseline; missing data is recorded rather than replaced by estimated rankings.",
+    "questions": [
+      {
+        "question": "Can local SEO help without a public office address?",
+        "answer": "The website can describe a genuine service area and how customers work with you. A Google Business Profile has separate eligibility and verification rules. A public storefront address, map pin or opening hours should only be added when accurate; a service-area business may need a different setup."
+      },
+      {
+        "question": "How do SEO, AEO and GEO changes get evaluated?",
+        "answer": "First verify the shipped pages, internal links, indexing signals and enquiry behaviour. Then review Search Console and consented analytics over a defined period. Record AI-search mentions and exact citation URLs as dated observations. None of these implementation checks establishes a future ranking or recommendation."
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Inspect an actual search-readiness audit",
+        "href": "/insights/portfolio-search-readiness/"
+      },
+      {
+        "label": "Use the service-page answer checklist",
+        "href": "/insights/ai-search-service-page-checklist/"
+      },
+      {
+        "label": "Separate contact clicks from received enquiries",
+        "href": "/insights/measure-whatsapp-enquiries/"
+      }
+    ]
+  },
+  "website-chatbot": {
+    "primaryKeyword": "website chatbot developer in Islamabad",
+    "secondaryKeywords": [
+      "website chatbot development Islamabad",
+      "customer enquiry chatbot Islamabad"
+    ],
+    "heading": "Useful answers beside your existing website.",
+    "summary": "An Islamabad business can add a conversational enquiry route while keeping service pages, forms and direct contact easy to use. Start with approved content and the questions visitors actually ask. I review embed access, mobile behaviour and the fallback before proposing a connected assistant.",
+    "costFactors": "The content source, update ownership, embed restrictions, language evaluation and receiving inbox affect the quote. Provider usage and maintenance need their own allowance. Adding chat should not make the underlying site slower or harder to navigate.",
+    "questions": [
+      {
+        "question": "Can a chatbot use my published service information?",
+        "answer": "It can be scoped around approved pages or a maintained knowledge source. Decide who updates that information and what the assistant should do when an answer is missing. Published pages and direct contact should remain available without opening chat."
+      },
+      {
+        "question": "What can I inspect before discussing a live integration?",
+        "answer": "The rules-based enquiry demonstration shows question handling and an editable handover draft. It runs locally and sends nothing. A live assistant needs its own provider connection, evaluation, privacy decisions and delivery checks."
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Try the local enquiry demonstration",
+        "href": "/demos/enquiry-assistant/"
+      },
+      {
+        "label": "Review the human-handover decisions",
+        "href": "/blog/chatbot-human-handover/"
+      },
+      {
+        "label": "Explore WhatsApp as a separate channel",
+        "href": "/whatsapp-ai-chatbot/"
+      }
+    ]
+  },
+  "ai-receptionist": {
+    "primaryKeyword": "AI receptionist development for Islamabad businesses",
+    "secondaryKeywords": [
+      "AI receptionist Islamabad",
+      "appointment enquiry automation Islamabad"
+    ],
+    "heading": "Reception support with a clear human handover.",
+    "summary": "For an Islamabad consultation or service business, start with the reception tasks: explain the process, collect a callback request and route an exception. The text or voice channel, supported languages and account access need checking before a proposed receptionist is treated as an operational service.",
+    "costFactors": "Channel feasibility, call or messaging provider access, approved scripts, calendar connections and fallback handling shape the work. Recording, retention and ongoing provider costs are separate decisions. A request for a time remains a request until a supported calendar can confirm it.",
+    "questions": [
+      {
+        "question": "Can an AI receptionist confirm a real appointment?",
+        "answer": "Only when the selected integration can check availability and create a booking reliably. Otherwise it should collect a preferred time and pass it to the receiving person. A local demonstration or calendar link alone does not verify a confirmed appointment."
+      },
+      {
+        "question": "What should be tested for an Islamabad reception team?",
+        "answer": "Use representative questions and any intended English or Urdu conversations. Test uncertain requests, out-of-scope information and an unavailable receiving team. Voice infrastructure and language quality are assessed for the actual provider rather than assumed from a chatbot demo."
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Plan escalation to the receiving team",
+        "href": "/blog/chatbot-human-handover/"
+      },
+      {
+        "label": "Compare reception with a website chatbot",
+        "href": "/website-chatbot/"
+      },
+      {
+        "label": "Try the request-and-handover demonstration",
+        "href": "/demos/enquiry-assistant/"
+      }
+    ]
+  },
+  "restaurant-whatsapp-automation": {
+    "primaryKeyword": "restaurant WhatsApp automation in Islamabad",
+    "secondaryKeywords": [
+      "restaurant order enquiry automation Islamabad",
+      "WhatsApp menu chatbot Islamabad"
+    ],
+    "heading": "Menu questions and order requests, kept distinct.",
+    "summary": "For an Islamabad restaurant taking WhatsApp enquiries, useful automation starts with a maintained menu and a staff confirmation step. The flow can gather the items, quantities and collection or delivery details needed for review. It should show an order request until the team or a verified integration accepts it.",
+    "costFactors": "Menu preparation, modifiers, availability updates, delivery rules and POS access affect the scope. Messaging, payment and ordering providers bring separate account and usage requirements. Begin with staff-reviewed requests when live stock or fulfilment cannot be checked.",
+    "questions": [
+      {
+        "question": "Can the system calculate delivery charges for an Islamabad address?",
+        "answer": "Only from a current rule or a supported delivery integration agreed with the restaurant. Ambiguous addresses, uncovered areas and exceptions should go to staff. A map pin or a city name alone is insufficient to calculate a delivery promise."
+      },
+      {
+        "question": "What happens when an item is unavailable?",
+        "answer": "The flow needs a maintained availability source or staff review. Test sold-out items, changed quantities and repeated requests. Do not confirm stock, payment or delivery until the receiving system provides the relevant result."
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Scope the WhatsApp channel and handover",
+        "href": "/whatsapp-ai-chatbot/"
+      },
+      {
+        "label": "Review duplicate and retry handling",
+        "href": "/workflow-automation/"
+      },
+      {
+        "label": "Plan a bounded automation pilot",
+        "href": "/labs/automation-architect/"
+      }
+    ]
+  },
+  "business-dashboards": {
+    "primaryKeyword": "business dashboard development in Islamabad",
+    "secondaryKeywords": [
+      "custom dashboard developer Islamabad",
+      "operational dashboard Islamabad",
+      "CRM dashboard integration Islamabad"
+    ],
+    "heading": "A clear view of the work needing attention.",
+    "summary": "For an Islamabad team following enquiries across spreadsheets or business tools, begin with the decisions each person needs to make. I can scope a dashboard around those records, their definitions and permitted actions. Private customer information belongs behind verified access controls.",
+    "costFactors": "Source access, record matching, roles, refresh frequency and permitted edits determine the effort. A read-only summary is a different scope from a live operational application. Hosting and provider subscriptions are discussed with ownership and maintenance.",
+    "questions": [
+      {
+        "question": "Will a custom dashboard update instantly?",
+        "answer": "The refresh behaviour depends on the source APIs and the agreed operating cost. Establish which decisions need current data and display when records were last updated. Real-time access is not assumed from a visual dashboard design."
+      },
+      {
+        "question": "Can I use a public website page for customer records?",
+        "answer": "Private operational data requires a separately secured application with authentication, role checks and server-side credentials. The marketing website can explain the service and show illustrative work without exposing the underlying records."
+      }
+    ],
+    "evidence": [
+      {
+        "label": "Map the workflow behind a dashboard",
+        "href": "/workflow-automation/"
+      },
+      {
+        "label": "Prepare a local operations blueprint",
+        "href": "/labs/automation-architect/"
+      },
+      { "label": "Review the brief and data connections", "href": "/plan/" }
+    ]
+  }
+}

@@ -16,7 +16,12 @@ export const agencyCampaignTags = {
     "newsletter",
   ],
   utm_medium: ["social", "email", "referral", "organic", "cpc", "paid-social"],
-  utm_campaign: ["agency-partnerships", "white-label", "portfolio"],
+  utm_campaign: [
+    "agency-partnerships",
+    "white-label",
+    "portfolio",
+    "business-profile",
+  ],
 };
 
 export function isAgencyPage(pathname: string) {
@@ -37,6 +42,7 @@ export function trackGoogleEvent(
   event:
     | "page_view"
     | "ai_referral_landing"
+    | "web_vital"
     | "contact_click"
     | "contact_cta_click"
     | "lead_form_start"
@@ -52,36 +58,21 @@ export function trackGoogleEvent(
     | "project_open"
     | "open_live_preview"
     | "click_whatsapp",
-  parameters: Record<string, string> = {},
+  parameters: Record<string, string | number | boolean> = {},
 ) {
   if (!window.hamidGoogleAnalyticsAllowed) return;
   const current = window.location;
   const agencyPage = isAgencyPage(current.pathname);
-  const privateAgencyContext =
-    agencyPage ||
-    event === "click_agency_cta" ||
-    parameters.lead_type === "agency";
   const acceptedLead = event === "generate_lead";
   window.gtag?.("event", event, {
-    ...(privateAgencyContext
-      ? {
-          page_location: agencyPage
-            ? agencyMeasurementLocation(current)
-            : current.origin + current.pathname,
-          page_referrer: document.referrer
-            ? new URL(document.referrer).origin + "/"
-            : "",
-        }
-      : {}),
-    ...(acceptedLead
-      ? {
-          page_location: agencyPage
-            ? agencyMeasurementLocation(current)
-            : current.origin + current.pathname,
-          page_referrer: "",
-          ...browserAiLanding()?.signal,
-        }
-      : {}),
+    page_location: agencyPage
+      ? agencyMeasurementLocation(current)
+      : current.origin + current.pathname,
+    page_referrer:
+      !acceptedLead && document.referrer
+        ? new URL(document.referrer).origin + "/"
+        : "",
+    ...(acceptedLead ? browserAiLanding()?.signal : {}),
     page_path: current.pathname,
     ...parameters,
   });

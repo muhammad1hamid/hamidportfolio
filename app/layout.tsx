@@ -63,7 +63,7 @@ const tagManager = `
         return;
       }
 
-      if (w.location.pathname === "/for-agencies/" || w.location.pathname === "/for-agencies") {
+      {
         var measured = new URL(w.location.pathname, w.location.origin);
         var requested = new URLSearchParams(w.location.search);
         for (var [key, choices] of Object.entries(${JSON.stringify(agencyCampaignTags)})) {
@@ -114,6 +114,13 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        <link
+          rel="preload"
+          href="/fonts/manrope-latin-wght-normal.woff2"
+          as="font"
+          type="font/woff2"
+          crossOrigin="anonymous"
+        />
         <script
           id="hamid-work-bootstrap"
           dangerouslySetInnerHTML={{ __html: curveBootstrap }}

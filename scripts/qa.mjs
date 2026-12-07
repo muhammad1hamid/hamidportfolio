@@ -889,6 +889,8 @@ await check(
           entry_section: "home_selected",
           destination: "screens",
           page_path: "/",
+          page_location: new URL("/", baseURL).href,
+          page_referrer: "",
         },
         {
           name: "open_live_preview",
@@ -896,6 +898,8 @@ await check(
           entry_section: "home_selected",
           destination: "live",
           page_path: "/",
+          page_location: new URL("/", baseURL).href,
+          page_referrer: "",
         },
       ]);
     } finally {

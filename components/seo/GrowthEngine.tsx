@@ -8,6 +8,7 @@ import { Breadcrumbs } from "./ContentPage";
 import { JsonLd } from "./JsonLd";
 import { ResponsiveImage } from "./ResponsiveImage";
 import { GrowthJourneys } from "./GrowthJourneys";
+import { ServiceLocalContext } from "./ServiceLocalContext";
 import {
   GrowthAuditPreview,
   GrowthSignal,
@@ -415,6 +416,9 @@ export function GrowthEngine({ service }: { service: GrowthService }) {
         </div>
       </section>
 
+      <div className="wrap growth-block">
+        <ServiceLocalContext slug="growth" />
+      </div>
       <EditorialFAQ
         context="growth"
         titleId="growth-faq-title"

@@ -212,7 +212,7 @@ export function HumanBehindWork() {
           <div className={styles.portrait} data-reveal data-reveal-delay="0.04">
             <ResponsiveImage
               src="/images/hamid-hero-warm.webp"
-              srcSet="/images/responsive/hamid-hero-warm-320.webp 320w, /images/responsive/hamid-hero-warm-480.webp 480w, /images/responsive/hamid-hero-warm-640.webp 640w, /images/responsive/hamid-hero-warm-768.webp 768w, /images/hamid-hero-warm.webp 1100w"
+              srcSet="/images/responsive/hamid-hero-warm-320.webp 320w, /images/responsive/hamid-hero-warm-480.webp 480w, /images/responsive/hamid-hero-warm-640.webp 640w, /images/responsive/hamid-hero-warm-768.webp 768w, /images/responsive/hamid-hero-warm-960.webp 960w, /images/hamid-hero-warm.webp 1100w"
               alt={representativePortrait.alt}
               width={1100}
               height={1100}

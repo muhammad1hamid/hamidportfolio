@@ -146,9 +146,14 @@ export const entityGraph = {
         "Hamid's independent web development, search and AI visibility, and automation practice, based in Pakistan and working remotely with businesses and agencies.",
       logo: absolute("/apple-touch-icon.png"),
       founder: { "@id": absolute("/#person") },
+      areaServed: [
+        { "@type": "City", name: site.serviceArea },
+        { "@type": "Country", name: "Pakistan" },
+      ],
       contactPoint: {
         "@type": "ContactPoint",
         telephone: site.telephone,
+        email: site.email,
         contactType: "Project enquiries",
         url: site.whatsapp,
       },
@@ -228,6 +233,7 @@ export function serviceSchema(
     url: absolute(path),
     provider: { "@id": absolute("/#organization") },
     areaServed: [
+      { "@type": "City", name: site.serviceArea },
       { "@type": "Country", name: "Pakistan" },
       { "@type": "Place", name: "Remote / worldwide" },
     ],

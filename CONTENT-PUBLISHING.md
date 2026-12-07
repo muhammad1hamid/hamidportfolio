@@ -53,7 +53,7 @@ On 7 December 2026 the owner confirmed design and development of thirteen additi
 | `/blog/`                           | Make project-planning decisions                      | Website briefs, agents/workflows, lead handling                                 |
 | `/insights/`                       | Learn from practical website and automation articles | Enquiry design, measurement, launch QA, workflow selection, project evidence    |
 
-Pakistan is the factual base; Islamabad/Rawalpindi are mentioned only as remote service markets. Do not create near-duplicate city pages or invent an office.
+Pakistan is the factual base. On 7 December 2026 the owner confirmed in-person client meetings as well as remote work. Islamabad is a service market, with meetings by arrangement; no public office address, opening hours or Google Business Profile is verified. Keep this distinction in visible copy and schema. Do not create near-duplicate city pages or invent an office. The current programme and evidence are in `docs/seo/`; `data/service-markets.json` owns the service-specific local buying guidance.
 
 ## Verified case-study template
 

@@ -37,6 +37,7 @@ export function ContactEditorialIntro() {
           </span>
         </div>
       </div>
+      <p className="contact-meeting-note">{site.meetingNote}</p>
       <ContactSignal />
     </div>
   );

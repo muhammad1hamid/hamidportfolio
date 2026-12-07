@@ -1,4 +1,4 @@
-import { readFile, mkdir, readdir } from "node:fs/promises";
+import { readFile, mkdir, readdir, copyFile } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 import ts from "typescript";
@@ -105,7 +105,17 @@ for (const width of [480, 768]) {
     .webp({ quality: 85 })
     .toFile(`public/images/responsive/hamid-hero-${width}.webp`);
 }
-for (const width of [320, 480, 640, 768]) {
+// One stable URL lets HTML preload the exact same font that the CSS uses.
+await mkdir("public/fonts", { recursive: true });
+await copyFile(
+  "node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2",
+  "public/fonts/manrope-latin-wght-normal.woff2",
+);
+await copyFile(
+  "node_modules/@fontsource-variable/manrope/LICENSE",
+  "public/fonts/manrope-LICENSE.txt",
+);
+for (const width of [320, 480, 640, 768, 960]) {
   await sharp("public/images/hamid-hero-warm.webp")
     .resize({ width })
     .webp({ quality: 82, alphaQuality: 90 })

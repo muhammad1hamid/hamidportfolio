@@ -34,6 +34,8 @@ export function GET() {
 
 ${site.personName} is an independent developer and founder of ElevateX. He works from Pakistan with businesses and agencies worldwide on websites, search and AI visibility, and practical automation.
 
+${site.meetingNote}
+
 ## Services
 
 ${services.join("\n\n")}

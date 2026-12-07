@@ -7,8 +7,7 @@
   font-style: normal;
   font-weight: 400 800;
   font-display: swap;
-  src: url("~@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2")
-    format("woff2");
+  src: url("/fonts/manrope-latin-wght-normal.woff2") format("woff2");
 }
 
 :root {

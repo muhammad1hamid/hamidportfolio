@@ -2,8 +2,8 @@
   {
     "slug": "ai-automation",
     "name": "AI automation",
-    "title": "AI Automation for Business Workflows in Pakistan",
-    "description": "Work with Hamid to plan AI automation for enquiries, documents and routine operations, with clear approval steps, practical integrations and human oversight.",
+    "title": "AI Automation Services for Islamabad Businesses | Hamid",
+    "description": "Scope AI automation with Hamid for your Islamabad business: map workflows, assess integrations, define human approvals and agree a testable pilot.",
     "intro": "AI automation combines software rules with AI to handle parts of a business process, such as organising enquiries or drafting a reply. I help businesses scope systems around their actual work, with clear limits on what the system can decide and when a person takes over.",
     "problem": "Repeated copying, sorting and follow-ups create a queue that grows with your business. The first step is identifying one recurring task, its inputs and the outcome your team needs. A predictable task may only need ordinary automation; AI becomes useful when the input includes varied language or documents.",
     "audience": "Small businesses and agencies handling repeated enquiries, internal document work or information moving between tools. Projects can be discussed remotely across Pakistan and internationally.",
@@ -38,13 +38,14 @@
     "related": ["workflow-automation", "ai-agents", "business-dashboards"],
     "pillar": "smart-systems",
     "displayName": "AI-Powered Automation",
-    "descriptor": "AI automation for repeatable business tasks"
+    "descriptor": "AI automation for repeatable business tasks",
+    "heading": "AI automation for Islamabad businesses."
   },
   {
     "slug": "whatsapp-ai-chatbot",
     "name": "WhatsApp AI chatbot",
-    "title": "WhatsApp AI Chatbot Development for Businesses",
-    "description": "Plan a WhatsApp AI chatbot with Hamid for business FAQs, enquiry capture and human handover. Scope the knowledge, integrations and approval rules before launch.",
+    "title": "WhatsApp Chatbot Development in Islamabad | Hamid",
+    "description": "Plan WhatsApp chatbot development for your Islamabad business with Hamid: approved answers, enquiry capture, provider access and a clear handover to your team.",
     "intro": "A WhatsApp AI chatbot helps customers ask questions through WhatsApp and receive answers from approved business information. I can scope a conversational system that collects useful enquiry details and hands the conversation to a person when needed.",
     "problem": "The same questions about services, hours and next steps can interrupt your team throughout the day. A chatbot needs more than a welcome message: it needs a reliable information source, boundaries for its replies and a clear way to reach a human.",
     "audience": "Service businesses and teams receiving repeat WhatsApp enquiries. It is most useful when someone owns the information and a team member can handle exceptions.",
@@ -83,13 +84,14 @@
     ],
     "pillar": "ai-conversations",
     "displayName": "WhatsApp AI Assistants",
-    "descriptor": "WhatsApp chatbot development"
+    "descriptor": "WhatsApp chatbot development",
+    "heading": "WhatsApp chatbot development for Islamabad businesses."
   },
   {
     "slug": "ai-receptionist",
     "name": "AI receptionist",
-    "title": "AI Receptionist Planning and Development — Hamid",
-    "description": "Scope an AI receptionist with Hamid to answer routine questions, collect callback requests and route enquiries, with clear human handover and booking rules.",
+    "title": "AI Receptionist Planning in Islamabad | Hamid",
+    "description": "Plan AI reception support for your Islamabad business with Hamid. Assess text or voice feasibility, callback requests, calendar access and human handover.",
     "intro": "An AI receptionist is a conversational front desk that handles a defined set of enquiries and routes requests to your team. The right starting point is the reception work you want help with, rather than assuming every call or conversation can be automated.",
     "problem": "A missed enquiry and an incorrect booking can both create extra work. Reception automation must know the business hours, available services and when to stop. It should make no commitment beyond the information and permissions you approve.",
     "audience": "Appointment-based businesses and service teams needing a consistent first response. Text reception, appointment requests and voice reception are separate scopes, with channel feasibility assessed individually.",
@@ -128,13 +130,14 @@
     ],
     "pillar": "ai-conversations",
     "displayName": "AI Front Desk",
-    "descriptor": "AI receptionist and enquiry routing"
+    "descriptor": "AI receptionist and enquiry routing",
+    "heading": "AI reception support for Islamabad businesses."
   },
   {
     "slug": "restaurant-whatsapp-automation",
     "name": "Restaurant WhatsApp automation",
-    "title": "Restaurant WhatsApp Enquiry and Order Automation",
-    "description": "Plan restaurant WhatsApp automation with Hamid for menu enquiries, structured order requests and staff confirmation, with clear availability and delivery checks.",
+    "title": "Restaurant WhatsApp Automation in Islamabad | Hamid",
+    "description": "Plan WhatsApp menu enquiries and order requests for an Islamabad restaurant with Hamid. Define menu updates, delivery rules, provider access and staff confirmation.",
     "intro": "Restaurant WhatsApp automation can help guests find menu information and submit structured order requests. A useful system checks what it knows, gathers the details staff need and distinguishes an order request from an accepted order.",
     "problem": "Free-form order messages can omit quantities, addresses or collection times. Menus also change. Automation must use an owned, up-to-date source and keep unavailable items or delivery exceptions visible to staff.",
     "audience": "Restaurants, cafés and delivery teams receiving WhatsApp menu and ordering enquiries. It suits a team willing to maintain menu data and define who confirms requests.",
@@ -173,13 +176,14 @@
     ],
     "pillar": "ai-conversations",
     "displayName": "Restaurant WhatsApp Assistants",
-    "descriptor": "WhatsApp automation for restaurant enquiries"
+    "descriptor": "WhatsApp automation for restaurant enquiries",
+    "heading": "Restaurant WhatsApp automation for Islamabad."
   },
   {
     "slug": "website-chatbot",
     "name": "Website chatbot",
-    "title": "Website Chatbot Development for Helpful Enquiries",
-    "description": "Add a helpful website chatbot with Hamid for approved FAQs, enquiry capture and human handover. Plan its content, accessibility and integrations around visitors.",
+    "title": "Website Chatbot Development in Islamabad | Hamid",
+    "description": "Scope a helpful website chatbot for your Islamabad business with Hamid: maintained answers, existing-site access, mobile usability and an enquiry handover.",
     "intro": "A website chatbot gives visitors a conversational route to information and your team. I can plan a chatbot around approved FAQs, relevant pages and structured enquiry capture, while keeping the website usable without opening the chat.",
     "problem": "Visitors may not know which service page answers their question. A chatbot can guide them, but it should not invent an answer, block navigation or replace clear website content. The business needs ownership of the answers and an escalation path.",
     "audience": "Businesses with repeated website questions, complex service choices or a useful lead qualification step. Existing sites can be assessed without assuming they need a full rebuild.",
@@ -214,13 +218,14 @@
     "related": ["web-development", "whatsapp-ai-chatbot", "ai-receptionist"],
     "pillar": "ai-conversations",
     "displayName": "Website AI Assistants",
-    "descriptor": "Website chatbot development"
+    "descriptor": "Website chatbot development",
+    "heading": "Website chatbot development for Islamabad businesses."
   },
   {
     "slug": "ai-agents",
     "name": "AI agents",
-    "title": "Custom AI Agent Development with Clear Boundaries",
-    "description": "Scope an AI agent with Hamid for a defined business task. Agree on tool access, human approvals, evaluation examples and monitoring before allowing actions.",
+    "title": "AI Agent Development for Islamabad Businesses | Hamid",
+    "description": "Assess custom AI agent development with Hamid for an Islamabad business task. Define tools, permissions, evaluation and human approvals before expanding a pilot.",
     "intro": "An AI agent can choose steps and use tools within an assigned task, rather than following only a fixed sequence. I help define where that flexibility is useful and where predictable workflows or human decisions are a better fit.",
     "problem": "Giving a model access to tools without clear permissions can create confusing or incorrect actions. A useful agent starts with a narrow objective, approved information, bounded tool access and a measurable definition of completion.",
     "audience": "Teams with tasks that vary enough to need decisions about the next step, and who can provide examples and review outputs. A simple rules-based process may be more suitable for repetitive, predictable work.",
@@ -255,13 +260,14 @@
     "related": ["ai-automation", "workflow-automation", "business-dashboards"],
     "pillar": "smart-systems",
     "displayName": "AI Task Agents",
-    "descriptor": "AI agent development with defined controls"
+    "descriptor": "AI agent development with defined controls",
+    "heading": "AI agent development for Islamabad businesses."
   },
   {
     "slug": "workflow-automation",
     "name": "Workflow automation",
-    "title": "Workflow Automation for Forms, Leads and Operations",
-    "description": "Connect routine business steps with Hamid: forms, lead routing, follow-ups and operational updates, with duplicate checks, retries and clear ownership.",
+    "title": "Workflow Automation in Islamabad | Hamid",
+    "description": "Connect forms, email and business tools with Hamid. Explore workflow automation for Islamabad teams, including duplicate checks, recovery and handover.",
     "intro": "Workflow automation connects a trigger to a defined series of actions: a form arrives, information is checked and the right person is notified. I help turn a repeated business process into a maintainable flow with clear exception handling.",
     "problem": "Moving the same information between a form, spreadsheet and inbox takes attention away from customers. Automating the happy path alone is not enough: duplicate submissions, missing fields and unavailable tools also need a plan.",
     "audience": "Agencies and businesses managing enquiries, assignments, status updates or regular operational tasks. The process should have a named owner who can decide how exceptions are handled.",
@@ -296,13 +302,14 @@
     "related": ["ai-automation", "business-dashboards", "whatsapp-ai-chatbot"],
     "pillar": "smart-systems",
     "displayName": "Connected Workflows",
-    "descriptor": "Workflow automation and integrations"
+    "descriptor": "Workflow automation and integrations",
+    "heading": "Workflow automation for Islamabad teams."
   },
   {
     "slug": "web-development",
     "name": "Web development",
-    "title": "Web Development in Pakistan for Businesses — Hamid",
-    "description": "Work directly with Hamid on a business website with clear content, responsive design and useful enquiries. Explore real portfolio sites and discuss your scope.",
+    "title": "Web Developer for Islamabad Businesses | Hamid",
+    "description": "Custom website development for Islamabad businesses: inspect Hamid’s demos, compare scope and costs, and discuss a mobile-friendly website with a clear enquiry path.",
     "intro": "I build business websites that explain what you offer and give visitors a clear next step. Projects bring content, visual direction and practical functionality together, with attention to mobile screens and the everyday work behind the site.",
     "problem": "A good-looking homepage is only part of the job. Visitors also need to understand the service, trust the information and find a way to enquire. The site needs an agreed content structure, reliable contact paths and a plan for updates after launch.",
     "audience": "Independent businesses, creative professionals and agencies looking for a technical partner. I work from Pakistan with remote clients; project discussions can include businesses in Islamabad, Rawalpindi and other markets without requiring an office visit.",
@@ -342,13 +349,14 @@
     ],
     "pillar": "web-experiences",
     "displayName": "Signature Websites",
-    "descriptor": "Custom website design and development"
+    "descriptor": "Custom website design and development",
+    "heading": "Web development for Islamabad businesses."
   },
   {
     "slug": "landing-page-development",
     "name": "Landing page development",
-    "title": "Landing Page Development for a Clear Next Step",
-    "description": "Build a focused landing page with Hamid for your service or campaign: clear messaging, real proof, mobile-friendly layouts and a measurable enquiry path.",
+    "title": "Landing Page Developer for Islamabad Businesses | Hamid",
+    "description": "Discuss a focused landing page for your Islamabad business with Hamid. Plan the message, genuine proof, mobile layout, enquiry delivery and consent-based measurement.",
     "intro": "A landing page presents one offer and guides visitors towards one main action. I help shape the message, supporting proof and page flow so a campaign visitor can understand the offer before deciding to enquire.",
     "problem": "Sending campaign traffic to a broad homepage can leave the next step unclear. A focused page needs a specific audience, a truthful promise and an appropriate call to action. Design supports that message; it cannot guarantee conversions on its own.",
     "audience": "Businesses launching a service, promoting a campaign or collecting qualified enquiries. It is useful when the traffic source and desired visitor action are known.",
@@ -388,13 +396,14 @@
     ],
     "pillar": "web-experiences",
     "displayName": "Conversion Landing Pages",
-    "descriptor": "Landing page design and development"
+    "descriptor": "Landing page design and development",
+    "heading": "Landing pages for Islamabad businesses."
   },
   {
     "slug": "business-dashboards",
     "name": "Business dashboards",
-    "title": "Custom Business Dashboards for Clear Operations",
-    "description": "Plan a business dashboard with Hamid for enquiries, status and operational data, with agreed metrics, role-based access and clear ownership of each source.",
+    "title": "Business Dashboard Development in Islamabad | Hamid",
+    "description": "Scope a custom business dashboard with Hamid for your Islamabad team: connected records, clear data definitions, role-based access and agreed refresh behaviour.",
     "intro": "A business dashboard brings relevant information into one place so a team can see what needs attention. I can scope a custom interface around your operating questions, data sources and the actions each person is allowed to take.",
     "problem": "A dashboard cannot fix conflicting or incomplete records by itself. Useful reporting begins with shared definitions: what counts as a lead, who owns it and when its status changes. Data freshness and access need to be visible rather than assumed.",
     "audience": "Teams tracking enquiries, tasks, orders or operational status across several tools. It is best scoped around the decisions a team makes each day, rather than a collection of decorative charts.",
@@ -429,7 +438,8 @@
     "related": ["workflow-automation", "ai-automation", "web-development"],
     "pillar": "web-experiences",
     "displayName": "Business Dashboards",
-    "descriptor": "Custom dashboards and internal tools"
+    "descriptor": "Custom dashboards and internal tools",
+    "heading": "Business dashboards for Islamabad teams."
   },
   {
     "slug": "growth",
@@ -437,8 +447,8 @@
     "pillar": "growth-engine",
     "displayName": "Growth Engine",
     "descriptor": "Search & AI visibility, including SEO, AEO and GEO",
-    "title": "SEO, AEO & GEO Services | Growth Engine — Hamid",
-    "description": "Technical SEO, answer-focused content, AI search readiness and clearer conversion paths. Explore Growth Engine, a developer-led visibility service by Hamid.",
+    "title": "SEO, AEO & GEO for Islamabad | Growth Engine — Hamid",
+    "description": "Improve search and AI visibility for your Islamabad business with Hamid’s Growth Engine: technical SEO, useful answers, factual local signals and measurable enquiry paths.",
     "headline": [
       "Get found.",
       "Get understood.",
@@ -591,6 +601,7 @@
       "web-development",
       "landing-page-development",
       "business-dashboards"
-    ]
+    ],
+    "heading": "Search and AI visibility for Islamabad businesses."
   }
 ]

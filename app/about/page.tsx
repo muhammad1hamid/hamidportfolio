@@ -20,6 +20,17 @@ export default function AboutPage() {
     >
       <About />
       <section className="content-section">
+        <h2>Working together in Islamabad and remotely.</h2>
+        <p>{site.meetingNote}</p>
+        <p>
+          Start with your current website or process and the change you need. We
+          agree the scope, access, review stages and handover for the project.
+        </p>
+        <Link className="text-link" href="/services/">
+          Explore services for your business ↗
+        </Link>
+      </section>
+      <section className="content-section">
         <h2>Work with a builder, directly.</h2>
         <p>
           My work connects visual direction with practical implementation:
