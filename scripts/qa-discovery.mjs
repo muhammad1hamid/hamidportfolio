@@ -187,7 +187,7 @@ try {
   );
   await page
     .locator(".growth-hero")
-    .getByRole("link", { name: "Explore Growth Engine" })
+    .getByRole("link", { name: "Explore the approach" })
     .click();
   await page.waitForURL("**/growth/#whats-included");
   await page.waitForFunction(() =>
@@ -197,6 +197,10 @@ try {
         event.section === "workstreams",
     ),
   );
+  await page
+    .locator("summary")
+    .filter({ hasText: "See a buyer journey in practice" })
+    .click();
   await page.getByRole("radio", { name: "Launching a website" }).focus();
   await page.keyboard.press("ArrowRight");
   assert.ok(await page.locator("#journey-business").isVisible());
@@ -210,7 +214,7 @@ try {
   });
   await page
     .locator(".growth-hero")
-    .getByRole("link", { name: "Discuss your growth goals" })
+    .getByRole("link", { name: "Discuss your growth", exact: true })
     .click();
   await page.waitForURL("**/contact/#growth-enquiry");
   await page.waitForFunction(
@@ -454,7 +458,11 @@ try {
       .count(),
     8,
   );
-  assert.match(await htmlPage.locator("main").innerText(), /AI discovery/);
+  assert.match(await htmlPage.locator("main").innerText(), /AI Discovery/);
+  await htmlPage
+    .locator("summary")
+    .filter({ hasText: "See a buyer journey in practice" })
+    .click();
   assert.ok(await htmlPage.locator("#journey-founder").isVisible());
   await htmlPage
     .locator(".growth-journey-options label")

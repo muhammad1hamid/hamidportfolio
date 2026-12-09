@@ -40,6 +40,7 @@ try {
   for (const script of [
     "scripts/qa-seo.mjs",
     "scripts/qa-answer-readiness.mjs",
+    "scripts/qa-growth-overview.mjs",
   ]) {
     const test = spawn(process.execPath, [script], { env, stdio: "inherit" });
     const [code] = await once(test, "exit");

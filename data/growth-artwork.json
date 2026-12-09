@@ -1,0 +1,140 @@
+{
+  "hero-visibility": {
+    "src": "/images/growth-engine/hero-visibility.webp",
+    "width": 1672,
+    "height": 836,
+    "bytes": 64388,
+    "variants": [
+      {
+        "src": "/images/growth-engine/hero-visibility-480.webp",
+        "width": 480,
+        "bytes": 10118
+      },
+      {
+        "src": "/images/growth-engine/hero-visibility-768.webp",
+        "width": 768,
+        "bytes": 19486
+      },
+      {
+        "src": "/images/growth-engine/hero-visibility-1100.webp",
+        "width": 1100,
+        "bytes": 32324
+      }
+    ]
+  },
+  "search-foundations": {
+    "src": "/images/growth-engine/search-foundations.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 88882,
+    "variants": [
+      {
+        "src": "/images/growth-engine/search-foundations-480.webp",
+        "width": 480,
+        "bytes": 16694
+      },
+      {
+        "src": "/images/growth-engine/search-foundations-768.webp",
+        "width": 768,
+        "bytes": 29100
+      },
+      {
+        "src": "/images/growth-engine/search-foundations-1100.webp",
+        "width": 1100,
+        "bytes": 46180
+      }
+    ]
+  },
+  "answer-readiness": {
+    "src": "/images/growth-engine/answer-readiness.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 108248,
+    "variants": [
+      {
+        "src": "/images/growth-engine/answer-readiness-480.webp",
+        "width": 480,
+        "bytes": 15210
+      },
+      {
+        "src": "/images/growth-engine/answer-readiness-768.webp",
+        "width": 768,
+        "bytes": 28174
+      },
+      {
+        "src": "/images/growth-engine/answer-readiness-1100.webp",
+        "width": 1100,
+        "bytes": 46692
+      }
+    ]
+  },
+  "ai-discovery": {
+    "src": "/images/growth-engine/ai-discovery.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 86368,
+    "variants": [
+      {
+        "src": "/images/growth-engine/ai-discovery-480.webp",
+        "width": 480,
+        "bytes": 14846
+      },
+      {
+        "src": "/images/growth-engine/ai-discovery-768.webp",
+        "width": 768,
+        "bytes": 26638
+      },
+      {
+        "src": "/images/growth-engine/ai-discovery-1100.webp",
+        "width": 1100,
+        "bytes": 42316
+      }
+    ]
+  },
+  "conversion-paths": {
+    "src": "/images/growth-engine/conversion-paths.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 115298,
+    "variants": [
+      {
+        "src": "/images/growth-engine/conversion-paths-480.webp",
+        "width": 480,
+        "bytes": 17028
+      },
+      {
+        "src": "/images/growth-engine/conversion-paths-768.webp",
+        "width": 768,
+        "bytes": 31274
+      },
+      {
+        "src": "/images/growth-engine/conversion-paths-1100.webp",
+        "width": 1100,
+        "bytes": 53534
+      }
+    ]
+  },
+  "measurement-iteration": {
+    "src": "/images/growth-engine/measurement-iteration.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 116778,
+    "variants": [
+      {
+        "src": "/images/growth-engine/measurement-iteration-480.webp",
+        "width": 480,
+        "bytes": 11668
+      },
+      {
+        "src": "/images/growth-engine/measurement-iteration-768.webp",
+        "width": 768,
+        "bytes": 23168
+      },
+      {
+        "src": "/images/growth-engine/measurement-iteration-1100.webp",
+        "width": 1100,
+        "bytes": 44990
+      }
+    ]
+  }
+}

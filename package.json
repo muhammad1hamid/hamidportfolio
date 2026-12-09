@@ -16,6 +16,7 @@
     "test:seo": "node scripts/qa-seo.mjs",
     "test:answer-readiness": "node scripts/qa-answer-readiness.mjs",
     "test:search-ci": "node scripts/qa-search-ci.mjs",
+    "test:growth-overview": "node scripts/qa-growth-overview.mjs",
     "test:seo-foundation": "node scripts/qa-seo-foundation.mjs",
     "test:local-search": "node scripts/qa-local-search.mjs",
     "test:social": "node scripts/qa-social-preview.mjs",

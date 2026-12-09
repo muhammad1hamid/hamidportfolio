@@ -8,6 +8,7 @@ const entries = [
   "project_story",
   "project_related",
   "agency_proof",
+  "growth_evidence",
 ] as const;
 const destinations = [
   "screens",

@@ -1,0 +1,8 @@
+Tool: built-in image_gen (not API/CLI).
+Reference: Growth Engine_ Be Found, Be Chosen.png.
+Generated source copied into the workspace at qa-output/growth-2/hero-source.png.
+Production asset: public/images/growth-engine/hero-visibility.webp, with 480/768/1100px responsive variants.
+
+Final generation prompt:
+
+Use case: ads-marketing. Asset type: clean photorealistic conceptual artwork ONLY for the right side of HAMID Growth Engine website hero. Reference image is a full website composition: reproduce ONLY its top hero's physical still life, not the website, no typography or UI. A large precision optical magnifying glass with realistic polished dark metal rim and short black handle angled down toward the bottom right, reveals a single distinctive vivid cobalt blue chess king standing upright among rows of matte charcoal-black pawns on a dark chessboard. The king is centered in the magnifying glass and fully visible from crown to base; natural optical clarity, a little believable lens magnification. Keep the entire circular lens and whole blue king within the frame with breathing room. Arrange receding black pawns left and behind, shallow depth of field, studio product photography, sophisticated subtle cobalt reflections and restrained warm highlights, natural materials, almost-black neutral charcoal background that blends with #101112. The lens and king occupy central-right 60% with quiet black negative space to the left. Wide horizontal composition, no aggressive crop, no neon halo, no extra symbols, no floating UI, no text, no logos, no watermark. Match the hero visual at the top of the supplied reference closely; preserve simple chess-and-magnifier metaphor. Output just this isolated environmental still-life asset, NOT a webpage screenshot.
