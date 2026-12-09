@@ -31,9 +31,6 @@ function GrowthWorkstreamDetails({ item }: { item: GrowthWorkstream }) {
             .forEach((other) => {
               if (node !== other) other.open = false;
             });
-          trackGoogleEvent("growth_engine_workstream_expand", {
-            workstream: item.id,
-          });
         }
       }}
     >
@@ -41,6 +38,12 @@ function GrowthWorkstreamDetails({ item }: { item: GrowthWorkstream }) {
         className={styles.workstreamAction}
         aria-controls={`${item.id}-scope`}
         aria-expanded={open}
+        onClick={() => {
+          if (ref.current && !ref.current.open)
+            trackGoogleEvent("growth_engine_workstream_expand", {
+              workstream: item.id,
+            });
+        }}
       >
         <span>
           {open ? "Close scope" : "Explore scope"}

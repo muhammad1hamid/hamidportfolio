@@ -32,6 +32,7 @@ The user’s expanded written requirements take precedence over the reference im
 | `scripts/qa-growth-overview.mjs`           | Focused production browser and logic checks                                                        |
 | `scripts/qa-search-ci.mjs`, `package.json` | Run the new focused checks in the existing production CI pipeline and expose a direct test command |
 | `scripts/qa-discovery.mjs`                 | Updated Growth action copy and access to now-collapsed buyer examples                              |
+| `.github/workflows/search-quality.yml`     | Retains the new Growth browser reports and screenshots with existing CI evidence                   |
 | `docs/growth-engine-2.0-extraction.md`     | Seven-layer reference extraction and composition decisions                                         |
 | `docs/growth-engine-2.0-assets.json`       | Source hashes, image inventory and preparation treatment                                           |
 | `docs/growth-engine-2.0-hero-prompt.txt`   | Exact generation prompt and saved paths                                                            |
@@ -106,7 +107,7 @@ An actual-wheel test traversed the complete 1440px page and found no visible sec
 
 The existing provider and consent gate are reused. Additional events cover workstream expansion, diagnostic selection/action, relevant resource links and FAQ question indices. Existing Growth CTA, planner and WhatsApp events remain. Real project links use the existing project-event factory with a bounded Growth evidence entry.
 
-Only known public issue/workstream codes, resource paths and numeric FAQ indices enter these events. Tests confirm silence before consent, bounded data after consent and no private query value or diagnostic text. Navigation and diagnostic actions do not emit `generate_lead`.
+Only known public issue/workstream codes, resource paths and numeric FAQ indices enter these events. Tests confirm silence before consent, bounded data after consent and no private query value or diagnostic text. Navigation and diagnostic actions do not emit `generate_lead`. Linux CI exposed a deferred native `toggle` event crossing a consent change; workstream tracking now runs synchronously on summary activation, preserving consent at the time of the action and avoiding programmatic-open events. A deterministic consent-transition regression covers this case.
 
 ## 14. Actual verification results
 

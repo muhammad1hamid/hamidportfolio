@@ -29,4 +29,5 @@ jobs:
           path: |
             qa-output/seo*
             qa-output/answer-readiness/
+            qa-output/growth-2/
           retention-days: 14

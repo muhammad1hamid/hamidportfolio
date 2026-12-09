@@ -540,11 +540,29 @@ try {
       await page
         .getByRole("radio", { name: options[1].label, exact: true })
         .check();
-      await page.locator("#search-foundations-details summary").click();
       assert.deepEqual(await page.evaluate(() => window.__growthEvents), []);
-      await page.evaluate(() => {
-        window.hamidGoogleAnalyticsAllowed = true;
-      });
+      await page
+        .locator("#search-foundations-details summary")
+        .evaluate((node) => {
+          node.click();
+          window.hamidGoogleAnalyticsAllowed = true;
+        });
+      await page.evaluate(
+        () =>
+          new Promise((resolve) =>
+            requestAnimationFrame(() => requestAnimationFrame(resolve)),
+          ),
+      );
+      assert.equal(
+        await page.evaluate(
+          () =>
+            window.__growthEvents.filter(
+              (item) => item[1] === "growth_engine_workstream_expand",
+            ).length,
+        ),
+        0,
+        "An interaction before consent must not be tracked by a delayed native toggle event after consent changes",
+      );
       await page
         .getByRole("radio", { name: options[2].label, exact: true })
         .check();
@@ -558,16 +576,19 @@ try {
         events.filter((item) => item[1] === "growth_engine_diagnostic_select")
           .length,
         1,
+        "One diagnostic selection event per consented choice",
       );
       assert.equal(
         events.filter((item) => item[1] === "growth_engine_diagnostic_action")
           .length,
         1,
+        "One diagnostic action event per consented link click",
       );
       assert.equal(
         events.filter((item) => item[1] === "growth_engine_workstream_expand")
           .length,
         1,
+        "One workstream expansion event per consented activation",
       );
       assert.ok(!JSON.stringify(events).includes("private@example.test"));
       assert.ok(!events.some((item) => item[1] === "generate_lead"));
@@ -586,6 +607,7 @@ try {
         later.filter((item) => item[1] === "growth_engine_faq_interaction")
           .length,
         1,
+        "One FAQ interaction event per consented activation",
       );
       assert.equal(
         later.filter(
@@ -594,6 +616,7 @@ try {
             item[2].destination === "/labs/",
         ).length,
         1,
+        "One resource event per consented link click",
       );
       assert.equal(
         later.filter(
@@ -602,6 +625,7 @@ try {
             item[2].entry_section === "growth_evidence",
         ).length,
         1,
+        "One project event per consented link click",
       );
       assert.ok(!later.some((item) => item[1] === "generate_lead"));
       await page.evaluate(() => {
