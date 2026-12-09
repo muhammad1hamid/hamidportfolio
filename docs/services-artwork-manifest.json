@@ -1,0 +1,162 @@
+{
+  "source": "Premium Dark Studio Services Asset Grid-3.png",
+  "sourceSha256": "461d219965d1214fed5ff3e85b2cca868b3208ca70ecc2f12362fdcab1e0684b",
+  "dimensions": {
+    "width": 1672,
+    "height": 941
+  },
+  "treatment": "Six independently cropped panels; separator lines excluded. No upscaling, replacement imagery or invented product metrics.",
+  "crops": {
+    "hero-hamid-sculpture": {
+      "left": 2,
+      "top": 2,
+      "width": 646,
+      "height": 389
+    },
+    "web-experiences": {
+      "left": 666,
+      "top": 2,
+      "width": 497,
+      "height": 389
+    },
+    "growth-engine": {
+      "left": 1178,
+      "top": 2,
+      "width": 491,
+      "height": 389
+    },
+    "smart-systems": {
+      "left": 2,
+      "top": 408,
+      "width": 484,
+      "height": 335
+    },
+    "ai-conversations": {
+      "left": 503,
+      "top": 408,
+      "width": 459,
+      "height": 335
+    },
+    "hamid-labs-workflow": {
+      "left": 980,
+      "top": 408,
+      "width": 690,
+      "height": 335
+    }
+  },
+  "assets": {
+    "hero-hamid-sculpture": {
+      "src": "/images/services/hero-hamid-sculpture.webp",
+      "width": 646,
+      "height": 389,
+      "bytes": 18560,
+      "variants": [
+        {
+          "src": "/images/services/hero-hamid-sculpture-320.webp",
+          "width": 320,
+          "bytes": 5404
+        },
+        {
+          "src": "/images/services/hero-hamid-sculpture-480.webp",
+          "width": 480,
+          "bytes": 10272
+        },
+        {
+          "src": "/images/services/hero-hamid-sculpture-640.webp",
+          "width": 640,
+          "bytes": 15878
+        }
+      ]
+    },
+    "web-experiences": {
+      "src": "/images/services/web-experiences.webp",
+      "width": 497,
+      "height": 389,
+      "bytes": 15974,
+      "variants": [
+        {
+          "src": "/images/services/web-experiences-320.webp",
+          "width": 320,
+          "bytes": 7912
+        },
+        {
+          "src": "/images/services/web-experiences-480.webp",
+          "width": 480,
+          "bytes": 14004
+        }
+      ]
+    },
+    "growth-engine": {
+      "src": "/images/services/growth-engine.webp",
+      "width": 491,
+      "height": 389,
+      "bytes": 13384,
+      "variants": [
+        {
+          "src": "/images/services/growth-engine-320.webp",
+          "width": 320,
+          "bytes": 7386
+        },
+        {
+          "src": "/images/services/growth-engine-480.webp",
+          "width": 480,
+          "bytes": 11716
+        }
+      ]
+    },
+    "smart-systems": {
+      "src": "/images/services/smart-systems.webp",
+      "width": 484,
+      "height": 335,
+      "bytes": 14050,
+      "variants": [
+        {
+          "src": "/images/services/smart-systems-320.webp",
+          "width": 320,
+          "bytes": 7324
+        },
+        {
+          "src": "/images/services/smart-systems-480.webp",
+          "width": 480,
+          "bytes": 12110
+        }
+      ]
+    },
+    "ai-conversations": {
+      "src": "/images/services/ai-conversations.webp",
+      "width": 459,
+      "height": 335,
+      "bytes": 10714,
+      "variants": [
+        {
+          "src": "/images/services/ai-conversations-320.webp",
+          "width": 320,
+          "bytes": 6172
+        }
+      ]
+    },
+    "hamid-labs-workflow": {
+      "src": "/images/services/hamid-labs-workflow.webp",
+      "width": 690,
+      "height": 335,
+      "bytes": 16274,
+      "variants": [
+        {
+          "src": "/images/services/hamid-labs-workflow-320.webp",
+          "width": 320,
+          "bytes": 5632
+        },
+        {
+          "src": "/images/services/hamid-labs-workflow-480.webp",
+          "width": 480,
+          "bytes": 9380
+        },
+        {
+          "src": "/images/services/hamid-labs-workflow-640.webp",
+          "width": 640,
+          "bytes": 13516
+        }
+      ]
+    }
+  }
+}
