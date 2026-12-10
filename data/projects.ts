@@ -65,6 +65,13 @@ export const projects: Project[] = [
       "A dental clinic website design demo with treatment guidance, four service pages and a four-step appointment preview. Designed and developed by Hamid.",
     liveUrl: "https://dental-projeect-itshamid-com.vercel.app/",
     proofType: "self-directed-demo",
+    featuredRank: 6,
+    featuredDescription:
+      "A dental website demo with clear treatment guidance and a four-step appointment preview.",
+    scrollPreview: {
+      src: "/images/projects/scroll/lumora-dental.webp",
+      height: 2880,
+    },
     screenSubject:
       "the Lumora wordmark, dental care headline, concept clinic imagery and appointment action",
   }),
@@ -139,7 +146,6 @@ export const projects: Project[] = [
     description:
       "A car detailing website demo with coating and PPF services, transformation comparisons, gallery categories and a guided quote interface.",
     liveUrl: "https://apex-detailing-studio-phi.vercel.app/",
-    featuredRank: 6,
     featuredDescription:
       "An automotive detailing website for exploring treatments, transformations and custom quotes.",
     scrollPreview: {
