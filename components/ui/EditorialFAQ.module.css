@@ -5,9 +5,9 @@
   --faq-orange: #ff741f;
   /* Small orange text on ivory needs a darker shade than decorative strokes. */
   --faq-active: #bd400b;
-  --faq-gap: clamp(16px, 1.9vw, 29px);
-  --faq-badge: clamp(44px, 3.56vw, 52px);
-  --faq-control: 28px;
+  --faq-gap: clamp(14px, 1.5vw, 22px);
+  --faq-badge: 40px;
+  --faq-control: 24px;
   position: relative;
   isolation: isolate;
   margin-top: 40px;
@@ -36,7 +36,7 @@
   position: absolute;
   left: 0;
   bottom: 0;
-  width: min(33vw, 560px);
+  width: min(25vw, 380px);
   height: auto;
   color: var(--faq-orange);
   pointer-events: none;
@@ -47,9 +47,9 @@
   grid-template-columns: minmax(0, 35fr) minmax(0, 59fr);
   column-gap: 6%;
   width: min(90%, 1680px);
-  min-height: clamp(600px, 51.5vw, 760px);
+  min-height: 0;
   margin-inline: auto;
-  padding-block: clamp(72px, 7.85vw, 115px) 90px;
+  padding-block: clamp(40px, 4.4vw, 64px) 48px;
 }
 
 .intro {
@@ -65,30 +65,30 @@
 .eyebrow {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 14px;
   min-height: 26px;
-  font-size: clamp(12px, 1.37vw, 20px);
-  font-weight: 700;
-  letter-spacing: 0.2em;
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: 0.12em;
   line-height: 1.3;
 }
 
 .eyebrow::before {
   content: "";
-  width: clamp(36px, 3.7vw, 54px);
-  height: 4px;
+  width: 30px;
+  height: 3px;
   border-radius: 2px;
   background: var(--faq-orange);
 }
 
 .section .heading {
-  margin: 46px 0 0;
+  margin: 26px 0 0;
   text-wrap: balance;
   color: inherit;
-  font-size: clamp(42px, 5.2vw, 78px);
-  font-weight: 750;
-  letter-spacing: -0.045em;
-  line-height: 0.98;
+  font-size: clamp(36px, 3.25vw, 48px);
+  font-weight: 650;
+  letter-spacing: -0.035em;
+  line-height: 1.08;
 }
 
 .headlineSans,
@@ -101,18 +101,18 @@
   margin-top: 2px;
   color: var(--faq-orange);
   font-family: "Instrument Serif", Georgia, serif;
-  font-size: 1.48em;
+  font-size: 1.12em;
   font-style: italic;
   font-weight: 400;
   letter-spacing: -0.045em;
-  line-height: 0.84;
+  line-height: 0.98;
 }
 
 .intro .subtitle {
-  margin: 38px 0 0;
+  margin: 20px 0 0;
   color: #eee9e2;
-  font-size: clamp(18px, 1.64vw, 24px);
-  line-height: 1.4;
+  font-size: 16px;
+  line-height: 1.65;
 }
 
 .list {
@@ -135,8 +135,8 @@
   align-items: center;
   gap: var(--faq-gap);
   width: 100%;
-  min-height: 108px;
-  padding: 27px 0;
+  min-height: 80px;
+  padding: 20px 0;
   border: 0;
   color: var(--faq-ink);
   background: none;
@@ -145,9 +145,9 @@
 }
 
 .item:first-child .trigger {
-  min-height: 82px;
-  padding-top: 10px;
-  padding-bottom: 20px;
+  min-height: 64px;
+  padding-top: 6px;
+  padding-bottom: 16px;
 }
 
 .section .trigger:focus-visible {
@@ -162,9 +162,9 @@
   width: var(--faq-badge);
   height: var(--faq-badge);
   border: 1.5px solid currentColor;
-  border-radius: 13px;
-  font-size: clamp(22px, 1.78vw, 26px);
-  font-weight: 750;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 650;
   font-variant-numeric: tabular-nums;
   letter-spacing: -0.04em;
   line-height: 1;
@@ -175,17 +175,17 @@
 
 .separator {
   width: 1px;
-  height: 40px;
+  height: 32px;
   background: currentColor;
   transition: color 380ms var(--ease);
 }
 
 .questionText {
   min-width: 0;
-  font-size: clamp(22px, 2.05vw, 30px);
-  font-weight: 750;
-  letter-spacing: -0.035em;
-  line-height: 1.25;
+  font-size: clamp(18px, 1.45vw, 21px);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.4;
 }
 
 .control {
@@ -238,10 +238,10 @@
 .panel .answer {
   max-width: 62ch;
   margin: 0;
-  padding: 0 0 29px;
+  padding: 0 0 20px;
   color: var(--faq-ink);
-  font-size: clamp(17px, 1.43vw, 21px);
-  line-height: 1.55;
+  font-size: 16px;
+  line-height: 1.7;
   overflow-wrap: anywhere;
   transform: translateY(-5px);
   transition: transform 380ms var(--ease);
@@ -264,8 +264,8 @@
 .section .groupTitle {
   margin: 30px 0 12px;
   color: var(--faq-ink);
-  font-size: 20px;
-  font-weight: 700;
+  font-size: 18px;
+  font-weight: 650;
   letter-spacing: -0.025em;
   line-height: 1.4;
   scroll-margin-top: 120px;
@@ -306,48 +306,10 @@
   }
 }
 
-@media (min-width: 1001px) {
-  .section:is([data-editorial-faq="home"], [data-editorial-faq="growth"])
-    .inner {
-    min-height: 0;
-    padding-block: clamp(48px, 4.5vw, 68px) 56px;
-  }
-
-  .section:is([data-editorial-faq="home"], [data-editorial-faq="growth"])
-    .heading {
-    margin-top: 32px;
-  }
-
-  .section:is([data-editorial-faq="home"], [data-editorial-faq="growth"])
-    .intro
-    .subtitle {
-    margin-top: 26px;
-  }
-
-  .section:is([data-editorial-faq="home"], [data-editorial-faq="growth"])
-    .trigger {
-    min-height: 90px;
-    padding-block: 21px;
-  }
-
-  .section:is([data-editorial-faq="home"], [data-editorial-faq="growth"])
-    .item:first-child
-    .trigger {
-    min-height: 72px;
-    padding-block: 8px 17px;
-  }
-
-  .section:is([data-editorial-faq="home"], [data-editorial-faq="growth"])
-    .panel
-    .answer {
-    padding-bottom: 23px;
-  }
-}
-
 @media (max-width: 1000px) {
   .section {
-    --faq-badge: 42px;
-    --faq-gap: 20px;
+    --faq-badge: 38px;
+    --faq-gap: 18px;
     margin-top: 32px;
   }
 
@@ -364,7 +326,7 @@
 
   .intro {
     isolation: isolate;
-    padding: 43px 24px 64px;
+    padding: 36px 24px 50px;
     text-align: center;
   }
 
@@ -398,8 +360,8 @@
 
   .section .heading {
     max-width: 640px;
-    margin: 25px auto 0;
-    font-size: clamp(32px, 5.1vw, 44px);
+    margin: 21px auto 0;
+    font-size: clamp(30px, 4.5vw, 40px);
     line-height: 1.1;
   }
 
@@ -407,15 +369,15 @@
     display: inline;
   }
 
-  .heading em {
+  .section .heading em {
     margin-top: 3px;
-    font-size: 1.58em;
-    line-height: 0.95;
+    font-size: 1.12em;
+    line-height: 0.98;
   }
 
   .intro .subtitle {
-    margin-top: 24px;
-    font-size: 17px;
+    margin-top: 18px;
+    font-size: 16px;
     line-height: 1.5;
   }
 
@@ -427,13 +389,13 @@
 
   .trigger,
   .item:first-child .trigger {
-    min-height: 90px;
-    padding-block: 23px;
+    min-height: 78px;
+    padding-block: 18px;
   }
 
   .number {
     border-radius: 11px;
-    font-size: 21px;
+    font-size: 18px;
   }
 
   .separator {
@@ -441,12 +403,12 @@
   }
 
   .questionText {
-    font-size: 22px;
+    font-size: 20px;
   }
 
   .panel .answer {
     padding-bottom: 24px;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.6;
   }
 }
@@ -460,18 +422,18 @@
   }
 
   .intro {
-    padding: 35px 20px 49px;
+    padding: 30px 20px 43px;
   }
 
   .section .heading {
     max-width: 420px;
-    margin-top: 20px;
-    font-size: clamp(29px, 8.3vw, 39px);
+    margin-top: 18px;
+    font-size: clamp(28px, 7.5vw, 34px);
     line-height: 1.1;
   }
 
   .intro .subtitle {
-    margin-top: 19px;
+    margin-top: 16px;
     font-size: 15px;
   }
 
@@ -482,13 +444,13 @@
   .trigger,
   .item:first-child .trigger {
     grid-template-columns: var(--faq-badge) minmax(0, 1fr) var(--faq-control);
-    min-height: 85px;
-    padding-block: 21px;
+    min-height: 74px;
+    padding-block: 18px;
   }
 
   .number {
     border-radius: 9px;
-    font-size: 18px;
+    font-size: 17px;
   }
 
   .separator {
@@ -496,7 +458,7 @@
   }
 
   .questionText {
-    font-size: clamp(16px, 4.45vw, 19px);
+    font-size: clamp(16px, 4.25vw, 18px);
     letter-spacing: -0.025em;
     line-height: 1.4;
   }

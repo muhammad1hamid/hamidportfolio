@@ -59,9 +59,11 @@ async function context(options = {}) {
     viewport: { width: 1440, height: 1000 },
     ...options,
   });
-  await ctx.addInitScript(() =>
-    sessionStorage.setItem("hamid-origin-v1", "seen"),
-  );
+  await ctx.addInitScript(() => {
+    try {
+      sessionStorage.setItem("hamid-origin-v1", "seen");
+    } catch {}
+  });
   await ctx.route(
     (url) => url.origin !== base,
     (route) => route.abort(),
@@ -118,13 +120,20 @@ function verify(layout, context) {
   );
   assert.equal(
     layout.background,
-    context === "home" ? "rgb(222, 223, 212)" : "rgb(250, 245, 236)",
+    ["home", "growth"].includes(context)
+      ? "rgb(222, 223, 212)"
+      : "rgb(250, 245, 236)",
   );
   assert.match(layout.headingFont, /Manrope/);
   assert.match(layout.serifFont, /Instrument Serif/);
   assert.ok(
-    layout.serifSize > layout.headingSize * 1.4,
-    "Page CSS overrode the italic heading",
+    layout.serifSize >= layout.headingSize &&
+      layout.serifSize <= layout.headingSize * 1.2,
+    "The italic accent must stay in scale with the FAQ heading",
+  );
+  assert.ok(
+    layout.headingSize <= 52,
+    "FAQ heading overwhelms the site type scale",
   );
   for (const row of layout.rows) {
     assert.ok(row.button.height >= 44, "Small touch target");
@@ -190,14 +199,13 @@ try {
             );
           if (route.expected)
             route.expected.forEach((item, index) => {
-              assert.equal(
-                normalize(actual[index].question),
-                normalize(item.question),
-              );
-              assert.equal(
-                normalize(actual[index].answer),
-                normalize(item.answer),
-              );
+              const row =
+                route.context === "answers"
+                  ? actual.find((entry) => entry.id === item.id)
+                  : actual[index];
+              assert.ok(row, `Missing original answer ${item.id ?? index}`);
+              assert.equal(normalize(row.question), normalize(item.question));
+              assert.equal(normalize(row.answer), normalize(item.answer));
             });
           const previous = baseline.find((item) => item.path === route.path);
           if (previous) {
