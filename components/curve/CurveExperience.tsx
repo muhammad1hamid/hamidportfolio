@@ -587,7 +587,7 @@ export function CurveExperience({ children }: { children: ReactNode }) {
             {progress <= 0.96 && (
               <button
                 className="curve-mobile-current"
-                aria-label={`Preview nearby project: ${nearbyProject.title}`}
+                aria-label={`${nearbyProject.wallSide === "left" ? "Left wall" : "Right wall"} · Tap to preview ${nearbyProject.title} ${nearbyProject.invitation}`}
                 onClick={() => select(nearbyIndex)}
               >
                 <img
@@ -670,35 +670,34 @@ export function CurveExperience({ children }: { children: ReactNode }) {
         </section>
       )}
       <div hidden={enabled} className="curve-gallery">
-        {clientReady && (
-          <div className="curve-gallery-control wrap">
-            <button
-              onClick={() => {
-                if (
-                  matchMedia(
-                    "(prefers-reduced-motion: reduce), (forced-colors: active)",
-                  ).matches
-                ) {
-                  setNotice(
-                    "Your display preferences use the gallery for comfortable browsing.",
-                  );
-                  return;
-                }
-                send("RETRY");
-                try {
-                  sessionStorage.setItem("hamid-work-view", "curve");
-                } catch {
-                  /* Optional preference. */
-                }
-                setEnabled(true);
-                window.scrollTo({ top: 0, behavior: "instant" });
-              }}
-            >
-              Enter the 3D corridor
-            </button>
-            {notice && <p role="status">{notice}</p>}
-          </div>
-        )}
+        <div className="curve-gallery-control wrap">
+          <button
+            disabled={!clientReady}
+            onClick={() => {
+              if (
+                matchMedia(
+                  "(prefers-reduced-motion: reduce), (forced-colors: active)",
+                ).matches
+              ) {
+                setNotice(
+                  "Your display preferences use the gallery for comfortable browsing.",
+                );
+                return;
+              }
+              send("RETRY");
+              try {
+                sessionStorage.setItem("hamid-work-view", "curve");
+              } catch {
+                /* Optional preference. */
+              }
+              setEnabled(true);
+              window.scrollTo({ top: 0, behavior: "instant" });
+            }}
+          >
+            Enter the 3D corridor
+          </button>
+          {notice && <p role="status">{notice}</p>}
+        </div>
         {children}
       </div>
       <dialog

@@ -222,7 +222,7 @@ try {
   );
   assert.match(await card.innerText(), /Self-directed demo/);
   await card
-    .getByRole("button", { name: "View Lumora Dental Clinic screenshots" })
+    .getByRole("button", { name: "View screens: Lumora Dental Clinic" })
     .click();
   await page.getByRole("dialog").waitFor();
   assert.equal(

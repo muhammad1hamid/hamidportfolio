@@ -56,7 +56,7 @@ export function ProjectLiveLink({
       href={project.liveUrl}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label={`Open ${project.title} ${available ? "live website" : "original URL, currently unavailable"} (new tab)`}
+      aria-label={`${available ? "Live preview" : "Original URL"}: ${project.title}${available ? "" : ", currently unavailable"} (new tab)`}
       {...projectLinkData(project.slug, entry, available ? "live" : "source")}
     >
       {available ? "Live preview" : "Original URL"} <Arrow diagonal />

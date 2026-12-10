@@ -153,7 +153,7 @@ export function Work({
               type="button"
               className="project-trigger"
               onClick={(event) => open(project, event.currentTarget)}
-              aria-label={`View ${project.title} screenshots`}
+              aria-label={`View screens: ${project.title}`}
               aria-haspopup="dialog"
               {...projectLinkData(project.slug, entry, "screens")}
             >

@@ -1,0 +1,758 @@
+{
+  "/": {
+    "primaryIntent": "Find Hamid and choose website, search or automation support",
+    "primaryKeyword": "Muhammad Hamid web developer",
+    "supportingTerms": [
+      "Different worlds.The same attention.",
+      "The right pieces.Working together.Different disciplines.One way of thinking.",
+      "Beyond the screen.Behind the work."
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/answers/": {
+    "primaryIntent": "Get factual answers about scope, proof and collaboration",
+    "primaryKeyword": "Hamid project questions and answers",
+    "supportingTerms": [
+      "Everything you need to know.",
+      "Let’s scope your next move."
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/plan/": {
+    "primaryIntent": "Prepare a local project brief before enquiring",
+    "primaryKeyword": "website project scope planner",
+    "supportingTerms": [
+      "A few useful decisions.",
+      "A multi-page website",
+      "How the recommendation works"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/demos/enquiry-assistant/": {
+    "primaryIntent": "Try a clearly labelled local enquiry-assistant demonstration",
+    "primaryKeyword": "website enquiry assistant demo",
+    "supportingTerms": [
+      "A useful answer. A clear next step.",
+      "Prepare a handover.",
+      "The answer set behind the demonstration"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/testimonials/": {
+    "primaryIntent": "Watch the two supplied client perspectives",
+    "primaryKeyword": "Hamid video testimonials",
+    "supportingTerms": [
+      "Abdullah Abbasii",
+      "Usman",
+      "Hear the perspective. Explore the work."
+    ],
+    "contentCompleteness": "Supplied video/context present; reviewed transcript and real publication metadata still needed",
+    "recommendation": "Owner: review transcript and source/date permission before expanding"
+  },
+  "/testimonials/abdullah-abbasii/": {
+    "primaryIntent": "Watch Abdullah Abbasii of Nexus Growth describe collaboration",
+    "primaryKeyword": "Abdullah Abbasii Hamid testimonial",
+    "supportingTerms": ["Nexus Growth", "Let’s scope your next move."],
+    "contentCompleteness": "Supplied video/context present; reviewed transcript and real publication metadata still needed",
+    "recommendation": "Owner: review transcript and source/date permission before expanding"
+  },
+  "/testimonials/usman/": {
+    "primaryIntent": "Watch Usman of Prestige Media describe collaboration",
+    "primaryKeyword": "Usman Hamid testimonial",
+    "supportingTerms": ["Prestige Media", "Let’s scope your next move."],
+    "contentCompleteness": "Supplied video/context present; reviewed transcript and real publication metadata still needed",
+    "recommendation": "Owner: review transcript and source/date permission before expanding"
+  },
+  "/editorial-policy/": {
+    "primaryIntent": "Understand source, demo and publication standards",
+    "primaryKeyword": "Hamid editorial and evidence policy",
+    "supportingTerms": [
+      "Project examples",
+      "Client perspectives",
+      "Guides, tools and demonstrations"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/labs/": {
+    "primaryIntent": "Find Hamid Labs planning tools",
+    "primaryKeyword": "Hamid Labs tools",
+    "supportingTerms": [
+      "AI BusinessAutomation Architect",
+      "Clarity before connection."
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/labs/automation-architect/": {
+    "primaryIntent": "Assess a local-only automation planning tool and its limits",
+    "primaryKeyword": "AI business automation architect tool",
+    "supportingTerms": [
+      "What deservesyour attention?",
+      "Make the process visible.",
+      "A plan foryour kind of work."
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/services/": {
+    "primaryIntent": "Choose the relevant build, growth or automation service",
+    "primaryKeyword": "web development and AI automation services",
+    "supportingTerms": [
+      "What I can do for your business.",
+      "A clear pathfrom idea to impact.",
+      "Try the tools yourself."
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/for-agencies/": {
+    "primaryIntent": "Evaluate direct white-label development support",
+    "primaryKeyword": "white label web development partner",
+    "supportingTerms": [
+      "More on your desk. Room for the details.",
+      "The technical side, taken care of.",
+      "Your agency stays front and center."
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/about/": {
+    "primaryIntent": "Verify the developer and his relationship to ElevateX",
+    "primaryKeyword": "Muhammad Hamid ElevateX founder",
+    "supportingTerms": [
+      "A builder who turnsideas into real,working products.",
+      "Build.Improve.Support.",
+      "A practical,focused approach."
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/contact/": {
+    "primaryIntent": "Discuss a scoped project through an actual contact method",
+    "primaryKeyword": "contact Hamid developer",
+    "supportingTerms": [
+      "Let’s talk.",
+      "A simpleand clear process.",
+      "Everything you need to know."
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/privacy/": {
+    "primaryIntent": "Understand existing data and analytics practices",
+    "primaryKeyword": "itshamid privacy policy",
+    "supportingTerms": [
+      "What I use to respond",
+      "How the website handles an enquiry",
+      "Planner and WhatsApp"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/work/": {
+    "primaryIntent": "Browse project screens and compare interface work",
+    "primaryKeyword": "Hamid website design portfolio",
+    "supportingTerms": [
+      "Lumora Dental Clinic",
+      "RealNet Property",
+      "Bridal House"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Reserve control layout before hydration and verify reduced-motion CLS"
+  },
+  "/case-studies/": {
+    "primaryIntent": "Read implementation and interface decisions with proof boundaries",
+    "primaryKeyword": "Hamid website project case studies",
+    "supportingTerms": [
+      "Lumora Dental Clinic",
+      "RealNet Property",
+      "Bridal House"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/blog/": {
+    "primaryIntent": "Find guides for choosing and briefing a project",
+    "primaryKeyword": "business website planning guides",
+    "supportingTerms": [
+      "Landing Page or Full Website: Choose Around the Visitor's Decision",
+      "What Affects a Website Quote? A Practical Scope Checklist",
+      "Plan Chatbot Human Handover Before Adding More Answers"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/insights/": {
+    "primaryIntent": "Find practical evidence-led website and automation articles",
+    "primaryKeyword": "website SEO and automation insights",
+    "supportingTerms": [
+      "AI-Generated Content SEO: How to Add Original Value",
+      "More insights",
+      "Planning a project?"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/ai-automation/": {
+    "primaryIntent": "Assess an AI-assisted operational task and approval boundaries",
+    "primaryKeyword": "AI automation services Islamabad",
+    "supportingTerms": [
+      "AI automation for an Islamabad business process.",
+      "The problem to solve",
+      "Who it suits"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/whatsapp-ai-chatbot/": {
+    "primaryIntent": "Plan WhatsApp answers and staff handover",
+    "primaryKeyword": "WhatsApp AI chatbot services",
+    "supportingTerms": [
+      "What needs agreeing before a WhatsApp assistant?",
+      "A WhatsApp enquiry path your team can operate.",
+      "The problem to solve"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/ai-receptionist/": {
+    "primaryIntent": "Scope front-desk enquiry routing and appointment requests",
+    "primaryKeyword": "AI receptionist implementation",
+    "supportingTerms": [
+      "Reception support with a clear human handover.",
+      "The problem to solve",
+      "Who it suits"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/restaurant-whatsapp-automation/": {
+    "primaryIntent": "Scope restaurant enquiry and order-request routing",
+    "primaryKeyword": "restaurant WhatsApp automation",
+    "supportingTerms": [
+      "Menu questions and order requests, kept distinct.",
+      "The problem to solve",
+      "Who it suits"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/website-chatbot/": {
+    "primaryIntent": "Plan website answers, lead routing and human handover",
+    "primaryKeyword": "website chatbot development",
+    "supportingTerms": [
+      "Useful answers beside your existing website.",
+      "The problem to solve",
+      "Who it suits"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/ai-agents/": {
+    "primaryIntent": "Assess a bounded tool-using agent with permissions",
+    "primaryKeyword": "AI agent development services",
+    "supportingTerms": [
+      "When does enquiry routing need an AI agent?",
+      "Choose the task before choosing an agent.",
+      "The problem to solve"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/workflow-automation/": {
+    "primaryIntent": "Connect a predictable business process with recovery rules",
+    "primaryKeyword": "business workflow automation services",
+    "supportingTerms": [
+      "What happens if a lead is sent twice?",
+      "Connect the work between your tools.",
+      "The problem to solve"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/web-development/": {
+    "primaryIntent": "Commission or improve a business website",
+    "primaryKeyword": "web developer in Islamabad",
+    "supportingTerms": [
+      "What changes the scope of a website?",
+      "A website project for your Islamabad business.",
+      "The problem to solve"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/landing-page-development/": {
+    "primaryIntent": "Scope a focused campaign or offer page",
+    "primaryKeyword": "landing page development services",
+    "supportingTerms": [
+      "When is a landing page the right starting point?",
+      "One offer, one useful next step.",
+      "The problem to solve"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/business-dashboards/": {
+    "primaryIntent": "Define a dashboard around trustworthy operational data",
+    "primaryKeyword": "custom business dashboard development",
+    "supportingTerms": [
+      "A clear view of the work needing attention.",
+      "The problem to solve",
+      "Who it suits"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/growth/": {
+    "primaryIntent": "Scope search visibility and conversion work",
+    "primaryKeyword": "SEO and AI search visibility services",
+    "supportingTerms": [
+      "A great websiteshouldn’t be invisible.",
+      "One Growth Engine.Five practical workstreams.",
+      "From a questionto a conversation."
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/work/lumora-dental/": {
+    "primaryIntent": "Evaluate Lumora Dental Clinic screens, visitor journeys and the documented role",
+    "primaryKeyword": "dental website design demo",
+    "supportingTerms": [
+      "Lumora Dental Clinic",
+      "Dental & healthcare",
+      "responsive website portfolio"
+    ],
+    "contentCompleteness": "Documented interface decisions and proof type; measured client outcomes not claimed",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/work/realnet-property/": {
+    "primaryIntent": "Evaluate RealNet Property screens, visitor journeys and the documented role",
+    "primaryKeyword": "real estate website design demo",
+    "supportingTerms": [
+      "RealNet Property",
+      "Real estate",
+      "responsive website portfolio"
+    ],
+    "contentCompleteness": "Documented interface decisions and proof type; measured client outcomes not claimed",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/work/bridal-house/": {
+    "primaryIntent": "Evaluate Bridal House screens, visitor journeys and the documented role",
+    "primaryKeyword": "bridal boutique website design demo",
+    "supportingTerms": [
+      "Bridal House",
+      "Bridal & fashion",
+      "responsive website portfolio"
+    ],
+    "contentCompleteness": "Documented interface decisions and proof type; measured client outcomes not claimed",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/work/ink-grail/": {
+    "primaryIntent": "Evaluate Ink Grail Tattoos screens, visitor journeys and the documented role",
+    "primaryKeyword": "tattoo website interface notes",
+    "supportingTerms": [
+      "Ink Grail Tattoos",
+      "Tattoo studio",
+      "responsive website portfolio"
+    ],
+    "contentCompleteness": "Documented interface decisions and proof type; measured client outcomes not claimed",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/work/qadeer-jewellers/": {
+    "primaryIntent": "Evaluate Qadeer Jewellers screens, visitor journeys and the documented role",
+    "primaryKeyword": "jewellery website design demo",
+    "supportingTerms": [
+      "Qadeer Jewellers",
+      "Fine jewellery",
+      "responsive website portfolio"
+    ],
+    "contentCompleteness": "Documented interface decisions and proof type; measured client outcomes not claimed",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/work/classic-detailers/": {
+    "primaryIntent": "Evaluate Classic Detailers screens, visitor journeys and the documented role",
+    "primaryKeyword": "car detailing website design demo",
+    "supportingTerms": [
+      "Classic Detailers",
+      "Automotive",
+      "responsive website portfolio"
+    ],
+    "contentCompleteness": "Documented interface decisions and proof type; measured client outcomes not claimed",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/work/aurelia-beauty/": {
+    "primaryIntent": "Evaluate Aurelia Beauty Lounge screens, visitor journeys and the documented role",
+    "primaryKeyword": "beauty lounge website design demo",
+    "supportingTerms": [
+      "Aurelia Beauty Lounge",
+      "Beauty & wellness",
+      "responsive website portfolio"
+    ],
+    "contentCompleteness": "Documented interface decisions and proof type; measured client outcomes not claimed",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/work/carpe-diem/": {
+    "primaryIntent": "Evaluate Carpe Diem Barbershop screens, visitor journeys and the documented role",
+    "primaryKeyword": "barbershop website design demo",
+    "supportingTerms": [
+      "Carpe Diem Barbershop",
+      "Men’s grooming",
+      "responsive website portfolio"
+    ],
+    "contentCompleteness": "Documented interface decisions and proof type; measured client outcomes not claimed",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/work/dylan-seedin/": {
+    "primaryIntent": "Evaluate Dylan Seedin Photography screens, visitor journeys and the documented role",
+    "primaryKeyword": "photography website design demo",
+    "supportingTerms": [
+      "Dylan Seedin Photography",
+      "Photography",
+      "responsive website portfolio"
+    ],
+    "contentCompleteness": "Documented interface decisions and proof type; measured client outcomes not claimed",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/work/fortress-events/": {
+    "primaryIntent": "Evaluate Fortress Events Complex screens, visitor journeys and the documented role",
+    "primaryKeyword": "wedding venue website design demo",
+    "supportingTerms": [
+      "Fortress Events Complex",
+      "Weddings & events",
+      "responsive website portfolio"
+    ],
+    "contentCompleteness": "Documented interface decisions and proof type; measured client outcomes not claimed",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/work/infinity-salon/": {
+    "primaryIntent": "Evaluate Infinity Salon screens, visitor journeys and the documented role",
+    "primaryKeyword": "salon website design demo",
+    "supportingTerms": [
+      "Infinity Salon",
+      "Beauty & wellness",
+      "responsive website portfolio"
+    ],
+    "contentCompleteness": "Documented interface decisions and proof type; measured client outcomes not claimed",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/work/defence-marquee/": {
+    "primaryIntent": "Evaluate Defence Marquee & Event Complex screens, visitor journeys and the documented role",
+    "primaryKeyword": "event marquee website design demo",
+    "supportingTerms": [
+      "Defence Marquee & Event Complex",
+      "Weddings & events",
+      "responsive website portfolio"
+    ],
+    "contentCompleteness": "Documented interface decisions and proof type; measured client outcomes not claimed",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/work/bespoke-tailors/": {
+    "primaryIntent": "Evaluate Bespoke Tailors Islamabad screens, visitor journeys and the documented role",
+    "primaryKeyword": "tailor website design demo",
+    "supportingTerms": [
+      "Bespoke Tailors Islamabad",
+      "Bespoke menswear",
+      "responsive website portfolio"
+    ],
+    "contentCompleteness": "Documented interface decisions and proof type; measured client outcomes not claimed",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/work/luxury-florist/": {
+    "primaryIntent": "Evaluate The Luxury Florist screens, visitor journeys and the documented role",
+    "primaryKeyword": "florist website design demo",
+    "supportingTerms": [
+      "The Luxury Florist",
+      "Flowers & gifts",
+      "responsive website portfolio"
+    ],
+    "contentCompleteness": "Documented interface decisions and proof type; measured client outcomes not claimed",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/work/iron-lodge/": {
+    "primaryIntent": "Evaluate Iron Lodge Gym screens, visitor journeys and the documented role",
+    "primaryKeyword": "gym website design demo",
+    "supportingTerms": [
+      "Iron Lodge Gym",
+      "Fitness",
+      "responsive website portfolio"
+    ],
+    "contentCompleteness": "Documented interface decisions and proof type; measured client outcomes not claimed",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/work/davis-portfolio/": {
+    "primaryIntent": "Evaluate Davis — Designer Portfolio screens, visitor journeys and the documented role",
+    "primaryKeyword": "designer portfolio website demo",
+    "supportingTerms": [
+      "Davis — Designer Portfolio",
+      "Personal portfolio",
+      "responsive website portfolio"
+    ],
+    "contentCompleteness": "Documented interface decisions and proof type; measured client outcomes not claimed",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/work/editing-julian/": {
+    "primaryIntent": "Evaluate Editing Julian screens, visitor journeys and the documented role",
+    "primaryKeyword": "video editor portfolio website demo",
+    "supportingTerms": [
+      "Editing Julian",
+      "Video production",
+      "responsive website portfolio"
+    ],
+    "contentCompleteness": "Documented interface decisions and proof type; measured client outcomes not claimed",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/work/hamid-design-services/": {
+    "primaryIntent": "Evaluate M. Hamid — Design Services screens, visitor journeys and the documented role",
+    "primaryKeyword": "design services portfolio demo",
+    "supportingTerms": [
+      "M. Hamid — Design Services",
+      "Design & digital products",
+      "responsive website portfolio"
+    ],
+    "contentCompleteness": "Documented interface decisions and proof type; measured client outcomes not claimed",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/work/luxwatch/": {
+    "primaryIntent": "Evaluate LuxWatch screens, visitor journeys and the documented role",
+    "primaryKeyword": "watch retail website design demo",
+    "supportingTerms": [
+      "LuxWatch",
+      "Watches & retail",
+      "responsive website portfolio"
+    ],
+    "contentCompleteness": "Documented interface decisions and proof type; measured client outcomes not claimed",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/work/elevate-x/": {
+    "primaryIntent": "Evaluate ElevateX Lab screens, visitor journeys and the documented role",
+    "primaryKeyword": "ElevateX Lab agency website case study",
+    "supportingTerms": [
+      "ElevateX Lab",
+      "Digital agency",
+      "responsive website portfolio"
+    ],
+    "contentCompleteness": "Documented interface decisions and proof type; measured client outcomes not claimed",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/blog/landing-page-or-full-website/": {
+    "primaryIntent": "Choose a landing page versus a multi-page website",
+    "primaryKeyword": "landing page vs full website",
+    "supportingTerms": [
+      "In this guide",
+      "Compare the work the page needs to do",
+      "Apply the choice to a real kind of project"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/blog/what-affects-website-cost/": {
+    "primaryIntent": "Understand website quote inputs without an invented price",
+    "primaryKeyword": "what affects website development cost",
+    "supportingTerms": [
+      "In this guide",
+      "Separate pages from features",
+      "Two briefs with different amounts of work"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/blog/chatbot-human-handover/": {
+    "primaryIntent": "Decide when a chatbot should hand a conversation to staff",
+    "primaryKeyword": "chatbot human handover",
+    "supportingTerms": [
+      "In this guide",
+      "Decide what requires a person",
+      "Transfer useful context, not an unexplained alert"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/blog/business-website-brief/": {
+    "primaryIntent": "Write a useful business website brief",
+    "primaryKeyword": "business website brief checklist",
+    "supportingTerms": [
+      "In this guide",
+      "Start with the visitor and the decision",
+      "List pages by purpose, not by habit"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/blog/ai-agent-chatbot-workflow/": {
+    "primaryIntent": "Choose a chatbot, workflow or bounded AI agent",
+    "primaryKeyword": "AI agent vs chatbot vs workflow",
+    "supportingTerms": [
+      "In this guide",
+      "A chatbot is the conversation interface",
+      "A workflow follows defined steps"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/blog/website-enquiry-follow-up-workflow/": {
+    "primaryIntent": "Map enquiry acknowledgement, routing and follow-up",
+    "primaryKeyword": "website enquiry follow up workflow",
+    "supportingTerms": [
+      "In this guide",
+      "Capture only what the next step needs",
+      "Validate and identify duplicates"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/insights/ai-generated-content-seo/": {
+    "primaryIntent": "Add supported original value to an AI-assisted draft",
+    "primaryKeyword": "AI generated content SEO",
+    "supportingTerms": [
+      "In this guide",
+      "Can AI-generated content rank on Google?",
+      "Start with a question your business can answer well"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/insights/ai-website-builder-vs-custom-development/": {
+    "primaryIntent": "Choose a builder or custom development for a specific scope",
+    "primaryKeyword": "AI website builder vs custom development",
+    "supportingTerms": [
+      "In this guide",
+      "What has changed about AI website builders?",
+      "AI website builder vs custom development: compare the same brief"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/insights/ai-search-service-page-checklist/": {
+    "primaryIntent": "Review whether a service page answers buyer questions clearly",
+    "primaryKeyword": "AI search service page checklist",
+    "supportingTerms": [
+      "In this guide",
+      "What does the latest AI-search guidance change for a business website?",
+      "Which questions should one service page answer?"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/insights/ai-agent-permissions-checklist/": {
+    "primaryIntent": "Define tool permissions and approval gates before an agent pilot",
+    "primaryKeyword": "AI agent permissions checklist",
+    "supportingTerms": [
+      "In this guide",
+      "Why do permissions matter more once an assistant can act?",
+      "Separate what it may read, draft, send and change"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/insights/white-label-handover-checklist/": {
+    "primaryIntent": "Agree an agency website handover checklist",
+    "primaryKeyword": "white label website handover checklist",
+    "supportingTerms": [
+      "In this guide",
+      "Who needs to be able to operate the website?",
+      "What belongs in the handover package?"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/insights/enquiry-form-failure-states/": {
+    "primaryIntent": "Inspect form validation, failure and recovery behavior",
+    "primaryKeyword": "website enquiry form failure states",
+    "supportingTerms": [
+      "In this guide",
+      "What should visitors see at each stage?",
+      "How do you help someone correct the form?"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/insights/portfolio-search-readiness/": {
+    "primaryIntent": "Inspect what a portfolio crawl can and cannot establish",
+    "primaryKeyword": "portfolio technical SEO checklist",
+    "supportingTerms": [
+      "In this guide",
+      "What did the homepage actually serve?",
+      "What can public crawl checks prove?"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/insights/hamid-intro-motion/": {
+    "primaryIntent": "Inspect the actual portfolio intro and its access rules",
+    "primaryKeyword": "portfolio intro animation accessibility",
+    "supportingTerms": [
+      "In this guide",
+      "Render the page before deciding whether to animate",
+      "Hold the name long enough to read it"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/insights/whatsapp-enquiry-path/": {
+    "primaryIntent": "Design a clear route from website to WhatsApp enquiry",
+    "primaryKeyword": "website WhatsApp enquiry flow",
+    "supportingTerms": [
+      "In this guide",
+      "Choose the moment the visitor is ready",
+      "Give the button a specific job"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/insights/measure-whatsapp-enquiries/": {
+    "primaryIntent": "Separate WhatsApp clicks from accepted enquiries",
+    "primaryKeyword": "measure WhatsApp website enquiries",
+    "supportingTerms": [
+      "In this guide",
+      "Give each stage an observable definition",
+      "Send one event for an intentional click"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/insights/mobile-website-launch-checklist/": {
+    "primaryIntent": "Check a website on small screens before launch",
+    "primaryKeyword": "mobile website launch checklist",
+    "supportingTerms": [
+      "In this guide",
+      "Start where a prospect lands",
+      "Check the first screen and a long scroll"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/insights/first-workflow-to-automate/": {
+    "primaryIntent": "Choose a small predictable first automation",
+    "primaryKeyword": "first business workflow to automate",
+    "supportingTerms": [
+      "In this guide",
+      "Inspect actual instances of the work",
+      "Shortlist tasks by friction and certainty"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/insights/portfolio-demo-evidence/": {
+    "primaryIntent": "Evaluate interface proof without treating demos as client outcomes",
+    "primaryKeyword": "portfolio demo evidence checklist",
+    "supportingTerms": [
+      "In this guide",
+      "Match each claim to the evidence it needs",
+      "Inspect one decision behind the design"
+    ],
+    "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
+    "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
+  },
+  "/labs/automation-architect/studio/": {
+    "primaryIntent": "Use a private-by-default local planning workspace",
+    "primaryKeyword": "not targeted for search",
+    "supportingTerms": [],
+    "contentCompleteness": "Local-only application utility; deliberate noindex",
+    "recommendation": "Keep outside sitemap; add authentication before ever storing private server data"
+  }
+}

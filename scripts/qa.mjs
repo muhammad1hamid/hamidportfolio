@@ -282,11 +282,11 @@ await check(
     await links.first().focus();
     await page.keyboard.press("Enter");
     await page.waitForURL("**/services/#web-experiences");
-    const groups = page.locator(".service-group");
+    const groups = page.locator("[data-service-grid] [data-category]");
     await groups.first().waitFor({ state: "visible" });
     assert.equal(await groups.count(), 4);
     const destinations = await groups
-      .locator(".service-group-links a")
+      .locator('a[data-services-action="detail"]')
       .evaluateAll((items) => items.map((item) => item.getAttribute("href")));
     assert.deepEqual(
       destinations.sort(),
@@ -352,7 +352,10 @@ await check(
 );
 await check("Verified contact links and contact page CTA", async () => {
   assert.equal(
-    await page.locator(".contact-actions .button").getAttribute("href"),
+    await page
+      .locator("#contact [data-project-conversion]")
+      .getByRole("link", { name: "Discuss your project", exact: true })
+      .getAttribute("href"),
     "/contact/?source=home",
   );
   for (const [label, url] of [
@@ -360,10 +363,10 @@ await check("Verified contact links and contact page CTA", async () => {
     ["LinkedIn", "https://www.linkedin.com/in/muhammad-hamid-2072b6401/"],
     ["Instagram", "https://www.instagram.com/m.hamid_2006/?hl=en"],
   ]) {
-    for (const scope of [".contact-links", ".footer-bottom"]) {
+    for (const scope of ["#contact", ".footer-bottom"]) {
       const link = page
         .locator(scope)
-        .getByRole("link", { name: new RegExp(label) });
+        .getByRole("link", { name: new RegExp("^" + label) });
       assert.equal(await link.getAttribute("href"), url);
       assert.equal(await link.getAttribute("target"), "_blank");
       assert.match(await link.getAttribute("rel"), /noopener/);
@@ -634,7 +637,7 @@ await check("Mobile menu opens, navigates and restores focus", async () => {
   assert.ok(!(await page.locator("#mobile-menu").isVisible()));
   await page.waitForURL("**/about/", { timeout: 10000 });
   assert.equal(
-    await page.locator("main h1").innerText(),
+    (await page.locator("main h1").innerText()).replace(/\s+/g, " ").trim(),
     "The person behind the work.",
   );
 });

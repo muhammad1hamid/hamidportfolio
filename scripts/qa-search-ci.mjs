@@ -38,7 +38,10 @@ try {
   }
   if (!ready) throw new Error("QA production server did not become ready");
   for (const script of [
+    "scripts/qa-search-policy.mjs",
     "scripts/qa-seo.mjs",
+    "scripts/seo-audit.mjs",
+    "scripts/qa-search-ux.mjs",
     "scripts/qa-answer-readiness.mjs",
     "scripts/qa-growth-overview.mjs",
     "scripts/qa-about-overview.mjs",

@@ -77,11 +77,10 @@ export const pageMeta = (
 
 export const publicRoutes: {
   path: string;
-  priority: number;
   modified?: string;
 }[] = [
-  { path: "/", priority: 1 },
-  ...experiencePages.map((page) => ({ path: page.path, priority: 0.7 })),
+  { path: "/" },
+  ...experiencePages.map((page) => ({ path: page.path })),
   ...[
     "services",
     "for-agencies",
@@ -92,24 +91,20 @@ export const publicRoutes: {
     "case-studies",
     "blog",
     "insights",
-  ].map((slug) => ({ path: `/${slug}/`, priority: 0.7 })),
+  ].map((slug) => ({ path: `/${slug}/` })),
   ...servicePages.map((service) => ({
     path: `/${service.slug}/`,
-    priority: 0.8,
   })),
   ...storyProjects.map((project) => ({
     path: project.detailUrl,
-    priority: 0.6,
     modified: projectDetails[project.id]?.reviewedAt,
   })),
   ...articles.map((article) => ({
     path: `/blog/${article.slug}/`,
-    priority: 0.6,
     modified: article.modified || article.date,
   })),
   ...insights.map((insight) => ({
     path: insightPath(insight.slug),
-    priority: 0.6,
     modified: insight.modified || insight.date,
   })),
 ];
@@ -124,18 +119,13 @@ export const entityGraph = {
       alternateName: site.name,
       url: absolute("/about/"),
       image: absolute(representativePortrait.image),
-      jobTitle: "Independent Developer & Digital Growth Builder",
+      jobTitle: site.role,
       description: site.description,
       homeLocation: { "@type": "Country", name: "Pakistan" },
       sameAs: [site.linkedin, site.instagram],
-      knowsAbout: [
-        "Web development",
-        "Search engine optimization",
-        "AI search visibility",
-        "AI automation",
-        "Chatbot development",
-      ],
+      knowsAbout: site.expertise,
       worksFor: { "@id": absolute("/#organization") },
+      affiliation: { "@id": `${site.agency.url}#organization` },
     },
     {
       "@type": "Organization",

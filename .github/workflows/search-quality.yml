@@ -30,4 +30,5 @@ jobs:
             qa-output/seo*
             qa-output/answer-readiness/
             qa-output/growth-2/
+            qa-output/about-2/
           retention-days: 14

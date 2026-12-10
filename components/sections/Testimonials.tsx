@@ -174,7 +174,7 @@ export function Testimonials() {
                 key={testimonial.id}
                 aria-pressed={active === index}
                 aria-controls="testimonial-current"
-                aria-label={`Show ${testimonial.name} video testimonial`}
+                aria-label={`${testimonial.name} ${testimonial.company} — show video testimonial`}
                 onClick={() => setActive(index)}
               >
                 <span className="testimonial-initials" aria-hidden="true">

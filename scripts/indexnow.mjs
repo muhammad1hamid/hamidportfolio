@@ -1,10 +1,11 @@
 import { readFile, writeFile } from "node:fs/promises";
-import { createHash } from "node:crypto";
 import path from "node:path";
 import nextEnv from "@next/env";
+import { isSearchPrivate } from "../data/search-policy.mjs";
+import { contentDigest, searchFingerprint } from "./search-fingerprint.mjs";
 nextEnv.loadEnvConfig(process.cwd());
 const submit = process.argv.includes("--submit");
-if (process.env.SEO_NOINDEX === "true")
+if (isSearchPrivate())
   throw new Error("IndexNow is disabled for a noindex/staging build.");
 const sitemap = await readFile("out/sitemap.xml", "utf8");
 const urls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(
@@ -22,12 +23,12 @@ const stateFile = ".indexnow-state.json";
 let previous = {};
 try {
   const saved = JSON.parse(await readFile(stateFile, "utf8"));
-  if (saved.origin === origin) previous = saved.pages;
+  if (saved.origin === origin && saved.version === 2) previous = saved.pages;
 } catch {
   /* First submission includes all pages. */
 }
-const sha = (value) => createHash("sha256").update(value).digest("hex");
 const pages = {};
+const deployedBytes = {};
 for (const url of urls) {
   const pathname = new URL(url).pathname;
   const filename = path.resolve("out", `.${pathname}`, "index.html");
@@ -36,7 +37,8 @@ for (const url of urls) {
   const html = await readFile(filename);
   if (/name="robots"[^>]*content="[^"]*noindex/.test(html.toString()))
     throw new Error(`Noindex page in sitemap: ${url}`);
-  pages[url] = sha(html);
+  pages[url] = searchFingerprint(html.toString());
+  deployedBytes[url] = contentDigest(html);
 }
 const changed = urls.filter((url) => pages[url] !== previous[url]);
 const deleted = Object.keys(previous).filter((url) => !pages[url]);
@@ -71,7 +73,8 @@ for (const url of changed) {
   });
   if (
     !response.ok ||
-    sha(Buffer.from(await response.arrayBuffer())) !== pages[url]
+    contentDigest(Buffer.from(await response.arrayBuffer())) !==
+      deployedBytes[url]
   )
     throw new Error(
       `Live page differs from this export: ${url}. Deploy this build before submitting.`,
@@ -108,7 +111,7 @@ for (let start = 0; start < notifications.length; start += 10000) {
 await writeFile(
   stateFile,
   JSON.stringify(
-    { origin, pages, submittedAt: new Date().toISOString() },
+    { version: 2, origin, pages, submittedAt: new Date().toISOString() },
     null,
     2,
   ),

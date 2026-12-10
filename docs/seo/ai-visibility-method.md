@@ -1,0 +1,11 @@
+# Repeatable AI visibility observations
+
+The [tracker](ai-visibility-tracker.csv) contains 40 planned queries: eight branded and 32 non-branded across web development, search, automation and agency decisions. There are **no completed AI-result observations** in this new tracker. Empty result fields mean unknown, not absence. Existing historical discovery logs remain separate and unchanged.
+
+For each available platform—Google AI Overviews, Google AI Mode, ChatGPT Search, Microsoft Copilot, Perplexity and web-grounded Gemini—duplicate the relevant planned rows and record actual date, exact product/model/search mode, country/region, locale, sign-in state, and whether a fresh conversation was used. Keep the exact query and configuration consistent on later rounds. Use normal permitted interfaces; no prohibited automated scraping. If a search mode/report is unavailable, record unavailable rather than inventing a response.
+
+Save permitted response evidence in private storage with a non-sensitive reference in Notes. Mark website/Person/agency mentions separately. A citation needs the exact cited destination; verify that URL and whether the attribution accurately describes Hamid's role and the demo/agency boundary. Record competing sources without treating their appearance as a universal rank. Do not infer a paid client, local office, clinical service or real outcome from a concept website.
+
+Measure branded identity accuracy and non-branded commercial usefulness separately. For a fixed set of actually completed tests, report the number of mentions and citations over that explicit denominator, mode and date; do not mix failed/unavailable tests into an invented absence rate. An answer varies by time, location and conversation. No single response establishes an AI ranking.
+
+After an authorized release, gather an initial sample and repeat at approximately 30/60/90 days under comparable conditions. This is an owner workflow, not a scheduled automation. Compare native GSC/Bing reporting where offered, recognized referral signals and privately reviewed qualified leads. Referrers can be missing; citations can produce no click; mentions can have no citation. Keep all three evidence types distinct. See [the analytics plan](analytics-measurement-plan.md) and [platform policy](crawler-and-platform-policy.md).

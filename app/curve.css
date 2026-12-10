@@ -234,9 +234,6 @@ html[data-curve-nav="hidden"] .curve-tools {
 .curve-gallery[hidden] {
   display: none;
 }
-.curve-gallery:not(:has(.curve-gallery-control)) .archive-heading {
-  padding-top: 140px;
-}
 .curve-story[data-closing="true"] .curve-story-track {
   pointer-events: none;
 }

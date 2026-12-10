@@ -101,7 +101,7 @@ await check(
     );
     await page
       .getByRole("button", {
-        name: "Show Abdullah Abbasii video testimonial",
+        name: "Abdullah Abbasii Nexus Growth — show video testimonial",
         exact: true,
       })
       .click();
@@ -137,15 +137,15 @@ await check("Testimonial controls and labels are accessible", async () => {
     "https://drive.google.com/file/d/1X04fjJPFVjgm4caTk6GWmub0B0lAlx9m/view",
   );
 });
-for (const [name, width] of [
-  ["Abdullah Abbasii", 1440],
-  ["Usman", 390],
+for (const [name, company, width] of [
+  ["Abdullah Abbasii", "Nexus Growth", 1440],
+  ["Usman", "Prestige Media", 390],
 ]) {
   await check(`${name}'s embedded video plays at ${width}px`, async () => {
     await page.setViewportSize({ width, height: 1000 });
     await page
       .getByRole("button", {
-        name: `Show ${name} video testimonial`,
+        name: `${name} ${company} — show video testimonial`,
         exact: true,
       })
       .click();
@@ -200,7 +200,7 @@ for (const [name, width] of [
 await page.setViewportSize({ width: 390, height: 844 });
 await page
   .getByRole("button", {
-    name: "Show Abdullah Abbasii video testimonial",
+    name: "Abdullah Abbasii Nexus Growth — show video testimonial",
     exact: true,
   })
   .click();

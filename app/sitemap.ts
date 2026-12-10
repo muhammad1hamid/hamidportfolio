@@ -7,7 +7,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ? []
     : publicRoutes.map((route) => ({
         url: absolute(route.path),
-        priority: route.priority,
         ...("modified" in route ? { lastModified: route.modified } : {}),
       }));
 }

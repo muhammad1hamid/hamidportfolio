@@ -4,6 +4,7 @@ import { promisify } from "node:util";
 import { brotliCompress, gzip, constants } from "node:zlib";
 import nextEnv from "@next/env";
 import { createVideoSitemap } from "./video-sitemap.mjs";
+import { isSearchPrivate } from "../data/search-policy.mjs";
 nextEnv.loadEnvConfig(process.cwd());
 const sitemap = await readFile("out/sitemap.xml", "utf8");
 const urls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(
@@ -12,15 +13,15 @@ const urls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(
 const origin = new URL(
   process.env.NEXT_PUBLIC_SITE_URL || "https://itshamid.com",
 ).origin;
-await createVideoSitemap(origin);
+const noindex = isSearchPrivate();
+if (!noindex) await createVideoSitemap(origin);
 const key = process.env.INDEXNOW_KEY || "";
 if (key) {
   if (!/^[a-zA-Z0-9-]{8,128}$/.test(key))
     throw new Error(
       "INDEXNOW_KEY must be an 8–128 character public ownership key.",
     );
-  if (process.env.SEO_NOINDEX !== "true")
-    await writeFile(path.join("out", `${key}.txt`), key);
+  if (!noindex) await writeFile(path.join("out", `${key}.txt`), key);
 }
 // Static hosts must honor these redirects or apply equivalent rules.
 const redirects = [
@@ -41,7 +42,7 @@ const redirects = [
 await writeFile("out/_redirects", redirects.join("\n") + "\n");
 await writeFile(
   "out/_headers",
-  `/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n${process.env.SEO_NOINDEX === "true" ? "  X-Robots-Tag: noindex, nofollow\n" : ""}/labs/automation-architect/studio/*\n  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet\n  Cache-Control: no-store\n/_next/static/*\n  Cache-Control: public, max-age=31536000, immutable\n/images/*\n  Cache-Control: public, max-age=86400, must-revalidate\n/images/social/*\n  Cache-Control: public, max-age=31536000, immutable\n`,
+  `/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n${noindex ? "  X-Robots-Tag: noindex, nofollow\n" : ""}/labs/automation-architect/studio/*\n  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet\n  Cache-Control: no-store\n/_next/static/*\n  Cache-Control: public, max-age=31536000, immutable\n/images/*\n  Cache-Control: public, max-age=86400, must-revalidate\n/images/social/*\n  Cache-Control: public, max-age=31536000, immutable\n`,
 );
 const br = promisify(brotliCompress),
   gz = promisify(gzip);

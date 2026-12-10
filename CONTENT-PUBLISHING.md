@@ -59,6 +59,8 @@ Phase 6 adds `data/service-guidance.json` for the web/AI commissioning compariso
 
 ## Verified case-study template
 
+The December 10 search-engineering review adds [the current intent map](docs/seo/keyword-intent-map.md), [the evidence-gated editorial roadmap](docs/seo/editorial-roadmap.md) and [the implementation report](docs/seo/implementation-report.md). Run `npm run seo:audit` against a local production server (or set `QA_BASE_URL`) for the read-only route/metadata/link inventory. Do not mistake an audit pass for indexing, rankings or AI citations. New drafts in this programme require evidence review and editorial approval before publication. Deployment is a separate authorized step.
+
 This template is for future editorial use, not an unfinished public page. Omit sections whose facts are unavailable.
 
 1. **Project identity:** approved name, live URL, permission to publish, date if verified.

@@ -228,7 +228,7 @@ try {
   );
   assert.match(await card.innerText(), /Self-directed demo/);
   await card
-    .getByRole("button", { name: "View RealNet Property screenshots" })
+    .getByRole("button", { name: "View screens: RealNet Property" })
     .click();
   await page.getByRole("dialog").waitFor();
   assert.match(await page.getByRole("dialog").innerText(), /RealNet Property/);
@@ -370,16 +370,14 @@ try {
       const chapters = gallery.locator(".curve-story-track > section");
       assert.equal(await chapters.count(), 8);
       for (let index = 0; index < (await chapters.count()); index++) {
-        await gallery
-          .locator(".curve-story-track")
-          .evaluate(
-            (el, index) =>
-              el.scrollTo({
-                left: index * el.clientWidth,
-                behavior: "instant",
-              }),
-            index,
-          );
+        await gallery.locator(".curve-story-track").evaluate(
+          (el, index) =>
+            el.scrollTo({
+              left: index * el.clientWidth,
+              behavior: "instant",
+            }),
+          index,
+        );
         const overflow = await chapters
           .nth(index)
           .evaluate((el) => el.scrollWidth > el.clientWidth + 1);

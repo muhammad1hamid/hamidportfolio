@@ -143,6 +143,11 @@ try {
         assert.equal(person?.name, "Muhammad Hamid");
         assert.equal(webpage.mainEntity?.["@id"], person["@id"]);
         assert.ok(person.sameAs?.length, "Person profile links");
+        const agency = nodes.find(
+          (node) => node["@id"] === "https://elevatexlab.org/#organization",
+        );
+        assert.equal(person.affiliation?.["@id"], agency?.["@id"]);
+        assert.equal(agency?.founder?.["@id"], person["@id"]);
         const practice = nodes.find(
           (node) => node["@id"] === `${origin}/#organization`,
         );
@@ -281,7 +286,7 @@ try {
   )) {
     await interactive.goto(base + pathname, { waitUntil: "networkidle" });
     const results = await new AxeBuilder({ page: interactive })
-      .withTags(["wcag2a", "wcag2aa", "wcag21aa"])
+      .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"])
       .analyze();
     if (results.violations.length)
       failures.push(
