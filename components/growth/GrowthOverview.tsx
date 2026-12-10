@@ -576,7 +576,7 @@ export function GrowthOverview({ service }: { service: GrowthService }) {
       <GrowthEvidence />
       <GrowthBusinessTypes service={service} />
       <GrowthLocalVisibility />
-      <div className={`${styles.container} ${styles.faq}`}>
+      <div className={styles.faq}>
         <EditorialFAQ
           context="growth"
           titleId="growth-faq-title"

@@ -36,6 +36,7 @@ function GrowthWorkstreamDetails({ item }: { item: GrowthWorkstream }) {
     >
       <summary
         className={styles.workstreamAction}
+        aria-label={`${open ? "Close" : "Explore"} scope for ${item.title}`}
         aria-controls={`${item.id}-scope`}
         aria-expanded={open}
         onClick={() => {
@@ -45,13 +46,21 @@ function GrowthWorkstreamDetails({ item }: { item: GrowthWorkstream }) {
             });
         }}
       >
-        <span>
-          {open ? "Close scope" : "Explore scope"}
-          <span className="sr-only"> for {item.title}</span>
+        <GrowthArtwork
+          name={item.artwork}
+          alt={item.alt}
+          className={styles.poster}
+          sizes="(min-width: 1440px) 630px, (min-width: 900px) 44vw, 92vw"
+        />
+        <span className={styles.workstreamArrow} aria-hidden="true">
+          <Arrow diagonal />
         </span>
-        <Arrow diagonal />
       </summary>
       <div id={`${item.id}-scope`} className={styles.workstreamScope}>
+        <div className={styles.workstreamCopy}>
+          <h3 id={`${item.id}-title`}>{item.title}</h3>
+          <p>{item.description}</p>
+        </div>
         <h4>What may be reviewed</h4>
         <ul>
           {item.scope.map((line) => (
@@ -91,7 +100,10 @@ export function GrowthWorkstreams() {
         return;
       }
       const item = growthWorkstreams.find(
-        (item) => id === `${item.id}-details` || id === `${item.id}-scope`,
+        (item) =>
+          id === item.id ||
+          id === `${item.id}-details` ||
+          id === `${item.id}-scope`,
       );
       if (!item) return;
       const details = ref.current?.querySelector<HTMLDetailsElement>(
@@ -114,22 +126,6 @@ export function GrowthWorkstreams() {
           aria-labelledby={`${item.id}-title`}
           data-reveal
         >
-          <div className={styles.workstreamFace}>
-            <GrowthArtwork
-              name={item.artwork}
-              alt={item.alt}
-              className={styles.poster}
-              sizes={
-                "layout" in item
-                  ? "(min-width: 1440px) 740px, (min-width: 1000px) 52vw, 92vw"
-                  : "(min-width: 1440px) 630px, (min-width: 1000px) 44vw, 92vw"
-              }
-            />
-            <div className={styles.workstreamCopy}>
-              <h3 id={`${item.id}-title`}>{item.title}</h3>
-              <p>{item.description}</p>
-            </div>
-          </div>
           <GrowthWorkstreamDetails item={item} />
         </article>
       ))}

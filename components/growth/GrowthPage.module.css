@@ -9,19 +9,19 @@
   width: min(var(--content-width), calc(100% - var(--page-gutter) * 2));
   margin-inline: auto;
 }
-.page h2 {
+.page h2:where(:not(.faq h2)) {
   margin: 0;
   font-size: clamp(34px, 3.3vw, 48px);
   font-weight: 500;
   letter-spacing: -0.047em;
   line-height: 1.1;
 }
-.page h2 em {
+.page h2:where(:not(.faq h2)) em {
   color: var(--growth-orange);
   font-size: 1.12em;
   letter-spacing: -0.03em;
 }
-.page p {
+.page p:where(:not(.faq p)) {
   color: var(--growth-secondary);
   line-height: 1.7;
 }
@@ -218,9 +218,10 @@
   margin-bottom: 29px;
 }
 .workstreamGrid {
+  --workstream-gap: 24px;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 22px;
+  gap: var(--workstream-gap);
   align-items: start;
 }
 .workstream {
@@ -236,15 +237,18 @@
   display: block;
   width: 100%;
   overflow: hidden;
+  mask-image:
+    linear-gradient(to right, transparent, #000 3%, #000 97%, transparent),
+    linear-gradient(to bottom, transparent, #000 3%, #000 92%, transparent);
+  mask-composite: intersect;
 }
 .poster img {
+  display: block;
   width: 100%;
   height: auto;
-  transition: transform 0.6s var(--ease);
 }
 .workstreamCopy {
-  padding: 24px 28px 10px;
-  min-height: 159px;
+  margin-bottom: 24px;
 }
 .workstreamCopy h3 {
   font-size: 28px;
@@ -254,47 +258,57 @@
 }
 .workstreamCopy p {
   margin-top: 12px;
-  font-size: 15px;
+  font-size: 16px;
   max-width: 58ch;
 }
 .workstreamAction {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 18px;
-  min-height: 48px;
-  width: calc(100% - 56px);
-  margin: 4px 28px 20px;
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
   list-style: none;
-  font-size: 13px;
-  font-weight: 650;
   color: var(--text);
   cursor: pointer;
+}
+.page .workstreamAction:focus-visible {
+  outline: 2px solid var(--workstream-accent);
+  outline-offset: -4px;
+  border-radius: 22px;
 }
 .workstreamAction::-webkit-details-marker {
   display: none;
 }
-.workstreamAction > svg {
+.workstreamArrow {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  display: grid;
+  place-items: center;
   border: 1px solid var(--workstream-accent);
   color: var(--workstream-accent);
   border-radius: 50%;
-  width: 44px;
-  height: 44px;
-  padding: 11px;
+  width: 48px;
+  height: 48px;
+  background: #151718;
   transition:
     transform 0.25s var(--ease),
     background 0.25s var(--ease);
 }
+.workstreamArrow svg {
+  width: 22px;
+  height: 22px;
+  transition: transform 0.25s var(--ease);
+}
 .workstream:has(details[open]) {
   border-color: var(--workstream-accent);
 }
-.workstreamDetails[open] .workstreamAction > svg {
+.workstreamDetails[open] .workstreamArrow svg {
   transform: rotate(-90deg);
 }
 .workstreamScope {
   border-top: 1px solid var(--growth-line);
-  padding: 23px 28px 24px;
-  font-size: 14px;
+  padding: 24px 28px;
+  font-size: 16px;
   line-height: 1.65;
 }
 .workstreamScope h4 {
@@ -328,38 +342,8 @@
 }
 .wide {
   grid-column: 1 / -1;
-}
-.wide .workstreamFace {
-  display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
-  align-items: center;
-}
-.wide .poster {
-  order: 2;
-}
-.wide .workstreamCopy {
-  min-height: 0;
-  padding-top: 24px;
-}
-.wide .workstreamCopy h3 {
-  max-width: 420px;
-  font-size: 32px;
-}
-.wide .workstreamScope {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  column-gap: 55px;
-}
-.wide .workstreamScope h4,
-.wide .workstreamScope ul {
-  grid-column: 1;
-}
-.wide .workstreamScope dl {
-  grid-column: 2;
-  grid-row: 1 / 4;
-}
-.wide .workstreamScope .textLink {
-  grid-column: 1;
+  width: calc((100% - var(--workstream-gap)) / 2);
+  justify-self: center;
 }
 .journey {
   padding-top: 53px;
@@ -866,40 +850,10 @@
   gap: 4px 24px;
 }
 .faq {
-  margin-top: 14px;
+  margin-top: 16px;
 }
 .faq :global([data-editorial-faq="growth"]) {
   margin-top: 0;
-}
-.faq :global([data-editorial-faq="growth"]) > div:nth-child(2) {
-  width: 90%;
-  min-height: 0;
-  padding-block: 62px;
-}
-.faq h2 {
-  font-size: clamp(40px, 4.4vw, 60px);
-  line-height: 1;
-  font-weight: 750;
-  letter-spacing: -0.045em;
-}
-.faq h2 em {
-  font-size: 1.2em;
-  color: #ff741f;
-}
-.faq :global([data-faq-item]) button {
-  min-height: 82px;
-  padding-block: 20px;
-  --faq-badge: 42px;
-  --faq-gap: 16px;
-}
-.faq :global([data-faq-item]) button > span:nth-child(3) {
-  font-size: 21px;
-  line-height: 1.35;
-  letter-spacing: -0.03em;
-}
-.faq :global([data-faq-item]) p {
-  color: #1b1c1d;
-  font-size: 16px;
 }
 .resources {
   display: grid;
@@ -996,12 +950,14 @@
   .workstream:hover {
     border-color: var(--workstream-accent);
   }
-  .workstreamFace:hover .poster img {
-    transform: scale(1.02);
-  }
-  .workstreamAction:hover > svg {
-    transform: translate(2px, -2px);
+  .workstreamAction:hover .workstreamArrow {
     background: #252727;
+  }
+  .workstreamAction:hover .workstreamArrow svg {
+    transform: translate(2px, -2px);
+  }
+  .workstreamDetails[open] .workstreamAction:hover .workstreamArrow svg {
+    transform: rotate(-90deg);
   }
   .diagnosticChoices label:hover {
     border-color: var(--growth-orange);
@@ -1065,22 +1021,14 @@
   .sectionIntro {
     gap: 38px;
   }
-  .page h2 {
+  .page h2:where(:not(.faq h2)) {
     font-size: 36px;
   }
   .workstreamGrid {
-    gap: 18px;
-  }
-  .workstreamCopy {
-    padding: 21px 23px 8px;
-    min-height: 188px;
+    --workstream-gap: 20px;
   }
   .workstreamCopy h3 {
     font-size: 25px;
-  }
-  .workstreamAction {
-    width: calc(100% - 46px);
-    margin-inline: 23px;
   }
   .journey {
     grid-template-columns: 1fr;
@@ -1108,19 +1056,6 @@
   .evidence {
     gap: 30px 38px;
   }
-  .faq h2 {
-    font-size: 46px;
-  }
-  .faq :global([data-faq-item]) button {
-    --faq-badge: 36px;
-    --faq-gap: 12px;
-  }
-  .faq :global([data-faq-item]) button > span:nth-child(3) {
-    font-size: 18px;
-  }
-  .faq :global([data-faq-item]) p {
-    font-size: 15px;
-  }
   .resources {
     gap: 38px;
   }
@@ -1138,31 +1073,8 @@
   .workstreamGrid {
     grid-template-columns: 1fr;
   }
-  .workstreamCopy {
-    min-height: 0;
-    padding: 23px 26px 8px;
-  }
-  .wide .workstreamFace {
-    grid-template-columns: 1fr;
-  }
-  .wide .poster {
-    order: 0;
-  }
-  .wide .workstreamCopy {
-    padding-top: 23px;
-  }
-  .wide .workstreamCopy h3 {
-    font-size: 28px;
-  }
-  .wide .workstreamScope {
-    display: block;
-  }
-  .wide .workstreamScope dl {
-    margin-top: 20px;
-  }
-  .workstreamAction {
-    width: calc(100% - 52px);
-    margin-inline: 26px;
+  .wide {
+    width: 100%;
   }
   .workstreamCopy h3 {
     font-size: 28px;
@@ -1213,7 +1125,7 @@
   .heroArtwork img {
     width: 100%;
   }
-  .page h2 {
+  .page h2:where(:not(.faq h2)) {
     font-size: 34px;
   }
   .eyebrow {
@@ -1257,22 +1169,20 @@
     border-radius: 21px;
   }
   .workstreamCopy {
-    padding: 20px 21px 8px;
+    margin-bottom: 20px;
   }
-  .workstreamCopy h3,
-  .wide .workstreamCopy h3 {
+  .workstreamCopy h3 {
     font-size: 26px;
   }
   .workstreamCopy p {
-    margin-top: 10px;
-    font-size: 15px;
+    margin-top: 12px;
   }
-  .workstreamAction {
-    width: calc(100% - 42px);
-    margin: 3px 21px 17px;
+  .workstreamArrow {
+    right: 12px;
+    bottom: 12px;
   }
   .workstreamScope {
-    padding: 20px 21px;
+    padding: 24px 20px;
   }
   .journey {
     padding-top: 33px;
@@ -1438,26 +1348,7 @@
     gap: 1px 22px;
   }
   .faq {
-    width: 100%;
-    margin-top: 13px;
-  }
-  .faq :global([data-editorial-faq="growth"]) > div:nth-child(2) {
-    padding-block: 0 29px;
-    width: 90%;
-  }
-  .faq h2 {
-    font-size: clamp(43px, 11.7vw, 68px);
-  }
-  .faq :global([data-faq-item]) button {
-    grid-template-columns: 36px minmax(0, 1fr) 24px;
-    min-height: 82px;
-    padding-block: 20px;
-  }
-  .faq :global([data-faq-item]) button > span:nth-child(3) {
-    font-size: 17px;
-  }
-  .faq :global([data-faq-item]) p {
-    font-size: 15px;
+    margin-top: 16px;
   }
   .resources {
     grid-template-columns: 1fr;
@@ -1505,25 +1396,14 @@
     width: calc(100% + 32px);
     margin-left: -16px;
   }
-  .page h2 {
+  .page h2:where(:not(.faq h2)) {
     font-size: 31px;
   }
-  .workstreamCopy h3,
-  .wide .workstreamCopy h3 {
+  .workstreamCopy h3 {
     font-size: 24px;
-  }
-  .workstreamCopy {
-    padding-inline: 18px;
   }
   .workstreamScope {
     padding-inline: 18px;
-  }
-  .workstreamAction {
-    width: calc(100% - 36px);
-    margin-inline: 18px;
-  }
-  .faq h2 {
-    font-size: 43px;
   }
   .proofProjects img {
     width: 80px;
@@ -1537,8 +1417,5 @@
     animation: none !important;
     transition: none !important;
     scroll-behavior: auto;
-  }
-  .workstreamFace:hover .poster img {
-    transform: none;
   }
 }

@@ -16,7 +16,8 @@
   color-scheme: light;
 }
 
-.section[data-editorial-faq="home"] {
+.section[data-editorial-faq="home"],
+.section[data-editorial-faq="growth"] {
   --faq-surface: var(--contact-surface);
   /* Keep small active numerals readable on the matched surface. */
   --faq-active: #ae3608;
@@ -306,30 +307,39 @@
 }
 
 @media (min-width: 1001px) {
-  .section[data-editorial-faq="home"] .inner {
+  .section:is([data-editorial-faq="home"], [data-editorial-faq="growth"])
+    .inner {
     min-height: 0;
     padding-block: clamp(48px, 4.5vw, 68px) 56px;
   }
 
-  .section[data-editorial-faq="home"] .heading {
+  .section:is([data-editorial-faq="home"], [data-editorial-faq="growth"])
+    .heading {
     margin-top: 32px;
   }
 
-  .section[data-editorial-faq="home"] .intro .subtitle {
+  .section:is([data-editorial-faq="home"], [data-editorial-faq="growth"])
+    .intro
+    .subtitle {
     margin-top: 26px;
   }
 
-  .section[data-editorial-faq="home"] .trigger {
+  .section:is([data-editorial-faq="home"], [data-editorial-faq="growth"])
+    .trigger {
     min-height: 90px;
     padding-block: 21px;
   }
 
-  .section[data-editorial-faq="home"] .item:first-child .trigger {
+  .section:is([data-editorial-faq="home"], [data-editorial-faq="growth"])
+    .item:first-child
+    .trigger {
     min-height: 72px;
     padding-block: 8px 17px;
   }
 
-  .section[data-editorial-faq="home"] .panel .answer {
+  .section:is([data-editorial-faq="home"], [data-editorial-faq="growth"])
+    .panel
+    .answer {
     padding-bottom: 23px;
   }
 }

@@ -209,13 +209,15 @@
   width: 55%;
   height: 100%;
   pointer-events: none;
-  mask-image: linear-gradient(to right, transparent, #000 21%);
 }
 .cardArtwork img {
   width: 100%;
   height: auto;
   object-fit: contain;
-  mask-image: linear-gradient(to bottom, transparent, #000 18%);
+  mask-image:
+    linear-gradient(to right, transparent, #000 20%, #000 96%, transparent),
+    linear-gradient(to bottom, transparent, #000 18%, #000 88%, transparent);
+  mask-composite: intersect;
   transform-origin: 72% 76%;
   transition: transform 0.65s var(--ease);
 }
@@ -887,10 +889,6 @@
     width: 70%;
     max-width: 280px;
     height: 51%;
-    mask-image:
-      linear-gradient(to right, transparent, #000 16%),
-      linear-gradient(to bottom, transparent, #000 20%);
-    mask-composite: intersect;
   }
   .cardArtwork img {
     max-height: 100%;

@@ -235,6 +235,16 @@ try {
         );
         assert.ok(
           await details
+            .getByRole("heading", { name: item.title, exact: true })
+            .isVisible(),
+        );
+        assert.ok(
+          await details
+            .getByText(item.description, { exact: true })
+            .isVisible(),
+        );
+        assert.ok(
+          await details
             .getByRole("link", { name: "Discuss this workstream" })
             .isVisible(),
         );
@@ -364,7 +374,7 @@ try {
     },
   );
   await check(
-    "Ten viewport widths, 2+2+1 desktop layout, uncut posters and minimum tap targets",
+    "Ten viewport widths, compact poster-only cards, centered fifth poster and minimum tap targets",
     async () => {
       await visit(page);
       for (const width of [
@@ -388,14 +398,16 @@ try {
             width: innerWidth,
             scrollWidth: document.documentElement.scrollWidth,
             hero: rect(document.querySelector(".growth-hero")),
+            faq: rect(document.querySelector('[data-editorial-faq="growth"]')),
             cards: [
               ...document.querySelectorAll("[data-growth-grid] article"),
             ].map((card) => ({
               id: card.id,
               ...rect(card),
               image: rect(card.querySelector("img")),
-              title: rect(card.querySelector("h3")),
               action: rect(card.querySelector("summary")),
+              arrow: rect(card.querySelector("summary > span")),
+              closedCopyVisible: card.querySelector("h3").checkVisibility(),
             })),
             controlSizes: [
               ...document.querySelectorAll(
@@ -406,6 +418,16 @@ try {
         });
         report.layouts.push(layout);
         assert.ok(layout.scrollWidth <= width + 1, `overflow ${width}`);
+        assert.equal(
+          layout.faq.x,
+          0,
+          `FAQ must reach the left viewport edge at ${width}`,
+        );
+        assert.equal(
+          layout.faq.width,
+          width,
+          `FAQ must span the viewport at ${width}`,
+        );
         for (const card of layout.cards) {
           const asset =
             art[workstreams.find((item) => item.id === card.id).artwork];
@@ -416,15 +438,37 @@ try {
             `${card.id} distorted ${width}`,
           );
           assert.ok(
-            card.title.right <= width + 1,
-            `${card.id} clipped title ${width}`,
+            Math.abs(card.height - card.image.height) <= 3,
+            `${card.id} must end at the poster edge when closed at ${width}`,
+          );
+          assert.equal(
+            card.closedCopyVisible,
+            false,
+            `${card.id} copy belongs in the disclosure`,
           );
           assert.ok(card.action.height >= 44 && card.action.width >= 44);
+          assert.ok(card.arrow.height >= 44 && card.arrow.width >= 44);
+          assert.ok(
+            card.arrow.right <= card.right && card.arrow.bottom <= card.bottom,
+          );
+          assert.ok(
+            card.right - card.arrow.right <= 18 &&
+              card.bottom - card.arrow.bottom <= 18,
+            `${card.id} arrow must sit in the bottom right corner`,
+          );
         }
         if (width >= 1024) {
           assert.equal(layout.cards[0].y, layout.cards[1].y);
           assert.equal(layout.cards[2].y, layout.cards[3].y);
-          assert.ok(layout.cards[4].width > layout.cards[0].width * 1.9);
+          assert.ok(
+            Math.abs(layout.cards[4].width - layout.cards[0].width) < 1,
+          );
+          assert.ok(
+            Math.abs(
+              layout.cards[4].x + layout.cards[4].width / 2 - width / 2,
+            ) < 1,
+            "Fifth poster is centered without stretching",
+          );
         } else
           for (let i = 1; i < 5; i++)
             assert.ok(layout.cards[i].y > layout.cards[i - 1].y);
@@ -446,6 +490,34 @@ try {
             quality: 88,
           });
         }
+      }
+      const home = await ctx.newPage();
+      try {
+        await home.goto(base + "/");
+        for (const width of [1440, 390]) {
+          await page.setViewportSize({ width, height: 900 });
+          await home.setViewportSize({ width, height: 900 });
+          const metrics = (section) => {
+            const heading = getComputedStyle(section.querySelector("h2"));
+            const inner = getComputedStyle(section.children[1]);
+            return {
+              background: getComputedStyle(section).backgroundColor,
+              headingSize: heading.fontSize,
+              headingLineHeight: heading.lineHeight,
+              innerPaddingTop: inner.paddingTop,
+              innerPaddingBottom: inner.paddingBottom,
+            };
+          };
+          assert.deepEqual(
+            await page
+              .locator('[data-editorial-faq="growth"]')
+              .evaluate(metrics),
+            await home.locator('[data-editorial-faq="home"]').evaluate(metrics),
+            `Growth FAQ must reuse the homepage surface, type and spacing at ${width}`,
+          );
+        }
+      } finally {
+        await home.close();
       }
     },
   );
