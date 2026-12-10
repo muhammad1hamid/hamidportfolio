@@ -226,7 +226,7 @@ export default function AgencyPage() {
             <div className="agency-founder">
               <ResponsiveImage
                 src="/images/hamid-hero.webp"
-                alt=""
+                alt="Muhammad Hamid, independent developer and agency development partner"
                 width={1000}
                 height={1000}
                 sizes="76px"

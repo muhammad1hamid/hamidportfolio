@@ -4,6 +4,7 @@ import { promisify } from "node:util";
 import { brotliCompress, gzip, constants } from "node:zlib";
 import nextEnv from "@next/env";
 import { createVideoSitemap } from "./video-sitemap.mjs";
+import { createImageSitemap } from "./image-sitemap.mjs";
 import { isSearchPrivate } from "../data/search-policy.mjs";
 nextEnv.loadEnvConfig(process.cwd());
 const sitemap = await readFile("out/sitemap.xml", "utf8");
@@ -14,6 +15,10 @@ const origin = new URL(
   process.env.NEXT_PUBLIC_SITE_URL || "https://itshamid.com",
 ).origin;
 const noindex = isSearchPrivate();
+const imageSitemap = await createImageSitemap(origin, urls, { noindex });
+console.log(
+  `Image sitemap: ${imageSitemap.pages} public pages, ${imageSitemap.images} distinct informative images.`,
+);
 if (!noindex) await createVideoSitemap(origin);
 const key = process.env.INDEXNOW_KEY || "";
 if (key) {

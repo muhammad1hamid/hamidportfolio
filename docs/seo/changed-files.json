@@ -51,5 +51,5 @@
     "scripts/qa-timeline.mjs"
   ],
   "excludedUntracked": ["output/", "public/images/process/"],
-  "deployment": "Not deployed; task-only local production export available on port 3019"
+  "deployment": "Owner explicitly authorized the subsequent push: deployed as 319a63be1adf67b908d46260ae939bc9fc6bf27d on 10 December 2026; Vercel and Search quality CI succeeded. This remains the original 42-file release manifest; see image-seo-changed-files.json for the image-audit follow-up."
 }

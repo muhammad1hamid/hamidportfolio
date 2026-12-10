@@ -17,6 +17,8 @@
     "seo:audit": "node scripts/seo-audit.mjs",
     "test:search-policy": "node --test scripts/qa-search-policy.mjs",
     "test:search-ux": "node scripts/qa-search-ux.mjs",
+    "test:image-seo": "node scripts/qa-image-seo.mjs",
+    "test:image-sitemap": "node --test scripts/qa-image-sitemap.mjs",
     "test:answer-readiness": "node scripts/qa-answer-readiness.mjs",
     "test:search-ci": "node scripts/qa-search-ci.mjs",
     "test:growth-overview": "node scripts/qa-growth-overview.mjs",

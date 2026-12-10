@@ -1,0 +1,38 @@
+{
+  "baseline": "319a63be1adf67b908d46260ae939bc9fc6bf27d",
+  "authorization": "Owner requested push first, then image/SEO verification, fixes and a further repository push.",
+  "files": [
+    ".github/workflows/search-quality.yml",
+    "CONTENT-PUBLISHING.md",
+    "app/for-agencies/page.tsx",
+    "app/robots.ts",
+    "components/contact/ContactSections.tsx",
+    "components/curve/CaseStudy.tsx",
+    "components/curve/projects.ts",
+    "components/hero/Hero.tsx",
+    "components/projects/ProjectVisual.tsx",
+    "components/seo/ResponsiveImage.tsx",
+    "components/services/ServicesOverview.tsx",
+    "data/projects.ts",
+    "docs/seo/changed-files.json",
+    "docs/seo/image-alt-inventory.csv",
+    "docs/seo/image-seo-changed-files.json",
+    "docs/seo/image-seo-verification.md",
+    "docs/seo/implementation-report.md",
+    "package.json",
+    "scripts/image-sitemap.mjs",
+    "scripts/postbuild-seo.mjs",
+    "scripts/qa-conversation.mjs",
+    "scripts/qa-image-seo.mjs",
+    "scripts/qa-image-sitemap.mjs",
+    "scripts/qa-search-ci.mjs"
+  ],
+  "excludedUnrelatedChanges": [
+    "app/process-timeline.css",
+    "components/sections/Process.tsx",
+    "components/ui/scroll-timeline.tsx",
+    "scripts/qa-timeline.mjs"
+  ],
+  "excludedUntracked": ["output/", "public/images/process/"],
+  "evidence": "See image-seo-verification.md, the per-use image-alt-inventory.csv and CI image-seo artifacts."
+}

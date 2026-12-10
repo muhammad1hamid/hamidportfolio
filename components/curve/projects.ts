@@ -1,4 +1,8 @@
-import { projects, projectProofLabels } from "@/data/projects";
+import {
+  projects,
+  projectProofLabels,
+  projectScreenshotAlt,
+} from "@/data/projects";
 import { projectDetails } from "@/data/project-details";
 
 // Editorial placement only. All published facts come from the existing inventory.
@@ -61,7 +65,8 @@ export const corridorProjects = sequence.map((id, index) => {
     typeLabel: projectProofLabels[project.proofType],
     notes: projectDetails[id],
     imageAspect: 1440 / (project.crop?.desktop ?? 960),
-    thumbnailAlt: `Desktop screenshot of ${project.title}${project.screenSubject ? `, showing ${project.screenSubject}` : ""}`,
+    thumbnailAlt: projectScreenshotAlt(project, "desktop"),
+    mobileAlt: projectScreenshotAlt(project, "mobile"),
     wallSide: index % 2 === 0 ? ("left" as const) : ("right" as const),
     invitation: invitations[id],
     distance,

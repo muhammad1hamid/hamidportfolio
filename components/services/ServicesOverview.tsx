@@ -49,7 +49,7 @@ function ServicesHero() {
       </div>
       <ServiceArtwork
         name="hero-hamid-sculpture"
-        alt=""
+        alt="A dark stone cube with an illuminated orange asterisk, echoing Hamid’s brand mark."
         sizes="(min-width: 1100px) 510px, 320px"
         className={styles.heroArtwork}
         eager

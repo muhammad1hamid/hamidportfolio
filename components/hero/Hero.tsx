@@ -38,7 +38,7 @@ export function Hero() {
             <ResponsiveImage
               src={portrait}
               srcSet={`/images/responsive/hamid-hero-warm-320.webp 320w, /images/responsive/hamid-hero-warm-480.webp 480w, /images/responsive/hamid-hero-warm-640.webp 640w, /images/responsive/hamid-hero-warm-768.webp 768w, /images/responsive/hamid-hero-warm-960.webp 960w, ${portrait} 1100w`}
-              alt="Portrait of Hamid, independent web developer"
+              alt="Muhammad Hamid, independent web developer based in Pakistan"
               width={1100}
               height={1100}
               sizes="(max-width: 767px) min(calc(118vw - 38px), 440px), (max-width: 1023px) 385px, clamp(390px, min(40vw, 70svh), 660px)"

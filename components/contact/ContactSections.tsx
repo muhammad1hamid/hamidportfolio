@@ -25,7 +25,7 @@ export function ContactEditorialIntro() {
             src="/images/responsive/hamid-hero-warm-320.webp"
             width="320"
             height="320"
-            alt="Portrait of Hamid"
+            alt="Portrait of Muhammad Hamid, independent developer"
             decoding="async"
           />
         </div>

@@ -288,7 +288,7 @@ try {
           0,
         );
         await publicPage
-          .getByAltText("Portrait of Hamid")
+          .getByAltText("Portrait of Muhammad Hamid, independent developer")
           .evaluate((image) => image.decode());
         const sheet = await publicPage
           .locator(".conversation-sheet")

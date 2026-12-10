@@ -38,6 +38,7 @@ export default function robots(): MetadataRoute.Robots {
       : {
           sitemap: [
             `${site.url}/sitemap.xml`,
+            `${site.url}/image-sitemap.xml`,
             ...(testimonialPages.some(
               (video) => video.thumbnail && video.uploadDate,
             )

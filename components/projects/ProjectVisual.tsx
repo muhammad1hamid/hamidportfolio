@@ -1,4 +1,4 @@
-import type { Project } from "@/data/projects";
+import { projectScreenshotAlt, type Project } from "@/data/projects";
 import type { CSSProperties } from "react";
 import { ResponsiveImage } from "@/components/seo/ResponsiveImage";
 
@@ -20,9 +20,6 @@ export function ProjectVisual({
   const preview = scrollPreview && !mobile ? project.scrollPreview : undefined;
   const height = preview?.height ?? (mobile ? 844 : 960);
   const frameHeight = preview ? 900 : (project.crop?.[device] ?? height);
-  const subject = project.screenSubject
-    ? `, showing ${project.screenSubject}`
-    : "";
   return (
     <div
       className={`project-capture device-${device}${preview ? " project-scroll-preview" : ""}`}
@@ -55,7 +52,7 @@ export function ProjectVisual({
           {...(preview && {
             srcSet: `${preview.src.replace(".webp", "-640.webp")} 640w, ${preview.src.replace(".webp", "-960.webp")} 960w, ${preview.src} 1440w`,
           })}
-          alt={`${mobile ? "Mobile" : "Desktop"} screenshot of ${project.title}${subject}${preview ? ", showing the opening and following page sections" : ""}`}
+          alt={projectScreenshotAlt(project, device, Boolean(preview))}
           width={width}
           height={height}
           sizes={mobile ? "(max-width: 420px) 80vw, 330px" : sizes}

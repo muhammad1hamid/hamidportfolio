@@ -1,6 +1,8 @@
 # Search engineering implementation report
 
-**10 December 2026 · itshamid.com · local release ready for review**
+**10 December 2026 · itshamid.com · original pre-deployment review**
+
+**Subsequent owner-authorized release:** the owner explicitly requested pushing the completed code before a new image/SEO audit. This report's 42-file release was pushed as [319a63b](https://github.com/muhammad1hamid/hamidportfolio/commit/319a63be1adf67b908d46260ae939bc9fc6bf27d); Vercel and [Search quality CI](https://github.com/muhammad1hamid/hamidportfolio/actions/runs/48595440997) succeeded. The text below records the original local-review state. See [the image/SEO follow-up](image-seo-verification.md) for the subsequent audit, fixes and verification.
 
 Baseline/live commit: `cd706f1a5bcacf7e78361e3540e8a9f0429b7c3d`. Task-only production export: `D:/Hamid/hamid portfolio/seo-engineering-release`, served at **http://127.0.0.1:3019/**. The approved design, FAQ typography, warm ivory dartboard CTA, published routes, real project classifications, integrations and existing contact destinations remain intact. No production push/deployment, DNS/WAF/profile change, platform submission or real test enquiry occurred. The supplied brief explicitly prohibits automatic deployment.
 

@@ -39,6 +39,7 @@ function CoverContent({
         }}
         src={source}
         alt={returning ? "" : project.thumbnailAlt}
+        aria-hidden={returning || undefined}
         width={960}
         height={Math.round(960 / project.imageAspect)}
       />
@@ -233,7 +234,13 @@ export const CaseStudy = forwardRef<
         {notes && (
           <section className="curve-chapter">
             <div className="curve-chapter-media">
-              <img src={cover} alt={project.thumbnailAlt} loading="lazy" />
+              <img
+                src={cover}
+                alt={project.thumbnailAlt}
+                width={960}
+                height={Math.round(960 / project.imageAspect)}
+                loading="lazy"
+              />
             </div>
             <div
               className="curve-chapter-copy"
@@ -255,7 +262,13 @@ export const CaseStudy = forwardRef<
         {notes?.decisions.map((decision) => (
           <section className="curve-chapter" key={decision.title}>
             <div className="curve-chapter-media">
-              <img src={cover} alt={project.thumbnailAlt} loading="lazy" />
+              <img
+                src={cover}
+                alt={project.thumbnailAlt}
+                width={960}
+                height={Math.round(960 / project.imageAspect)}
+                loading="lazy"
+              />
             </div>
             <div
               className="curve-chapter-copy"
@@ -273,11 +286,19 @@ export const CaseStudy = forwardRef<
         ))}
         <section className="curve-chapter">
           <div className="curve-chapter-media curve-device-pair">
-            <img src={cover} alt={project.thumbnailAlt} loading="lazy" />
+            <img
+              src={cover}
+              alt={project.thumbnailAlt}
+              width={960}
+              height={Math.round(960 / project.imageAspect)}
+              loading="lazy"
+            />
             <img
               className="curve-phone-capture"
               src={project.mobileThumbnail}
-              alt={`Mobile screenshot of ${project.title}`}
+              alt={project.mobileAlt}
+              width={390}
+              height={844}
               loading="lazy"
             />
           </div>

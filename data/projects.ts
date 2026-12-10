@@ -19,13 +19,21 @@ export type Project = {
   featuredDescription?: string;
   thumbnail: string;
   mobileThumbnail: string;
-  screenSubject?: string;
+  screenSubject: string;
   crop?: { desktop: number; mobile: number };
   description: string;
   liveUrl: string;
   liveStatus?: "unavailable";
   detailUrl?: string;
 };
+
+export function projectScreenshotAlt(
+  project: Pick<Project, "title" | "screenSubject">,
+  device: "desktop" | "mobile",
+  extended = false,
+) {
+  return `${device === "mobile" ? "Mobile" : "Desktop"} screenshot of ${project.title}, showing ${project.screenSubject}${extended ? "; extended page preview" : ""}.`;
+}
 
 type WebsiteInput = Pick<
   Project,
@@ -152,6 +160,8 @@ export const projects: Project[] = [
       src: "/images/projects/scroll/classic-detailers.webp",
       height: 2880,
     },
+    screenSubject:
+      "a black SUV, paint protection and ceramic coating messaging, and a quote action",
   }),
   website({
     id: "aurelia-beauty",
@@ -161,6 +171,8 @@ export const projects: Project[] = [
     description:
       "A beauty salon website demo combining hair, skin, nails and bridal services with lookbook browsing, branch choices and appointment requests.",
     liveUrl: "https://safa-s-beauty-unveiled.vercel.app/",
+    screenSubject:
+      "a portrait-led beauty salon hero with service and booking actions",
   }),
   website({
     id: "carpe-diem",
@@ -170,6 +182,8 @@ export const projects: Project[] = [
     description:
       "A barbershop website demo with grooming services, sample barber profiles, gallery categories and booking entry points.",
     liveUrl: "https://carpe-diem-digital.vercel.app/",
+    screenSubject:
+      "a barbershop interior, grooming headline, and booking and service links",
   }),
   website({
     id: "dylan-seedin",
@@ -184,7 +198,8 @@ export const projects: Project[] = [
       src: "/images/projects/scroll/dylan-seedin.webp",
       height: 2880,
     },
-    screenSubject: "the photography portfolio’s image-led opening",
+    screenSubject:
+      "a wedding couple at sunset, the photographer’s name, and work and enquiry links",
   }),
   website({
     id: "fortress-events",
@@ -194,6 +209,8 @@ export const projects: Project[] = [
     description:
       "A wedding venue website demo with hall discovery, event categories, venue imagery and a structured event enquiry.",
     liveUrl: "https://fortress-vision.vercel.app/",
+    screenSubject:
+      "a chandelier-lit wedding hall, venue headline, and event-planning actions",
   }),
   website({
     id: "infinity-salon",
@@ -203,6 +220,8 @@ export const projects: Project[] = [
     description:
       "A hair and beauty salon website demo with a detailed treatment menu, studio imagery and an appointment-request interface.",
     liveUrl: "https://infinity-salon-swart.vercel.app/",
+    screenSubject:
+      "a hair stylist at work, salon service messaging, and an appointment action",
   }),
   website({
     id: "defence-marquee",
@@ -212,6 +231,8 @@ export const projects: Project[] = [
     description:
       "A wedding marquee website demo with event categories, a filtered venue gallery and a visit-enquiry form.",
     liveUrl: "https://defence-marquee.vercel.app/",
+    screenSubject:
+      "a decorated wedding marquee with venue information and visit-booking actions",
   }),
   website({
     id: "bespoke-tailors",
@@ -221,6 +242,8 @@ export const projects: Project[] = [
     description:
       "A bespoke tailor website demo with suit collections, fabric browsing, lookbook references and a style-direction exercise.",
     liveUrl: "https://islamabad-tailors-main.vercel.app/",
+    screenSubject:
+      "a tailored suit portrait with fitting, fabric and lookbook messaging",
   }),
   website({
     id: "luxury-florist",
@@ -230,6 +253,8 @@ export const projects: Project[] = [
     description:
       "A florist website demo with occasion-led browsing, sample arrangements, gift preferences and a personalised request builder.",
     liveUrl: "https://bloom-boutique-smoky.vercel.app/",
+    screenSubject:
+      "a flower bouquet, collection headline, and gift and collection actions",
   }),
   website({
     id: "iron-lodge",
@@ -239,6 +264,8 @@ export const projects: Project[] = [
     description:
       "A gym website demo with training zones, membership comparisons, coach-profile layouts and a trial-pass enquiry interface.",
     liveUrl: "https://iron-lodge-ascend.vercel.app/",
+    screenSubject:
+      "strength-training messaging with trial-pass and gym membership actions",
   }),
   website({
     id: "davis-portfolio",
@@ -248,6 +275,8 @@ export const projects: Project[] = [
     description:
       "A designer portfolio website demo connecting a fictional persona, service information, project entries, résumé and contact.",
     liveUrl: "https://friendly-haupia-a1f91e.netlify.app/",
+    screenSubject:
+      "a fictional designer’s portrait, visual-design introduction and hire action",
   }),
   website({
     id: "editing-julian",
@@ -268,6 +297,8 @@ export const projects: Project[] = [
     description:
       "A graphic design services website demo with portfolio imagery, a process overview, offer-card layouts and contact actions.",
     liveUrl: "https://service-site-project1.netlify.app/",
+    screenSubject:
+      "a graphic-design headline, portfolio preview tile and hire action",
   }),
   website({
     id: "luxwatch",
@@ -277,6 +308,8 @@ export const projects: Project[] = [
     description:
       "A watch store website demo with featured collections, new arrivals, product-card controls and retail storytelling.",
     liveUrl: "https://watch-project4.netlify.app/",
+    screenSubject:
+      "a red-dial luxury watch, collection navigation and shop action",
   }),
   website({
     id: "elevate-x",
