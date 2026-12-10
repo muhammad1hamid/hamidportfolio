@@ -10,6 +10,8 @@ import markets from "@/data/service-markets.json";
 import { site } from "@/data/site";
 import { projectLinkData } from "@/data/project-events";
 import { growthReading, growthWorkstreams } from "@/data/growth-engine";
+import { growthContactHref } from "@/data/growth-engine";
+import { ProjectConversionCTA } from "@/components/shared/ProjectConversionCTA";
 import { GrowthArtwork } from "./GrowthArtwork";
 import { GrowthCta } from "./GrowthCta";
 import { GrowthDiagnostic } from "./GrowthDiagnostic";
@@ -501,32 +503,20 @@ function GrowthResources({ service }: { service: GrowthService }) {
 
 function GrowthFinalCta() {
   return (
-    <section
-      className={`${styles.container} ${styles.finalCta}`}
-      aria-labelledby="growth-close-title"
-    >
-      <h2 id="growth-close-title">
-        Stop blending in.
-        <br />
-        Start getting <em>found.</em>
-      </h2>
-      <p>
-        Let’s identify what’s limiting your visibility and build a practical
-        plan to improve it.
-      </p>
-      <div>
-        <GrowthCta placement="closing" />
-        <a
-          href={site.whatsapp}
-          target="_blank"
-          rel="noopener noreferrer"
-          className={styles.whatsapp}
-          data-contact-context="growth_engine"
-        >
-          Message on WhatsApp <Arrow diagonal />
-        </a>
-      </div>
-    </section>
+    <div className="wrap">
+      <ProjectConversionCTA
+        headingId="growth-close-title"
+        text="Let’s identify what’s limiting your visibility and build a practical plan to improve it."
+        contactHref={growthContactHref}
+        primaryLabel="Discuss your growth"
+        analyticsContext="growth"
+        primaryData={{
+          "data-site-event": "growth_cta_click",
+          "data-growth-placement": "closing",
+        }}
+        secondaryData={{ "data-contact-context": "growth_engine" }}
+      />
+    </div>
   );
 }
 

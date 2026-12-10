@@ -1,8 +1,6 @@
 import Link from "next/link";
-import { site } from "@/data/site";
 import { absolute, pageSchema } from "@/data/seo";
 import { JsonLd } from "./JsonLd";
-import { Arrow } from "@/components/ui/Arrow";
 import { EditorialPageFlow } from "@/components/ui/EditorialPageFlow";
 
 type Crumb = { label: string; href: string };
@@ -96,60 +94,5 @@ export function ContentPage({
     </main>
   );
 }
-export function ProjectCta({
-  title = "Let’s scope your next move.",
-  text = "Share your goal, current setup and any references. I’ll help identify the work needed before we agree on scope and timing.",
-  whatsappMessage,
-  contactHref = "/contact/",
-}: {
-  title?: string;
-  text?: string;
-  whatsappMessage?: string;
-  contactHref?: string;
-}) {
-  const whatsapp = whatsappMessage
-    ? `${site.whatsapp}?text=${encodeURIComponent(whatsappMessage)}`
-    : site.whatsapp;
-  return (
-    <section className="content-cta">
-      <div>
-        <span className="eyebrow">A clear next step</span>
-        <h2>{title}</h2>
-        <p>{text}</p>
-      </div>
-      <div className="content-actions">
-        {whatsappMessage ? (
-          <>
-            <a
-              href={whatsapp}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="button button-accent"
-              data-contact-context="insight"
-              aria-label="Discuss on WhatsApp (opens in a new tab)"
-            >
-              Discuss on WhatsApp <Arrow diagonal />
-            </a>
-            <Link href={contactHref} className="text-link">
-              Contact details ↗
-            </Link>
-          </>
-        ) : (
-          <>
-            <Link href={contactHref} className="button button-accent">
-              Discuss your project <Arrow diagonal />
-            </Link>
-            <a
-              href={whatsapp}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-link"
-            >
-              Message on WhatsApp ↗
-            </a>
-          </>
-        )}
-      </div>
-    </section>
-  );
-}
+// Compatibility export: all existing page callers share the canonical banner.
+export { ProjectConversionCTA as ProjectCta } from "@/components/shared/ProjectConversionCTA";

@@ -1,10 +1,11 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { site } from "@/data/site";
 import { growthGoal } from "@/data/planner";
 import { Arrow } from "@/components/ui/Arrow";
+import { ProjectConversionCTA } from "@/components/shared/ProjectConversionCTA";
+import styles from "./Contact.module.css";
 
 function fitBriefToViewport(modal: HTMLDialogElement | null) {
   const viewport = window.visualViewport;
@@ -67,44 +68,27 @@ export function Contact() {
   return (
     <section
       id="contact"
-      className="contact-section"
+      className={styles.section}
       aria-labelledby="contact-title"
     >
       <div className="wrap">
-        <div className="section-marker" data-reveal>
-          <span>A good next step</span>
-        </div>
-        <div className="contact-composition" data-reveal>
-          <h2 id="contact-title">
-            Tell me what you’re building. <em>Or what’s getting in the way.</em>
-          </h2>
-          <div className="contact-aside">
-            <p>
-              Share the goal, the current setup or the problem you want to
-              solve. I’ll help shape a practical starting scope.
-            </p>
-            <div className="contact-actions">
-              <Link
-                href="/contact/?source=home"
-                className="button button-light"
-              >
-                Discuss your project <Arrow diagonal />
-              </Link>
-              <button
-                ref={trigger}
-                type="button"
-                className="contact-brief-link"
-                data-site-event="planner_open"
-                onClick={openBrief}
-              >
-                Prepare a project brief <Arrow diagonal />
-              </button>
-            </div>
-          </div>
-        </div>
-        <div className="contact-bottom">
+        <ProjectConversionCTA
+          headingId="contact-title"
+          contactHref="/contact/?source=home"
+          analyticsContext="home"
+        />
+        <div className={styles.utilities}>
+          <button
+            ref={trigger}
+            type="button"
+            className={`contact-brief-link ${styles.briefLink}`}
+            data-site-event="planner_open"
+            onClick={openBrief}
+          >
+            Prepare a project brief <Arrow diagonal />
+          </button>
           {contacts.length ? (
-            <div className="contact-links">
+            <div className={styles.links}>
               {contacts.map((c) => (
                 <a
                   key={c.title}

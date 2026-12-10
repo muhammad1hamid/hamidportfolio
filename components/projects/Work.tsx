@@ -31,15 +31,32 @@ const archiveFilters = [
   },
 ].filter((filter) => filter.projects.length > 0);
 
-export function Work({ archive = false }: { archive?: boolean }) {
+export function Work({
+  archive = false,
+  variant = "home",
+}: {
+  archive?: boolean;
+  variant?: "home" | "about";
+}) {
   const [filter, setFilter] = useState(archiveFilters[0]);
   const [selected, setSelected] = useState<Project | null>(null);
   const [device, setDevice] = useState<"desktop" | "mobile">("desktop");
   const dialog = useRef<HTMLDialogElement>(null);
   const closeButton = useRef<HTMLButtonElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
-  const visible = archive ? filter.projects : homepageProjects;
-  const entry = archive ? "work_archive" : "home_selected";
+  const about = variant === "about";
+  const visible = archive
+    ? filter.projects
+    : about
+      ? ["lumora-dental", "realnet-property", "elevate-x"]
+          .map((id) => projects.find((project) => project.id === id))
+          .filter((project): project is Project => Boolean(project))
+      : homepageProjects;
+  const entry = archive
+    ? "work_archive"
+    : about
+      ? "about_selected"
+      : "home_selected";
   const details = selected ? projectDetails[selected.id] : undefined;
 
   useEffect(() => {
@@ -59,9 +76,11 @@ export function Work({ archive = false }: { archive?: boolean }) {
   return (
     <section
       id="work"
-      className={`work-section wrap ${archive ? "archive-work" : "selected-work"}`}
+      className={`work-section wrap ${archive ? "archive-work" : "selected-work"}${about ? " about-selected-work" : ""}`}
       aria-label={archive ? "Project archive" : undefined}
-      aria-labelledby={archive ? undefined : "work-title"}
+      aria-labelledby={
+        archive ? undefined : about ? "about-work-title" : "work-title"
+      }
     >
       {archive ? (
         <div className="archive-filter-row">
@@ -89,18 +108,29 @@ export function Work({ archive = false }: { archive?: boolean }) {
       ) : (
         <>
           <div className="section-marker" data-reveal>
-            <span>Selected work</span>
+            <span>{about ? "Explore the work" : "Selected work"}</span>
           </div>
           <div className="section-heading work-heading" data-reveal>
-            <h2 id="work-title">
-              Different worlds.
-              <br />
-              <em>The same attention.</em>
+            <h2 id={about ? "about-work-title" : "work-title"}>
+              {about ? (
+                <>
+                  See the work
+                  <br />
+                  in action.
+                </>
+              ) : (
+                <>
+                  Different worlds.
+                  <br />
+                  <em>The same attention.</em>
+                </>
+              )}
             </h2>
             <div className="selected-intro">
               <p>
-                Six selected websites. Explore the details, then take a closer
-                look at the work behind them.
+                {about
+                  ? "A closer look at the websites, digital experiences and practical systems I’ve built."
+                  : "Six selected websites. Explore the details, then take a closer look at the work behind them."}
               </p>
               <Link className="project-overview-link" href="/work/">
                 Explore all work <Arrow diagonal />
@@ -134,7 +164,9 @@ export function Work({ archive = false }: { archive?: boolean }) {
                 sizes={
                   archive
                     ? "(max-width: 560px) 88vw, (max-width: 1080px) 42vw, 400px"
-                    : "(max-width: 767px) 88vw, (max-width: 1440px) 42vw, 620px"
+                    : about
+                      ? "(max-width: 600px) 88vw, (max-width: 800px) 42vw, 29vw"
+                      : "(max-width: 767px) 88vw, (max-width: 1440px) 42vw, 620px"
                 }
               />
               <span className="preview-badge">

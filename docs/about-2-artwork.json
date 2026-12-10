@@ -1,0 +1,170 @@
+[
+  {
+    "name": "hero-orange-ribbon",
+    "source": "ChatGPT Image Dec 10, 2026, 01_41_08 PM-1.png",
+    "sha256": "7df4d07826d3a9ea2c3aaa6b9b2935445fa35fe25629c16aea21abd90f47c002",
+    "sourceWidth": 1672,
+    "sourceHeight": 941,
+    "hasAlpha": false,
+    "outputs": [
+      {
+        "src": "/images/about/hero-orange-ribbon-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 8380
+      },
+      {
+        "src": "/images/about/hero-orange-ribbon-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 14176
+      },
+      {
+        "src": "/images/about/hero-orange-ribbon.webp",
+        "width": 1672,
+        "height": 941,
+        "bytes": 29700
+      }
+    ]
+  },
+  {
+    "name": "role-chess-king",
+    "source": "ChatGPT Image Dec 10, 2026, 01_41_09 PM-2.png",
+    "sha256": "b5f24949aec16cbbbb5938cdf7e9ea72873c5acb26a81e8cb0c311728011bdbb",
+    "sourceWidth": 1672,
+    "sourceHeight": 941,
+    "hasAlpha": false,
+    "outputs": [
+      {
+        "src": "/images/about/role-chess-king-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 10976
+      },
+      {
+        "src": "/images/about/role-chess-king-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 20594
+      },
+      {
+        "src": "/images/about/role-chess-king.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 37000
+      }
+    ]
+  },
+  {
+    "name": "web-development",
+    "source": "ChatGPT Image Dec 10, 2026, 01_41_10 PM-3.png",
+    "sha256": "7c7958df11814689bcf7b03f1a2e1bb43dd33357cdd6512a620eccedaba575dd",
+    "sourceWidth": 1448,
+    "sourceHeight": 1086,
+    "hasAlpha": false,
+    "outputs": [
+      {
+        "src": "/images/about/web-development-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 18222
+      },
+      {
+        "src": "/images/about/web-development-800.webp",
+        "width": 800,
+        "height": 600,
+        "bytes": 36128
+      },
+      {
+        "src": "/images/about/web-development.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 65344
+      }
+    ]
+  },
+  {
+    "name": "search-visibility",
+    "source": "ChatGPT Image Dec 10, 2026, 01_41_12 PM-4.png",
+    "sha256": "c8b529997472cc7d181100e6c0db2226a1b3233c75def9200dfbad7605dbcd11",
+    "sourceWidth": 1448,
+    "sourceHeight": 1086,
+    "hasAlpha": false,
+    "outputs": [
+      {
+        "src": "/images/about/search-visibility-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 18432
+      },
+      {
+        "src": "/images/about/search-visibility-800.webp",
+        "width": 800,
+        "height": 600,
+        "bytes": 36242
+      },
+      {
+        "src": "/images/about/search-visibility.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 63270
+      }
+    ]
+  },
+  {
+    "name": "agency-support",
+    "source": "ChatGPT Image Dec 10, 2026, 01_41_13 PM-5.png",
+    "sha256": "90b5e686308143c74bfb6812e4c2fa8fd33ca8eaeeffde241f2dfed76092e505",
+    "sourceWidth": 1448,
+    "sourceHeight": 1086,
+    "hasAlpha": false,
+    "outputs": [
+      {
+        "src": "/images/about/agency-support-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 16534
+      },
+      {
+        "src": "/images/about/agency-support-800.webp",
+        "width": 800,
+        "height": 600,
+        "bytes": 32810
+      },
+      {
+        "src": "/images/about/agency-support.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 63748
+      }
+    ]
+  },
+  {
+    "name": "project-cta-dartboard",
+    "source": "ChatGPT Image Dec 10, 2026, 01_47_56 PM.png",
+    "sha256": "35d81bfd1682607cc671743797943abe3c9c69bcb6eb6326dfe4df0916a30769",
+    "sourceWidth": 1448,
+    "sourceHeight": 1086,
+    "hasAlpha": true,
+    "outputs": [
+      {
+        "src": "/images/shared/project-cta-dartboard-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 27934
+      },
+      {
+        "src": "/images/shared/project-cta-dartboard-800.webp",
+        "width": 800,
+        "height": 600,
+        "bytes": 58072
+      },
+      {
+        "src": "/images/shared/project-cta-dartboard.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 120164
+      }
+    ]
+  }
+]

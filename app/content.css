@@ -219,23 +219,6 @@
 .related-links a:hover {
   color: #ff8651;
 }
-.content-cta {
-  margin: 85px 0 40px;
-  padding: clamp(26px, 4vw, 55px);
-  display: grid;
-  grid-template-columns: 1.3fr 1fr;
-  gap: 35px;
-  align-items: center;
-  background: #1e201e;
-  border: 1px solid #42483d;
-  border-radius: 28px;
-}
-.content-cta h2 {
-  margin-top: 18px;
-}
-.content-cta .content-actions {
-  justify-content: flex-end;
-}
 .content-card-grid {
   margin-top: 60px;
   display: grid;
@@ -378,12 +361,6 @@
   .content-two-columns {
     gap: 32px;
   }
-  .content-cta {
-    grid-template-columns: 1fr;
-  }
-  .content-cta .content-actions {
-    justify-content: flex-start;
-  }
   .article-layout {
     gap: 32px;
     grid-template-columns: minmax(170px, 0.7fr) minmax(0, 2fr);
@@ -435,9 +412,6 @@
   }
   .content-page .content-hero > p {
     font-size: 17px;
-  }
-  .content-cta {
-    margin-top: 55px;
   }
   .article-toc nav {
     position: static;

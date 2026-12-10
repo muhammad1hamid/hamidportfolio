@@ -3,7 +3,7 @@ import { Breadcrumbs } from "@/components/seo/ContentPage";
 import { Arrow } from "@/components/ui/Arrow";
 import { enquiryHref } from "@/data/project-enquiry.mjs";
 import { serviceCategories } from "@/data/services-overview";
-import { site } from "@/data/site";
+import { ProjectConversionCTA } from "@/components/shared/ProjectConversionCTA";
 import { ServiceArtwork } from "./ServiceArtwork";
 import { ServiceCategoryGrid } from "./ServiceCategoryGrid";
 import { ServiceIcon } from "./ServiceIcon";
@@ -197,39 +197,13 @@ function ServicesLabs() {
 
 function ServicesFinalCta() {
   return (
-    <section className={styles.finalCta} aria-labelledby="services-cta-title">
-      <div className={`${styles.container} ${styles.finalInner}`}>
-        <h2 id="services-cta-title" data-reveal>
-          Let’s build
-          <br />
-          what’s <em>next.</em>
-        </h2>
-        <p data-reveal data-reveal-delay="0.08">
-          Have an idea, a challenge or a business goal in mind? Let’s turn it
-          into a practical, high-performing solution.
-        </p>
-        <div
-          className={styles.finalActions}
-          data-reveal
-          data-reveal-delay="0.16"
-        >
-          <Link
-            className={`${styles.button} ${styles.darkButton}`}
-            href={contactHref}
-          >
-            Discuss a project <Arrow diagonal />
-          </Link>
-          <a
-            className={styles.whatsapp}
-            href={site.whatsapp}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Prefer WhatsApp? <Arrow diagonal />
-          </a>
-        </div>
-      </div>
-    </section>
+    <div className="wrap">
+      <ProjectConversionCTA
+        headingId="services-cta-title"
+        contactHref={contactHref}
+        analyticsContext="services"
+      />
+    </div>
   );
 }
 

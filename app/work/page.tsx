@@ -6,6 +6,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/seo/ContentPage";
 import { projects, storyProjects } from "@/data/projects";
 import { CurveExperience } from "@/components/curve/CurveExperience";
+import { ProjectConversionCTA } from "@/components/shared/ProjectConversionCTA";
 
 const title = `Website Portfolio — ${projects.length} Projects & Previews | Hamid`;
 const description = `Browse ${projects.length} website experiences with real desktop and mobile captures, original website links and ${storyProjects.length} documented project stories.`;
@@ -42,11 +43,8 @@ export default function WorkPage() {
           </Link>
         </div>
         <Work archive />
-        <div className="archive-contact wrap">
-          <span>Have something in mind?</span>
-          <Link href="/contact/">
-            Let’s build it <Arrow diagonal />
-          </Link>
+        <div className="wrap">
+          <ProjectConversionCTA analyticsContext="work_archive" />
         </div>
       </CurveExperience>
       <JsonLd
