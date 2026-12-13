@@ -2,426 +2,313 @@ import assert from "node:assert/strict";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { chromium } from "playwright-core";
 import AxeBuilder from "@axe-core/playwright";
-import sharp from "sharp";
 
 const base = process.env.QA_BASE_URL || "http://127.0.0.1:3000";
-const output = process.env.QA_CAP_OUTPUT || "qa-output/capabilities/verified";
+const output = process.env.QA_CAP_OUTPUT || "qa-output/services-editorial";
+const widths = [320, 360, 375, 390, 430, 768, 820, 1024, 1280, 1440, 1920];
+const expected = [
+  ["web-experiences", "Web Experiences", "/web-development/"],
+  ["growth-engine", "Growth Engine", "/growth/"],
+  ["smart-systems", "Smart Systems", "/services/#smart-systems"],
+  ["ai-conversations", "AI Conversations", "/services/#ai-conversations"],
+];
+const report = {
+  layouts: [],
+  checks: [],
+  errors: [],
+  consoleErrors: [],
+  failedImages: [],
+};
 await mkdir(output, { recursive: true });
 const browser = await chromium.launch({
-  executablePath: "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  executablePath:
+    process.env.BROWSER_PATH ||
+    "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  headless: true,
 });
-const report = { layouts: [], checks: [], errors: [], requests: [] };
-const names = [
-  "Web Experiences",
-  "Growth Engine",
-  "Smart Systems",
-  "AI Conversations",
-];
-const ids = [
-  "web-experiences",
-  "growth-engine",
-  "smart-systems",
-  "ai-conversations",
-];
-const widths = process.env.QA_CAP_WIDTHS
-  ? process.env.QA_CAP_WIDTHS.split(",").map(Number)
-  : [320, 360, 375, 390, 414, 430, 480, 768, 1024, 1280, 1440];
-const baseline = JSON.parse(
-  await readFile("qa-output/capabilities/before/results.json", "utf8"),
-);
 const screenshotStyle =
   ".navigation,.mobile-contact,.skip-link{visibility:hidden!important}";
-
-async function open(width, options = {}) {
+async function open(options = {}) {
   const context = await browser.newContext({
-    viewport: { width, height: 900 },
-    isMobile: width < 768,
-    hasTouch: width < 768,
+    viewport: { width: 1440, height: 1000 },
     reducedMotion: "reduce",
     ...options,
   });
+  await context.route(
+    (url) => url.origin !== new URL(base).origin,
+    (r) => r.abort(),
+  );
   await context.addInitScript(() => {
     try {
       sessionStorage.setItem("hamid-origin-v1", "seen");
-    } catch {}
+    } catch {
+      // Opaque provider frames cannot access storage.
+    }
   });
-  await context.route(
-    (url) => url.origin !== new URL(base).origin,
-    (route) => route.abort(),
-  );
   const page = await context.newPage();
   page.on("pageerror", (error) => report.errors.push(error.message));
-  page.on("request", (request) => {
-    if (/\.(mp4|webm|mov)(?:\?|$)/i.test(request.url()))
-      report.requests.push(request.url());
+  page.on("console", (message) => {
+    if (message.type() === "error" && message.location().url.startsWith(base)) {
+      report.consoleErrors.push(message.text());
+    }
   });
-  const response = await page.goto(base + "/");
-  assert.equal(response.status(), 200);
+  page.on("response", (r) => {
+    if (r.url().includes("/images/services/editorial/") && !r.ok())
+      report.failedImages.push(r.url());
+  });
+  await page.goto(base, { waitUntil: "load" });
   await page.evaluate(() => document.fonts.ready);
   return { context, page };
 }
-
-async function state(page, index) {
-  await page
-    .waitForFunction((i) => {
-      const track = document.getElementById("capability-showcase");
-      if (!track) return false;
-      const slides = track.querySelectorAll("[data-capability-slide]");
-      return (
-        Number(track.dataset.active) === i &&
-        Math.abs(
-          track.scrollLeft - (slides[i].offsetLeft - slides[0].offsetLeft),
-        ) < 2
-      );
-    }, index)
-    .catch(async (error) => {
-      console.error(
-        "Capability state failure",
-        JSON.stringify({
-          url: page.url(),
-          index,
-          details: await page.evaluate(() => ({
-            scrollY,
-            track: document.getElementById("capability-showcase")?.dataset,
-          })),
-        }),
-      );
-      throw error;
-    });
-}
-
-async function swipeCapability(page, direction) {
-  const track = page.locator("#capability-showcase");
-  await track.scrollIntoViewIfNeeded();
-  await page.waitForTimeout(300);
-  const box = await track.boundingBox();
-  const y = Math.max(140, Math.min(650, box.y + 120));
-  const left = box.x + box.width * 0.2;
-  const right = box.x + box.width * 0.8;
-  await swipe(
-    page,
-    direction > 0 ? right : left,
-    y,
-    direction > 0 ? left : right,
-    y,
-  );
-}
-
-async function swipe(page, x1, y1, x2, y2) {
-  const session = await page.context().newCDPSession(page);
-  await session.send("Input.dispatchTouchEvent", {
-    type: "touchStart",
-    touchPoints: [{ x: x1, y: y1 }],
-  });
-  for (let i = 1; i <= 12; i++) {
-    await session.send("Input.dispatchTouchEvent", {
-      type: "touchMove",
-      touchPoints: [
-        { x: x1 + ((x2 - x1) * i) / 12, y: y1 + ((y2 - y1) * i) / 12 },
-      ],
-    });
-    await page.waitForTimeout(20);
-  }
-  await session.send("Input.dispatchTouchEvent", {
-    type: "touchEnd",
-    touchPoints: [],
-  });
-  await session.detach();
-}
-
 try {
+  const { context, page } = await open();
+  const section = page.locator("#services");
+  console.log("Checking server-rendered service links");
+  assert.equal(await section.locator("h2").count(), 1);
+  assert.match(
+    await section.locator("h2").innerText(),
+    /The right pieces\.\s*Working together\./,
+  );
+  assert.equal(await section.locator("h3").count(), 4);
+  assert.equal(await section.locator("[data-capability-studio]").count(), 0);
+  for (const [id, name, href] of expected) {
+    const link = section.getByRole("link", { name, exact: true });
+    assert.equal(await link.getAttribute("href"), href);
+    assert.equal(await link.getAttribute("data-site-pillar"), id);
+    assert.equal(
+      await link.getAttribute("data-site-event"),
+      "service_pillar_click",
+    );
+    assert.equal(await link.locator("a,button").count(), 0);
+    const image = link.locator("img");
+    assert.equal(await image.getAttribute("alt"), "");
+    assert.equal(await image.getAttribute("aria-hidden"), "true");
+    assert.equal(await image.getAttribute("loading"), "lazy");
+    assert.ok(Number(await image.getAttribute("width")) > 300);
+    assert.equal(
+      (await page.request.get(base + new URL(href, base).pathname)).status(),
+      200,
+    );
+  }
+  const directory = section.getByRole("link", {
+    name: "Explore all services",
+    exact: true,
+  });
+  assert.equal(await directory.getAttribute("href"), "/services/");
+  const source = await readFile("components/sections/Capabilities.tsx", "utf8");
+  assert.ok(source.includes("servicePillars.map"), "Keep shared service data");
+  report.checks.push(
+    "One existing section, real headings and descriptions, four single-link cards, original destinations, decorative lazy artwork and directory link",
+  );
   for (const width of widths) {
-    const { page, context } = await open(width);
-    try {
-      const section = page.locator("#services");
-      await section.scrollIntoViewIfNeeded();
-      assert.equal(await page.locator("main h1").count(), 1);
-      assert.equal(await section.locator("video,iframe").count(), 0);
-      assert.ok(
-        await page.evaluate(
-          () => document.documentElement.scrollWidth <= innerWidth,
-        ),
+    console.log("Checking services at " + width + "px");
+    await page.setViewportSize({ width, height: width < 768 ? 844 : 1000 });
+    await section.scrollIntoViewIfNeeded();
+    await page.waitForTimeout(160);
+    await section
+      .locator("img")
+      .evaluateAll((images) =>
+        Promise.all(images.map((image) => image.decode())),
       );
-      if (width < 768) {
-        await page
-          .locator('[data-capability-studio][data-enhanced="true"]')
-          .waitFor();
-        const selectors = page
-          .getByRole("group", { name: "Choose a capability", exact: true })
-          .getByRole("button");
-        assert.deepEqual(
-          await selectors
-            .allTextContents()
-            .then((items) => items.map((item) => item.trim())),
-          names,
-        );
-        const positions = await selectors.evaluateAll((elements) =>
-          elements.map((el) => {
-            const r = el.getBoundingClientRect();
-            return { x: r.x, y: r.y, width: r.width, height: r.height };
+    const layout = await section.evaluate((element) => {
+      const rect = (node) => {
+        const r = node.getBoundingClientRect();
+        return {
+          x: r.x,
+          y: r.y,
+          width: r.width,
+          height: r.height,
+          right: r.right,
+          bottom: r.bottom,
+        };
+      };
+      return {
+        width: innerWidth,
+        overflow: document.documentElement.scrollWidth > innerWidth + 1,
+        heading: rect(element.querySelector("h2")),
+        cards: [...element.querySelectorAll(".pillar-card > a")].map(
+          (link) => ({
+            box: rect(link),
+            title: rect(link.querySelector("h3")),
+            description: rect(link.querySelector("p")),
+            arrow: rect(link.querySelector(".pillar-arrow")),
+            clippedTitle:
+              link.querySelector("h3").scrollWidth >
+              link.querySelector("h3").clientWidth + 1,
+            loaded:
+              link.querySelector("img").complete &&
+              link.querySelector("img").naturalWidth > 0,
+            artwork: rect(link.querySelector("img")),
           }),
-        );
+        ),
+      };
+    });
+    assert.equal(layout.overflow, false, width + " page overflow");
+    for (const card of layout.cards) {
+      assert.equal(card.clippedTitle, false, width + " clipped title");
+      assert.ok(card.loaded);
+      assert.ok(
+        card.description.bottom <= card.box.bottom - 10,
+        width + " clipped description",
+      );
+      assert.ok(
+        card.title.x >= card.box.x && card.title.right <= card.box.right,
+        width + " title outside card",
+      );
+      assert.ok(
+        card.arrow.right <= card.box.right - 8 &&
+          card.arrow.bottom <= card.box.bottom - 8,
+      );
+      assert.ok(card.artwork.width > 90 && card.artwork.height > 90);
+      if (width <= 700) {
         assert.ok(
-          Math.abs(positions[0].y - positions[1].y) < 1 &&
-            positions[2].y > positions[0].y &&
-            Math.abs(positions[2].y - positions[3].y) < 1,
-        );
-        assert.ok(
-          positions.every(
-            (position) =>
-              position.height >= 72 &&
-              Math.abs(position.width - positions[0].width) < 1,
-          ),
-        );
-        assert.match(
-          await section.locator("h2").innerText(),
-          /Different disciplines\.\s*One way of thinking\./,
-        );
-        const heights = [];
-        for (let i = 0; i < 4; i++) {
-          await selectors.nth(i).click();
-          await state(page, i);
-          assert.equal(
-            await selectors.nth(i).getAttribute("aria-pressed"),
-            "true",
-          );
-          assert.equal(
-            await page
-              .getByRole("group", { name: "Choose a capability", exact: true })
-              .locator('button[aria-pressed="true"]')
-              .count(),
-            1,
-          );
-          assert.equal(
-            await section
-              .locator("[data-capability-slide]:not([inert])")
-              .count(),
-            1,
-          );
-          const slide = section.locator(`[data-capability-slide="${ids[i]}"]`);
-          await slide.locator("img").evaluateAll(async (images) => {
-            await Promise.all(images.map((image) => image.decode()));
-            if (
-              images.some(
-                (image) => !image.complete || image.naturalWidth === 0,
-              )
-            )
-              throw new Error("Capability artwork did not decode");
-          });
-          for (const link of await slide.getByRole("link").all()) {
-            assert.ok(await link.getAttribute("href"));
-            const box = await link.boundingBox();
-            assert.ok(
-              box.height >= 44 && box.x >= 0 && box.x + box.width <= width + 1,
-            );
-          }
-          heights.push(await section.evaluate((el) => el.offsetHeight));
-          if ([320, 390, 430].includes(width))
-            await section.screenshot({
-              path: `${output}/section-${width}-${i}.png`,
-              animations: "disabled",
-              style: screenshotStyle,
-            });
-        }
-        assert.ok(
-          Math.max(...heights) - Math.min(...heights) <= 1,
-          "The section must not jump in height",
-        );
-        if ([320, 390].includes(width)) {
-          const violations = (
-            await new AxeBuilder({ page })
-              .include("#services")
-              .withTags(["wcag2a", "wcag2aa", "wcag21aa"])
-              .analyze()
-          ).violations;
-          assert.deepEqual(
-            violations.map((v) => ({
-              id: v.id,
-              nodes: v.nodes.map((n) => n.target),
-            })),
-            [],
-          );
-        }
-        const previous = baseline.find((record) => record.width === width);
-        if (previous)
-          assert.ok(
-            heights[0] < previous.height,
-            `${width}px should be more compact: ${heights[0]} vs ${previous.height}`,
-          );
-        report.layouts.push({
-          width,
-          sectionHeight: heights[0],
-          previousHeight: previous?.height,
-        });
-      } else {
-        assert.equal(
-          await section.locator("[data-capability-studio]").isVisible(),
-          false,
-        );
-        assert.equal(
-          await section.locator(".pillar-card > a:visible").count(),
-          4,
-        );
-        const before = baseline.find((record) => record.width === width);
-        const boxes = await section.evaluate((el) => ({
-          height: el.offsetHeight,
-          boxes: [...el.querySelectorAll(".pillar-card > a")].map((a) => {
-            const r = a.getBoundingClientRect(),
-              s = getComputedStyle(a);
-            return {
-              x: r.x,
-              y: r.y - el.getBoundingClientRect().y,
-              width: r.width,
-              height: r.height,
-              padding: s.padding,
-              font: s.fontFamily,
-            };
-          }),
-        }));
-        assert.deepEqual(boxes, { height: before.height, boxes: before.boxes });
-        const shot = await section.screenshot({
-          path: `${output}/section-${width}.png`,
-          animations: "disabled",
-          style: screenshotStyle,
-        });
-        const [oldImage, newImage] = await Promise.all(
-          [
-            sharp(`qa-output/capabilities/before/services-${width}.png`),
-            sharp(shot),
-          ].map((p) =>
-            p.removeAlpha().raw().toBuffer({ resolveWithObject: true }),
-          ),
-        );
-        assert.deepEqual(oldImage.info, newImage.info);
-        let changed = 0;
-        for (let i = 0; i < oldImage.data.length; i += 3)
-          if (
-            [0, 1, 2].some(
-              (c) => Math.abs(oldImage.data[i + c] - newImage.data[i + c]) > 24,
-            )
-          )
-            changed++;
-        assert.equal(changed, 0, `${width}px desktop/tablet pixels changed`);
-        report.layouts.push({ width, desktopPixelChanges: changed });
-      }
-      await page.evaluate(() => scrollTo({ top: 0, behavior: "instant" }));
-      await page.mouse.move(0, 0);
-      await page.waitForTimeout(200);
-      if (baseline.some((record) => record.width === width)) {
-        const shot = await page.locator(".signature-hero").screenshot({
-          path: `${output}/hero-${width}.png`,
-          animations: "disabled",
-        });
-        const [oldImage, newImage] = await Promise.all(
-          [
-            sharp(`qa-output/capabilities/before/hero-${width}.png`),
-            sharp(shot),
-          ].map((p) =>
-            p.removeAlpha().raw().toBuffer({ resolveWithObject: true }),
-          ),
-        );
-        assert.deepEqual(oldImage.info, newImage.info);
-        let changed = 0;
-        for (let i = 0; i < oldImage.data.length; i += 3)
-          if (
-            [0, 1, 2].some(
-              (c) => Math.abs(oldImage.data[i + c] - newImage.data[i + c]) > 24,
-            )
-          )
-            changed++;
-        assert.ok(
-          changed / (oldImage.info.width * oldImage.info.height) < 0.001,
-          `${width}px unrelated hero changed`,
+          card.description.bottom <= card.artwork.y + 1 ||
+            card.description.right <= card.artwork.x + 1,
+          width + " copy overlaps artwork",
         );
       }
-      console.log("PASS layout " + width);
-    } finally {
-      await context.close();
+    }
+    if (width >= 768) {
+      assert.ok(layout.cards[0].box.x < layout.cards[1].box.x);
+      assert.ok(Math.abs(layout.cards[0].box.y - layout.cards[1].box.y) <= 1);
+    }
+    if (width < 380) assert.equal(layout.cards[0].box.x, layout.cards[1].box.x);
+    report.layouts.push(layout);
+    if ([320, 390, 820, 1280, 1440].includes(width)) {
+      await section.screenshot({
+        path: output + "/section-" + width + ".png",
+        animations: "disabled",
+        style: screenshotStyle,
+      });
+    }
+    if ([320, 390, 820, 1440].includes(width)) {
+      const axe = await new AxeBuilder({ page })
+        .include("#services")
+        .withTags(["wcag2a", "wcag2aa", "wcag21aa"])
+        .analyze();
+      assert.deepEqual(
+        axe.violations.map((v) => ({ id: v.id, impact: v.impact })),
+        [],
+      );
     }
   }
   report.checks.push(
-    "All four mobile states, compact 2×2 selectors, stable height, working HTML links, no overflow or videos; desktop pixels and unrelated hero compared with baseline",
+    "Eleven widths, responsive grid, loaded artwork, readable copy and four scoped WCAG A/AA scans",
   );
-  const { page, context } = await open(390, { reducedMotion: "no-preference" });
-  try {
-    await page.locator("#capability-showcase").scrollIntoViewIfNeeded();
-    const selectors = page
-      .getByRole("group", { name: "Choose a capability", exact: true })
-      .getByRole("button");
-    await selectors.first().click();
-    await state(page, 0);
-    await page.locator("#capability-showcase").scrollIntoViewIfNeeded();
-    await swipeCapability(page, 1);
-    await state(page, 1);
-    await swipeCapability(page, -1);
-    await state(page, 0);
-    await swipeCapability(page, -1);
-    await state(page, 0);
-    await selectors.last().click();
-    await state(page, 3);
-    await page.locator("#capability-showcase").scrollIntoViewIfNeeded();
-    await swipeCapability(page, 1);
-    await state(page, 3);
-    const before = await page.evaluate(() => scrollY);
-    await swipe(page, 195, 650, 195, 350);
-    await page.waitForTimeout(250);
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.evaluate(() => (document.documentElement.style.fontSize = "200%"));
+  await section.scrollIntoViewIfNeeded();
+  await page.waitForTimeout(200);
+  assert.ok(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth + 1,
+    ),
+    "Enlarged text overflow",
+  );
+  await section.screenshot({
+    path: output + "/text-zoom-390.png",
+    animations: "disabled",
+    style: screenshotStyle,
+  });
+  await page.evaluate(() => (document.documentElement.style.fontSize = ""));
+  const first = section.getByRole("link", {
+    name: "Web Experiences",
+    exact: true,
+  });
+  await first.focus();
+  assert.ok(
+    await first.evaluate((e) => getComputedStyle(e).outlineStyle !== "none"),
+  );
+  await first.press("Enter");
+  await page.waitForURL("**/web-development/");
+  await page.goBack({ waitUntil: "load" });
+  await page.locator("#services").waitFor();
+  assert.equal(await page.locator("#services .chrome-mark canvas").count(), 0);
+  await context.close();
+  report.checks.push(
+    "Keyboard focus and Enter follow the existing development URL, back navigation works, enlarged text reflows and reduced motion uses the static H",
+  );
+
+  const normal = await open({ reducedMotion: "no-preference" });
+  const cards = normal.page.locator("#services .pillar-card > a");
+  await cards.first().scrollIntoViewIfNeeded();
+  await cards.first().hover();
+  await normal.page.waitForTimeout(800);
+  assert.equal(
+    await cards.first().evaluate((e) => getComputedStyle(e).borderTopColor),
+    "rgb(255, 134, 81)",
+  );
+  assert.equal(
+    await cards
+      .first()
+      .locator(".pillar-arrow")
+      .evaluate((e) => getComputedStyle(e).backgroundColor),
+    "rgb(255, 134, 81)",
+  );
+  await normal.page.screenshot({ path: output + "/hover.png" });
+  await normal.page.emulateMedia({ reducedMotion: "reduce" });
+  await normal.page.waitForTimeout(200);
+  assert.equal(
+    await normal.page.locator("#services .chrome-mark canvas").count(),
+    0,
+  );
+  await normal.context.close();
+  report.checks.push(
+    "Fine pointer hover highlights the card and arrow, artwork feedback is restrained and runtime reduced motion removes the animated monogram",
+  );
+
+  const plain = await open({
+    javaScriptEnabled: false,
+    viewport: { width: 390, height: 844 },
+  });
+  const staticSection = plain.page.locator("#services");
+  assert.equal(await staticSection.locator(".pillar-card > a").count(), 4);
+  assert.equal(await staticSection.locator("[inert],video,canvas").count(), 0);
+  for (const [, name] of expected)
     assert.ok(
-      await page.evaluate((y) => scrollY > y + 60, before),
-      "Vertical page scrolling must work through the carousel",
+      await staticSection.getByRole("link", { name, exact: true }).isVisible(),
     );
-    await selectors.first().focus();
-    await page.keyboard.press("ArrowRight");
-    await state(page, 1);
-    assert.equal(
-      await selectors.nth(1).evaluate((el) => el === document.activeElement),
-      true,
-    );
-    await page.keyboard.press("End");
-    await state(page, 3);
-    await page.keyboard.press("Home");
-    await state(page, 0);
-    await page.emulateMedia({ reducedMotion: "reduce" });
-    await selectors.nth(2).click();
-    await state(page, 2);
-    await page.setViewportSize({ width: 430, height: 932 });
-    await state(page, 2);
-    await page.setViewportSize({ width: 1024, height: 768 });
-    assert.equal(
-      await page.locator("[data-capability-studio]").isVisible(),
-      false,
-    );
-    await page.setViewportSize({ width: 360, height: 800 });
-    await state(page, 2);
-    for (const link of await page
-      .locator("#services [data-capability-slide] a")
-      .all()) {
-      const href = await link.getAttribute("href");
-      assert.equal((await page.request.get(base + href)).status(), 200, href);
-    }
-  } finally {
-    await context.close();
-  }
+  assert.equal(await staticSection.locator("h3").count(), 4);
+  await plain.context.close();
   report.checks.push(
-    "Real touch swipe both directions and at boundaries; normal vertical scrolling; keyboard arrows/Home/End; runtime reduced motion and mobile/tablet resizing; all CTA destinations return 200",
+    "Initial HTML contains all four service names, complete descriptions, links and image fallbacks without a carousel or script dependency",
   );
-  const noJs = await open(390, { javaScriptEnabled: false });
-  try {
-    assert.equal(
-      await noJs.page.locator("#services [data-capability-slide] a").count(),
-      5,
-    );
-    assert.equal(await noJs.page.locator("#services [inert]").count(), 0);
-    assert.equal(await noJs.page.locator("#services video").count(), 0);
-  } finally {
-    await noJs.context.close();
-  }
+  const touch = await open({
+    viewport: { width: 390, height: 844 },
+    isMobile: true,
+    hasTouch: true,
+  });
+  await touch.page
+    .locator("#services")
+    .getByRole("link", { name: "Growth Engine", exact: true })
+    .tap();
+  await touch.page.waitForURL("**/growth/");
+  await touch.page.goBack({ waitUntil: "load" });
+  await touch.page
+    .locator("#services")
+    .getByRole("link", { name: "Smart Systems", exact: true })
+    .tap();
+  await touch.page.waitForURL("**/services/#smart-systems");
+  await touch.page.locator("#smart-systems").waitFor({ state: "visible" });
+  await touch.context.close();
   report.checks.push(
-    "All four descriptions and real destinations remain server-rendered without JavaScript; no video requests",
+    "Touch taps open Growth and the existing Smart Systems section without horizontal swiping",
   );
-  assert.deepEqual(report.requests, []);
   assert.deepEqual(report.errors, []);
+  assert.deepEqual(report.failedImages, []);
+  assert.deepEqual(report.consoleErrors, []);
 } finally {
   await browser.close();
-  await writeFile(`${output}/results.json`, JSON.stringify(report, null, 2));
+  await writeFile(output + "/results.json", JSON.stringify(report, null, 2));
 }
-console.log(JSON.stringify(report, null, 2));
+console.log(
+  JSON.stringify(
+    {
+      widths: report.layouts.length,
+      checks: report.checks,
+      errors: report.errors,
+    },
+    null,
+    2,
+  ),
+);

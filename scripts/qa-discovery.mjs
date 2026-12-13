@@ -171,12 +171,8 @@ try {
   ]);
   await page.goto(base, { waitUntil: "networkidle" });
   await page
-    .getByRole("group", { name: "Choose a capability" })
-    .getByRole("button", { name: "Growth Engine", exact: true })
-    .click();
-  await page
-    .locator("[data-capability-studio]")
-    .getByRole("link", { name: "Explore Growth Engine", exact: true })
+    .locator("#services")
+    .getByRole("link", { name: "Growth Engine", exact: true })
     .click();
   await page.waitForURL("**/growth/");
   const scope = page.locator(".growth-workstream summary").first();

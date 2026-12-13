@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { ResponsiveImage } from "@/components/seo/ResponsiveImage";
 
 export function ChromeMark() {
   const host = useRef<HTMLDivElement>(null);
@@ -39,10 +40,29 @@ export function ChromeMark() {
           target.appendChild(renderer.domElement);
           target.classList.add("has-canvas");
           const mark = new T.Group();
+          // Fine relief gives the existing H a matte, mineral surface.
+          const grain = document.createElement("canvas");
+          grain.width = grain.height = 128;
+          const grainContext = grain.getContext("2d");
+          let relief: InstanceType<typeof T.CanvasTexture> | undefined;
+          if (grainContext) {
+            const pixels = grainContext.createImageData(128, 128);
+            let seed = 17;
+            for (let i = 0; i < pixels.data.length; i += 4) {
+              seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+              const value = 105 + (seed % 46);
+              pixels.data[i] = pixels.data[i + 1] = pixels.data[i + 2] = value;
+              pixels.data[i + 3] = 255;
+            }
+            grainContext.putImageData(pixels, 0, 0);
+            relief = new T.CanvasTexture(grain);
+          }
           const material = new T.MeshStandardMaterial({
-            color: 0xaaaaaa,
-            metalness: 0.85,
-            roughness: 0.26,
+            color: 0xe7d3b8,
+            metalness: 0,
+            roughness: 0.96,
+            bumpMap: relief,
+            bumpScale: 0.018,
           });
           const geometry = new T.BoxGeometry(0.52, 2.4, 0.6);
           const horizontal = new T.BoxGeometry(1.7, 0.52, 0.6);
@@ -52,22 +72,11 @@ export function ChromeMark() {
             mark.add(mesh);
           });
           mark.add(new T.Mesh(horizontal, material));
-          const edges = new T.EdgesGeometry(geometry);
-          const edgeMaterial = new T.LineBasicMaterial({
-            color: 0xeeeeee,
-            transparent: true,
-            opacity: 0.48,
-          });
-          [-0.85, 0.85].forEach((x) => {
-            const edge = new T.LineSegments(edges, edgeMaterial);
-            edge.position.x = x;
-            mark.add(edge);
-          });
-          scene.add(mark, new T.AmbientLight(0xffffff, 1.7));
-          const key = new T.DirectionalLight(0xffffff, 7);
+          scene.add(mark, new T.AmbientLight(0xfff4e4, 0.8));
+          const key = new T.DirectionalLight(0xffedd7, 2.2);
           key.position.set(-3, 4, 5);
           scene.add(key);
-          const rim = new T.DirectionalLight(0xadb9c4, 4);
+          const rim = new T.DirectionalLight(0xffd2a3, 0.6);
           rim.position.set(3, -2, 1);
           scene.add(rim);
           let px = 0,
@@ -119,9 +128,8 @@ export function ChromeMark() {
             document.removeEventListener("visibilitychange", start);
             geometry.dispose();
             horizontal.dispose();
-            edges.dispose();
             material.dispose();
-            edgeMaterial.dispose();
+            relief?.dispose();
             renderer.dispose();
             renderer.domElement.remove();
             target.classList.remove("has-canvas");
@@ -151,7 +159,12 @@ export function ChromeMark() {
   }, []);
   return (
     <div className="chrome-mark" ref={host} aria-hidden="true">
-      <span>H</span>
+      <ResponsiveImage
+        src="/images/services/editorial/hamid-monogram.webp"
+        alt=""
+        width={365}
+        height={226}
+      />
     </div>
   );
 }
