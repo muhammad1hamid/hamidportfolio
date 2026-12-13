@@ -183,7 +183,11 @@ export function WebsitePlanner({ siteKey }: { siteKey: string | null }) {
           A starting direction, not a quote. Scope, price and timing are agreed
           after a conversation.
         </p>
-        <h3>What to work through</h3>
+        <h3>
+          {input.goal === growthGoal
+            ? "What to work through"
+            : "Website project readiness checklist"}
+        </h3>
         <ul className="plain-list">
           {plan.checklist.map((item) => (
             <li key={item}>{item}</li>

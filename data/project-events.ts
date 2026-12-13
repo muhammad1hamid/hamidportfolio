@@ -10,6 +10,7 @@ const entries = [
   "project_related",
   "agency_proof",
   "growth_evidence",
+  "web_development_evidence",
 ] as const;
 const destinations = [
   "screens",

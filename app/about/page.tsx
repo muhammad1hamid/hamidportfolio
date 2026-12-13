@@ -15,7 +15,7 @@ import styles from "@/components/about/AboutPage.module.css";
 const title = "The person behind the work.";
 const intro = `I’m ${site.personName}, an independent developer and the founder of ElevateX. I work from Pakistan with businesses and agencies worldwide.`;
 export const metadata = pageMeta(
-  "About Hamid — Independent Developer & ElevateX Founder",
+  "About Muhammad Hamid | Independent Developer & Founder",
   "Meet Muhammad Hamid, a Pakistan-based developer and ElevateX founder working across websites, search and AI visibility, and automation.",
   "/about/",
 );

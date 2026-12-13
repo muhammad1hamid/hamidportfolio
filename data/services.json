@@ -308,37 +308,68 @@
   {
     "slug": "web-development",
     "name": "Web development",
-    "title": "Web Developer for Islamabad Businesses | Hamid",
-    "description": "Custom website development for Islamabad businesses: inspect Hamid’s demos, compare scope and costs, and discuss a mobile-friendly website with a clear enquiry path.",
-    "intro": "I build business websites that explain what you offer and give visitors a clear next step. Projects bring content, visual direction and practical functionality together, with attention to mobile screens and the everyday work behind the site.",
-    "problem": "A good-looking homepage is only part of the job. Visitors also need to understand the service, trust the information and find a way to enquire. The site needs an agreed content structure, reliable contact paths and a plan for updates after launch.",
-    "audience": "Independent businesses, creative professionals and agencies looking for a technical partner. I work from Pakistan with remote clients; project discussions can include businesses in Islamabad, Rawalpindi and other markets without requiring an office visit.",
+    "title": "Web Developer in Islamabad | Muhammad Hamid",
+    "description": "Muhammad Hamid is an independent web developer serving Islamabad businesses with custom websites, landing pages and practical digital experiences. Explore real work and discuss your project.",
+    "intro": "I’m Muhammad Hamid, an independent web developer based in Pakistan. I build custom websites and landing pages for businesses in Islamabad and work with agencies worldwide. We start with what your customers need to find, compare or do.",
+    "problem": "A customer finds your service on a phone. Can they tell what’s included, check an example and reach the right person? I use that journey to plan the pages, navigation and enquiry form.",
+    "audience": "A small business may need a few service pages and a reliable way to request a quote. An agency may already have the designs and need a developer to build, test and hand over the site.",
     "features": [
-      "A page structure built around your actual offer",
-      "Responsive layouts with practical mobile navigation",
-      "Portfolio, collection or service content as appropriate",
-      "Enquiry paths, page metadata and launch checks"
+      "Business websites with service pages, mobile navigation and a clear way to enquire.",
+      "Landing pages for one offer, with supporting evidence and a focused call to action.",
+      "Custom interfaces for collections, property filters or booking requests, with integrations agreed separately.",
+      "Improvements to an existing site, from clearer copy and faster images to accessible forms and redirects."
     ],
     "flow": [
-      "Agree on the audience, page list, content and project scope.",
-      "Develop a visual direction and representative page layouts.",
-      "Build the site and connect the agreed forms or contact routes.",
-      "Review accessibility, mobile use and deployment before handover."
+      "Discover who the site serves and walk through one real customer task.",
+      "Define the pages, content owners, costs, review points and exclusions in writing.",
+      "Design and build the agreed layouts, forms and connections.",
+      "Check mobile screens, keyboard access, enquiry delivery, page titles and search access.",
+      "Launch, verify the public URLs and hand over account access, editing notes and agreed support."
     ],
-    "example": "The portfolio includes bridal, jewellery, photography, creative and service websites. Open their live demos and desktop/mobile previews to assess the visual direction and enquiry journeys. Detailed overviews cover visible features without claiming unverified conversion results.",
-    "integration": "The framework and hosting are selected for the site's needs. This portfolio uses Next.js and static rendering; a client project may require a different setup. Payments, ecommerce and editable content are scoped separately when needed.",
+    "example": "For a property listing, a buyer should be able to filter by location, revisit a shortlist and ask about a specific home. Before building a form, agree which property reference should reach the agent and what the buyer sees if delivery fails.",
+    "integration": "A link to a booking provider is a smaller job than syncing availability. We’ll check who owns the provider account, which data must travel and who can fix a failed request. Editing tools, dashboards, payments and ongoing automation need their own scope.",
     "faqs": [
       {
-        "q": "How much does a business website cost?",
-        "a": "The page count, content, visual complexity, editing needs and integrations determine the quote. Share an outline or references for a scoped proposal rather than a guessed price."
+        "q": "Do you work with businesses in Islamabad?",
+        "a": "Yes. We can review your current website, agree a brief and check the build remotely. If a project needs an in-person discussion, we can arrange a time and place in advance."
       },
       {
-        "q": "How long does development take?",
-        "a": "A schedule follows discovery and depends on content readiness, functionality and review rounds. A fixed delivery promise is not made before the scope is agreed."
+        "q": "Are you based in Islamabad?",
+        "a": "I’m based in Pakistan. Islamabad is a market I serve, and I also work remotely with businesses and agencies worldwide."
       },
       {
-        "q": "Can you work with an agency?",
-        "a": "Yes. I work directly with businesses and alongside agencies needing a technical partner. Responsibilities and communication are agreed for each project."
+        "q": "Can you build a website for a small business?",
+        "a": "Yes. Start with the services customers ask about most, examples they can inspect and one way to request a quote. Add a catalogue or booking system when there’s a clear need."
+      },
+      {
+        "q": "How much does a business website cost in Islamabad?",
+        "a": "The quote depends on page types, design, content preparation, editing access and integrations. Send a page list and an example of the enquiry you want to receive. Ask for recurring costs and support to be listed separately.",
+        "links": [
+          {
+            "label": "Compare website costs",
+            "href": "/blog/what-affects-website-cost/"
+          }
+        ]
+      },
+      {
+        "q": "Do you work with marketing agencies?",
+        "a": "Yes. I can build from approved designs or work under an agency’s brand. We agree on review rounds, client communication, confidentiality and handover before work starts.",
+        "links": [
+          {
+            "label": "See how agency projects work",
+            "href": "/for-agencies/"
+          }
+        ]
+      },
+      {
+        "q": "Can you help with SEO and AI search visibility?",
+        "a": "Yes. A website build can include crawlable pages, descriptive titles and internal links. Growth Engine covers deeper search reviews, clearer answers and measurement. Search engines and AI systems decide which pages to show or cite.",
+        "links": [
+          {
+            "label": "Explore Growth Engine",
+            "href": "/growth/"
+          }
+        ]
       }
     ],
     "related": [

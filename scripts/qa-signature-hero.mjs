@@ -68,7 +68,7 @@ const header = (page) =>
 const fit = (box, height) =>
   box && box.y >= 0 && box.y + box.height <= height + 1;
 const serviceLinks = [
-  ["Web Experiences", "/services/#web-experiences"],
+  ["Web Experiences", "/web-development/"],
   ["Growth Engine", "/growth/"],
   ["Smart Systems", "/services/#smart-systems"],
 ];

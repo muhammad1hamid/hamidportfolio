@@ -146,9 +146,11 @@
       },
       {
         "id": "compare",
-        "heading": "Compare proposals against the same brief",
+        "heading": "How do I compare website quotes for an Islamabad business?",
         "paragraphs": [
-          "Use the same list of pages, content and features when discussing proposals. Ask what is included, what is excluded and what depends on your team. Clarify feedback rounds and acceptance checks instead of assuming they are identical across quotes."
+          "Give every developer the same list of pages and one customer task to quote. For example, a clinic in Islamabad could ask for an appointment request that staff confirm by phone. An estimate for a live calendar with cancellation and rescheduling covers a different job.",
+          "Ask for a build subtotal and a separate list of recurring charges, with currency and renewal dates. Compare the first year on the same basis. Include domain, hosting, licences and agreed maintenance once, checking which charges are already in the build.",
+          "Test a change before signing. If you later need online deposits or a shop, who estimates the extra work, who approves it and what happens to the launch date?"
         ],
         "items": [
           "What will be delivered and how will it be checked?",
@@ -201,7 +203,7 @@
       }
     ],
     "sources": [],
-    "modified": "2026-12-07"
+    "modified": "2026-12-13"
   },
   {
     "slug": "chatbot-human-handover",

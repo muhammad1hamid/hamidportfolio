@@ -2,7 +2,11 @@
   "web-development": {
     "comparisonHeading": "Template, redesign or custom build?",
     "comparisonAnswer": "Use a template when its structure fits the offer and your team can maintain it. Improve an existing site when the platform is sound and the problem is specific. Consider a custom build when the visitor journey, integrations or editing requirements need a different structure. Review the current site before deciding.",
-    "headers": ["Approach", "When it fits", "Check before committing"],
+    "headers": [
+      "Approach",
+      "When it fits",
+      "Check before committing"
+    ],
     "rows": [
       [
         "Adapt a template",
@@ -28,14 +32,14 @@
       {
         "id": "website-timeline",
         "question": "How long does a custom website take?",
-        "answer": "A useful schedule follows an agreed scope, approved content and confirmed integration access. The page types, custom interactions, review rounds and migration work determine the stages. Share your target launch date and identify who approves each stage; we can then agree a schedule rather than promise the same turnaround for every website.",
+        "answer": "The schedule depends on page types, content readiness, integrations, migration and review rounds. Share your target date and who can approve each stage. We’ll agree milestones before development begins.",
         "href": "/plan/",
         "label": "Prepare a scope and target date"
       },
       {
         "id": "existing-design",
         "question": "Can you build from an existing design?",
-        "answer": "Yes. Share the design files, mobile layouts, font and image licenses, and notes for interactive states. We can identify missing screens, content and integration requirements before estimating development. For agency work, the scope also needs to state who approves changes and how review and handover will work.",
+        "answer": "Yes. Share the files, mobile layouts, licensed fonts and images, and notes for interactions. I’ll identify missing states, such as an empty search or a failed form submission, before estimating the build.",
         "href": "/for-agencies/",
         "label": "See the agency collaboration approach"
       },

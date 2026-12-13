@@ -49,6 +49,31 @@ await writeFile(
   "out/_headers",
   `/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n${noindex ? "  X-Robots-Tag: noindex, nofollow\n" : ""}/labs/automation-architect/studio/*\n  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet\n  Cache-Control: no-store\n/_next/static/*\n  Cache-Control: public, max-age=31536000, immutable\n/images/*\n  Cache-Control: public, max-age=86400, must-revalidate\n/images/social/*\n  Cache-Control: public, max-age=31536000, immutable\n`,
 );
+// Next on Windows can export nested route segments using backslashes as
+// directories. The browser requests the same dotted names as a Linux build.
+async function addSegmentAliases(directory, target, prefix = "") {
+  for (const entry of await readdir(directory, { withFileTypes: true })) {
+    const file = path.join(directory, entry.name);
+    if (entry.isDirectory()) {
+      if (target || entry.name.startsWith("__next.")) {
+        await addSegmentAliases(
+          file,
+          target ?? directory,
+          prefix + entry.name + ".",
+        );
+      } else {
+        await addSegmentAliases(file);
+      }
+    } else if (prefix && entry.name.endsWith(".txt")) {
+      await writeFile(
+        path.join(target, prefix + entry.name),
+        await readFile(file),
+      );
+    }
+  }
+}
+if (path.sep === "\\") await addSegmentAliases("out");
+
 const br = promisify(brotliCompress),
   gz = promisify(gzip);
 let count = 0;

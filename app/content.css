@@ -171,6 +171,11 @@
   grid-template-columns: repeat(4, 1fr);
   gap: 25px;
 }
+@media (min-width: 1100px) {
+  .content-steps.website-steps {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
 .content-steps li {
   padding-top: 20px;
   border-top: 1px solid var(--line);

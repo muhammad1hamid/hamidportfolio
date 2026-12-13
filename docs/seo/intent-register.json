@@ -342,12 +342,12 @@
     "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"
   },
   "/web-development/": {
-    "primaryIntent": "Commission or improve a business website",
+    "primaryIntent": "Compare, commission or improve a business website for an Islamabad business",
     "primaryKeyword": "web developer in Islamabad",
     "supportingTerms": [
-      "What changes the scope of a website?",
-      "A website project for your Islamabad business.",
-      "The problem to solve"
+      "Choosing an independent web developer",
+      "Custom business websites and redesigns",
+      "Website scope, ownership and handover"
     ],
     "contentCompleteness": "Scope/answer and relevant next action present in initial HTML; no word-count ranking threshold",
     "recommendation": "Retain URL and intent; improve only with actual search/lead or first-hand evidence"

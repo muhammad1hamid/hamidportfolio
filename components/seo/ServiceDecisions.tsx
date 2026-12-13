@@ -10,22 +10,30 @@ const decisions: Record<
   }
 > = {
   "web-development": {
-    title: "What changes the scope of a website?",
+    title:
+      "How to choose the best web developer in Islamabad for your project.",
     intro:
-      "Page types, content preparation, editing access and external connections determine the work. A clear brief lets us discuss price and timing against your actual requirements.",
+      "Choose someone who can show you a similar customer journey, explain the trade-offs and put responsibilities in writing. Give each developer the same brief and compare their answers to these eight questions.",
     questions: [
-      "Which visitors and enquiries should the site serve?",
-      "Who supplies copy, images and approvals?",
-      "Will your team edit content, and how often?",
-      "Are bookings or payments links, embeds or full integrations?",
+      "Relevant work — Which similar site can I try, and which parts did you build?",
+      "Scope — Who supplies content, how many revisions are included and what costs extra?",
+      "Mobile use — Can I find a service and request a quote on my own phone?",
+      "Search — How will you check page structure, titles, crawlability and speed at launch?",
+      "Ownership — Who controls the domain, hosting, source files, content and analytics accounts?",
+      "Enquiries — Can I complete the form by keyboard, correct an error and verify receipt?",
+      "Handover — Can my team edit a page, and who handles fixes after launch?",
+      "Evidence — Which examples are demos, and what records support client results or testimonials?",
     ],
     links: [
+      { label: "Compare quotes", href: "/blog/what-affects-website-cost/" },
       {
-        label: "Understand website cost factors",
-        href: "/blog/what-affects-website-cost/",
+        label: "Review handover checks",
+        href: "/insights/white-label-handover-checklist/",
       },
-      { label: "Explore the Bridal House demo", href: "/work/bridal-house/" },
-      { label: "Prepare a website brief", href: "/plan/" },
+      {
+        label: "Compare demo and client evidence",
+        href: "/insights/portfolio-demo-evidence/",
+      },
     ],
   },
   "landing-page-development": {

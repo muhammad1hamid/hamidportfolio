@@ -139,9 +139,9 @@ export function HumanBehindWork() {
             data-reveal
             data-reveal-delay="0.08"
           >
-            I’m Hamid. An independent developer who works closely with
-            businesses and agencies to build, improve and automate digital
-            products that create real impact.
+            I’m Muhammad Hamid, an independent developer in Pakistan. I work
+            with businesses and agencies worldwide on websites, search
+            visibility and automation.
           </p>
           <div className={styles.actions} data-reveal data-reveal-delay="0.12">
             <Link href="/about/" className={styles.cta}>

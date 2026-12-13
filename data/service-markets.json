@@ -7,33 +7,33 @@
       "hire web developer Islamabad",
       "best web developer in Islamabad"
     ],
-    "heading": "A website project for your Islamabad business.",
-    "summary": "I work directly with business owners and agency teams on websites that explain the offer and make enquiries easy. For an Islamabad project, we can begin remotely, and discuss an in-person meeting by arrangement. The useful starting point is your audience, content and the work the site needs to do.",
-    "costFactors": "Page types, copy and photography, editing access, custom interactions and integrations shape the quote. Ask whether hosting, domain renewal, provider subscriptions and later updates are included or separate. A dated proposal should state the scope, review stages and handover rather than rely on a per-page price alone.",
+    "heading": "How we’ll work together.",
+    "summary": "You discuss the brief, review pages and agree changes directly with me. I work from Pakistan with business owners in Islamabad and agency teams worldwide. We can review a working preview together online or arrange a project meeting in advance.",
+    "costFactors": "Count distinct layouts and decisions. Ten properties using one template may take less work than one booking page that checks live availability. Ask for a written breakdown of design, content, build, hosting, renewals and support.",
     "questions": [
       {
-        "question": "How do I choose the best web developer in Islamabad for my project?",
-        "answer": "Compare work you can inspect on your phone, ask who designed and developed it, and check what happens after an enquiry. Request a written scope covering content, revisions, account ownership, delivery and support. My portfolio labels demos and roles so you can judge the actual interface work.",
+        "question": "How can I judge whether a developer fits my project?",
+        "answer": "Ask the developer to walk you through one task on a similar site. Have them explain their role, what they would reuse for your audience and what you would need to supply. You’ll learn how they communicate before committing to a build.",
         "id": "choose-web-developer"
       },
       {
         "question": "Can an existing website be improved instead of replaced?",
-        "answer": "Yes. Share the current URL, what is not working and the action visitors should take. A review can separate content and contact-path fixes from changes that need development. Platform and hosting access determine which improvements are practical.",
+        "answer": "Often, yes. Start with the current URL and one specific problem. If enquiries fail on small screens, I’ll check the form and delivery path first. A rebuild makes sense when the existing platform cannot support the required changes.",
         "id": "improve-existing-site"
       }
     ],
     "evidence": [
       {
-        "label": "RealNet property website — design and development demo",
-        "href": "/work/realnet-property/"
+        "label": "About Muhammad Hamid",
+        "href": "/about/"
       },
       {
-        "label": "Lumora dental website — design and development demo",
-        "href": "/work/lumora-dental/"
+        "label": "Working with agencies",
+        "href": "/for-agencies/"
       },
       {
-        "label": "Compare website quote factors",
-        "href": "/blog/what-affects-website-cost/"
+        "label": "Prepare a website brief",
+        "href": "/plan/"
       }
     ]
   },

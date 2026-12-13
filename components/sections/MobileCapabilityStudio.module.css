@@ -52,7 +52,8 @@
   .mobileTitle > span,
   .mobileTitle > em {
     display: block;
-    white-space: nowrap;
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
 
   .mobileTitle > em {

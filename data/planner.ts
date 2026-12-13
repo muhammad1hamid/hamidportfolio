@@ -67,7 +67,8 @@ export function buildPlan(input: PlanInput) {
         "Record a baseline for available search and enquiry signals and agree when to check them again.",
       ]
     : [
-        "Define one main visitor action and the information needed before it.",
+        "Name your intended audience, the question they need answered and one action they should be able to complete.",
+        "Identify who controls the existing domain and hosting. List current URLs to keep or redirect. Leave passwords out of the brief.",
         `Prepare content for: ${pages || "the pages we agree during discovery"}.`,
         input.content === "Content ready"
           ? "Check image permissions, final copy and the person responsible for approval."
@@ -87,7 +88,9 @@ export function buildPlan(input: PlanInput) {
                 "List what your team will edit, how often and who needs access.",
             })[item] || "Review the integration scope.",
         ),
-        "Check the complete enquiry journey on mobile and desktop before launch.",
+        "Test an enquiry by keyboard and on a phone. Confirm the recipient, error recovery and receipt.",
+        "Check page titles, links, search access and load speed on a phone before launch. Retest the most important URLs after launch.",
+        "Name the handover owner and agree who will handle updates, renewals and support.",
       ];
   const websiteReason = landing
     ? "One offer and a small page scope can work as sections around one clear action."

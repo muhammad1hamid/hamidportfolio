@@ -6,7 +6,7 @@ const presentations = {
       "Purposeful websites, landing pages and digital experiences built with clarity and care.",
     tags: ["Design", "Development", "Performance"],
     primary: { label: "View examples", href: "/work/" },
-    secondary: { label: "Explore Web", href: "/services/#web-experiences" },
+    secondary: { label: "Explore Web", href: "/web-development/" },
   },
   "growth-engine": {
     description:

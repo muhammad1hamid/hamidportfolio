@@ -73,6 +73,9 @@ export function ServiceSectionLinks({ slug }: { slug: string }) {
       className="service-section-links related-links"
       aria-label="On this service page"
     >
+      {slug === "web-development" && (
+        <a href="#scope-decisions">Hiring checklist</a>
+      )}
       <a href="#service-market-title">Working in Islamabad</a>
       <a href="#quote-factors">Quote factors</a>
       <a href="#compare-approaches">Compare approaches</a>

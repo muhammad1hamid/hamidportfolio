@@ -22,9 +22,17 @@ export const pageMeta = (
   modifiedDate = articleDate,
 ): Metadata => {
   const preview = socialImageFor(path);
-  const socialTitle = path === "/" ? homepageSocial.title : title;
-  const socialDescription =
-    path === "/" ? homepageSocial.description : description;
+  const social =
+    path === "/"
+      ? homepageSocial
+      : path === "/web-development/"
+        ? {
+            title: "Web Developer in Islamabad — Muhammad Hamid",
+            description:
+              "Explore Muhammad Hamid’s website projects, compare build options and plan a custom website or landing page for your Islamabad business.",
+          }
+        : { title, description };
+  const { title: socialTitle, description: socialDescription } = social;
   const imageUrl = absolute(image || preview.image);
   const imageType = /\.png$/i.test(imageUrl) ? "image/png" : "image/jpeg";
   return {
@@ -69,7 +77,7 @@ export const pageMeta = (
       card: "summary_large_image",
       title: socialTitle,
       description:
-        path === "/" ? homepageSocial.twitterDescription : description,
+        path === "/" ? homepageSocial.twitterDescription : socialDescription,
       images: [{ url: imageUrl, alt: preview.alt }],
     },
   };
@@ -229,7 +237,11 @@ export function serviceSchema(
     serviceType,
     description: service.description,
     url: absolute(path),
-    provider: { "@id": absolute("/#organization") },
+    provider: {
+      "@id": absolute(
+        service.slug === "web-development" ? "/#person" : "/#organization",
+      ),
+    },
     areaServed: [
       { "@type": "City", name: site.serviceArea },
       { "@type": "Country", name: "Pakistan" },

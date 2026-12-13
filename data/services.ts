@@ -16,7 +16,7 @@ export const servicePillars = [
     action: "Build",
     summary:
       "Distinctive websites, focused landing pages and dashboards that make work easier.",
-    href: "/services/#web-experiences",
+    href: "/web-development/",
   },
   {
     id: "growth-engine",

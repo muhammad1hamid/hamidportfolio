@@ -12,6 +12,8 @@ import {
   ServiceSectionLinks,
 } from "@/components/seo/ServiceBuyerGuide";
 import { GrowthEngine } from "@/components/seo/GrowthEngine";
+import { WebDevelopmentWork } from "@/components/seo/WebDevelopmentWork";
+import { site } from "@/data/site";
 import { EditorialFAQ } from "@/components/ui/EditorialFAQ";
 
 export const dynamicParams = false;
@@ -36,13 +38,15 @@ export default async function ServicePage({
   if (!service) notFound();
   if (service.deliverables) return <GrowthEngine service={service} />;
   const path = `/${service.slug}/`;
+  const web = service.slug === "web-development";
   const contactHref = enquiryHref(serviceForPath(path), "services");
   return (
     <ContentPage
       path={path}
       title={service.heading}
       intro={service.intro}
-      label={service.name}
+      label={web ? "Independent web development" : service.name}
+      byline={web ? site.personName : undefined}
       mainEntity={`${path}#service`}
       fullWidthSections
       crumbs={[
@@ -52,15 +56,19 @@ export default async function ServicePage({
     >
       <div className="content-actions hero-page-actions">
         <Link className="button button-accent" href={contactHref}>
-          Discuss this service ↗
+          {web ? "Discuss your project" : "Discuss this service"} ↗
         </Link>
         <Link className="text-link" href="/work/">
-          Explore actual website work ↗
+          {web ? "Explore selected work" : "Explore actual website work"} ↗
         </Link>
       </div>
       <ServiceSectionLinks slug={service.slug} />
-      <ServiceDecisions slug={service.slug} />
-      <ServiceLocalContext slug={service.slug} />
+      {web ? null : (
+        <>
+          <ServiceDecisions slug={service.slug} />
+          <ServiceLocalContext slug={service.slug} />
+        </>
+      )}
       <div className="content-two-columns">
         <section>
           <h2 id="problem">The problem to solve</h2>
@@ -73,7 +81,11 @@ export default async function ServicePage({
       </div>
       <section className="content-section">
         <span className="eyebrow">An agreed scope</span>
-        <h2 id="service-scope">What we can build around.</h2>
+        <h2 id="service-scope">
+          {web
+            ? "What I build for Islamabad businesses."
+            : "What we can build around."}
+        </h2>
         <ul className="feature-grid">
           {service.features.map((feature, i) => (
             <li key={feature}>
@@ -83,9 +95,16 @@ export default async function ServicePage({
           ))}
         </ul>
       </section>
+      {web && (
+        <>
+          <WebDevelopmentWork />
+          <ServiceDecisions slug={service.slug} />
+          <ServiceLocalContext slug={service.slug} />
+        </>
+      )}
       <section className="content-section">
         <h2 id="delivery-process">How the work moves forward</h2>
-        <ol className="content-steps">
+        <ol className={web ? "content-steps website-steps" : "content-steps"}>
           {service.flow.map((step, i) => (
             <li key={step}>
               <span aria-hidden="true">0{i + 1}</span>
@@ -93,6 +112,16 @@ export default async function ServicePage({
             </li>
           ))}
         </ol>
+        {web && (
+          <div className="related-links">
+            <Link href="/insights/mobile-website-launch-checklist/">
+              Mobile launch checks ↗
+            </Link>
+            <Link href="/blog/business-website-brief/">
+              Website brief guide ↗
+            </Link>
+          </div>
+        )}
       </section>
       <div className="content-two-columns">
         <section>
@@ -104,8 +133,7 @@ export default async function ServicePage({
           <p>{service.integration}</p>
         </section>
       </div>
-      {service.slug === "web-development" ||
-      service.slug === "landing-page-development" ? (
+      {web ? null : service.slug === "landing-page-development" ? (
         <aside className="content-proof">
           <h2 id="project-examples">
             See the work, then discuss your direction.
@@ -120,11 +148,6 @@ export default async function ServicePage({
           <Link href="/testimonials/" className="text-link">
             Watch client video testimonials ↗
           </Link>
-          {service.slug === "web-development" && (
-            <Link href="/insights/hamid-intro-motion/" className="text-link">
-              Read how the HAMID intro works ↗
-            </Link>
-          )}
         </aside>
       ) : (
         <aside className="content-proof">
@@ -143,7 +166,11 @@ export default async function ServicePage({
       <ServiceBuyerGuide slug={service.slug} />
       <EditorialFAQ
         context={service.slug}
-        items={service.faqs.map((faq) => ({ question: faq.q, answer: faq.a }))}
+        items={service.faqs.map((faq) => ({
+          question: faq.q,
+          answer: faq.a,
+          links: "links" in faq ? faq.links : undefined,
+        }))}
       />
       <section className="content-section">
         <h2 id="connected-services">Connected services</h2>
@@ -160,7 +187,8 @@ export default async function ServicePage({
       </section>
       <ProjectCta contactHref={contactHref} />
       <p className="article-byline">
-        Scope discussed with <Link href="/about/">Hamid</Link> ·{" "}
+        Scope discussed with{" "}
+        <Link href="/about/">{web ? site.personName : "Hamid"}</Link> ·{" "}
         <Link href="/answers/">Project questions</Link> ·{" "}
         <Link href="/editorial-policy/">Content standards</Link>
       </p>

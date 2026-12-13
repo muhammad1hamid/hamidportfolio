@@ -179,7 +179,11 @@ try {
     .getByRole("link", { name: "Explore Growth Engine", exact: true })
     .click();
   await page.waitForURL("**/growth/");
+  const scope = page.locator(".growth-workstream summary").first();
+  await scope.waitFor();
+  await scope.click();
   await page.locator(".growth-workstream h3").first().waitFor();
+  await scope.click();
   assert.equal(await page.locator(".growth-workstream h3").count(), 5);
   assert.equal(
     await page.locator('[data-editorial-faq="growth"] [data-faq-item]').count(),
@@ -271,6 +275,8 @@ try {
         destination: "growth_contact",
         service: "growth_engine",
         page_path: "/growth/",
+        page_location: new URL("/growth/", base).href,
+        page_referrer: "",
       },
     ],
   );
@@ -282,6 +288,8 @@ try {
         scenario: "business",
         service: "growth_engine",
         page_path: "/growth/",
+        page_location: new URL("/growth/", base).href,
+        page_referrer: "",
       },
     ],
   );
@@ -301,6 +309,8 @@ try {
         context: "contact_composer",
         discovery_source: "unattributed",
         page_path: "/contact/",
+        page_location: new URL("/contact/", base).href,
+        page_referrer: "",
       },
     ],
   );
@@ -391,18 +401,19 @@ try {
   await plain.route(/https?:\/\/(?!localhost|127\.0\.0\.1)/, (route) =>
     route.abort(),
   );
+  const answers = JSON.parse(await readFile("data/answers.json", "utf8"));
   await htmlPage.goto(`${base}/answers/`);
   assert.equal(
     await htmlPage
       .locator('[data-editorial-faq="answers"] [role="region"]')
       .count(),
-    23,
+    answers.length,
   );
   assert.equal(
     await htmlPage
       .locator('[data-faq-group="Search & AI visibility"] [role="region"]')
       .count(),
-    3,
+    answers.filter((a) => a.group === "Search & AI visibility").length,
   );
   const auditPath = "/insights/portfolio-search-readiness/";
   await htmlPage.goto(base + auditPath);
@@ -458,6 +469,7 @@ try {
       .count(),
     8,
   );
+  await htmlPage.locator(".growth-workstream summary").nth(2).click();
   assert.match(await htmlPage.locator("main").innerText(), /AI Discovery/);
   await htmlPage
     .locator("summary")

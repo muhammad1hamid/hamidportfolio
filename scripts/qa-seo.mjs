@@ -19,6 +19,15 @@ const servicePaths = JSON.parse(
   await readFile("data/services.json", "utf8"),
 ).map((service) => `/${service.slug}/`);
 assert.equal(servicePaths.length, 11);
+const webPath = "/web-development/";
+assert.ok(paths.includes(webPath));
+assert.ok(
+  !paths.some(
+    (path) =>
+      /islamabad/.test(path) && /web-(developer|development)/.test(path),
+  ),
+  "Avoid competing Islamabad service slugs",
+);
 assert.ok(servicePaths.every((service) => paths.includes(service)));
 const browser = await chromium.launch({
   executablePath:
@@ -81,6 +90,71 @@ try {
     });
     try {
       assert.ok(record.title && record.description, "title/description");
+      if (
+        ["/", "/services/", "/about/", "/work/", "/case-studies/"].includes(
+          pathname,
+        )
+      ) {
+        assert.ok(
+          await page.locator('main a[href="/web-development/"]').count(),
+          "Direct service link in initial HTML",
+        );
+      }
+      if (pathname === "/") {
+        assert.match(await page.locator("main").innerText(), /Muhammad Hamid/i);
+      }
+      if (pathname === webPath) {
+        assert.equal(
+          record.title,
+          "Web Developer in Islamabad | Muhammad Hamid",
+        );
+        assert.match(
+          record.description,
+          /Muhammad Hamid.*independent web developer.*Islamabad/i,
+        );
+        assert.match(record.h1[0], /web development for Islamabad businesses/i);
+        assert.match(
+          await page.locator(".content-hero p").innerText(),
+          /Muhammad Hamid.*Pakistan/i,
+        );
+        assert.ok(
+          await page
+            .locator(
+              '.hero-page-actions a[href^="/contact/?"][href*="service=website"]',
+            )
+            .count(),
+          "Scoped enquiry link",
+        );
+        assert.equal(
+          await page.locator('[data-editorial-faq="web-development"]').count(),
+          1,
+        );
+        const cards = page.locator(".story-index-grid article[data-project]");
+        const count = await cards.count();
+        assert.ok(count >= 3 && count <= 5);
+        const proof = JSON.parse(
+          await readFile("data/demo-projects.json", "utf8"),
+        );
+        for (const card of await cards.all()) {
+          const id = await card.getAttribute("data-project");
+          const demo = proof[id];
+          assert.ok(
+            demo || id === "elevate-x",
+            "Check classification before adding evidence",
+          );
+          assert.equal(
+            await card.locator("[data-proof]").getAttribute("data-proof"),
+            demo ? "self-directed-demo" : "own-agency-website",
+          );
+          assert.ok(
+            (await card.innerText()).includes(
+              demo?.role ?? "Agency founder and website owner",
+            ),
+          );
+          assert.ok(await card.locator("img[alt]").first().getAttribute("alt"));
+          assert.ok(await card.locator(`a[href="/work/${id}/"]`).count());
+        }
+      }
       assert.equal(record.canonical, origin + pathname, "self canonical");
       assert.ok(!record.robots?.includes("noindex"), "indexable");
       assert.doesNotMatch(
@@ -94,14 +168,18 @@ try {
         record.ogTitle,
         pathname === "/"
           ? "Hamid — Web Development, SEO & AI Automation"
-          : record.title,
+          : pathname === "/web-development/"
+            ? "Web Developer in Islamabad — Muhammad Hamid"
+            : record.title,
         "OG title",
       );
       assert.equal(
         record.ogDescription,
         pathname === "/"
           ? "Independent developer building distinctive websites, improving search visibility, and creating practical AI systems for businesses."
-          : record.description,
+          : pathname === "/web-development/"
+            ? "Explore Muhammad Hamid’s website projects, compare build options and plan a custom website or landing page for your Islamabad business."
+            : record.description,
         "OG description",
       );
       assert.equal(record.ogUrl, record.canonical, "OG URL");
@@ -125,8 +203,11 @@ try {
       if (servicePaths.includes(pathname) || pathname === "/for-agencies/") {
         const service = nodes.find((node) => node["@type"] === "Service");
         assert.equal(service?.url, record.canonical, "Service canonical URL");
-        const provider =
-          pathname === "/for-agencies/" ? "person" : "organization";
+        const provider = ["/for-agencies/", "/web-development/"].includes(
+          pathname,
+        )
+          ? "person"
+          : "organization";
         assert.equal(service?.provider?.["@id"], `${origin}/#${provider}`);
         assert.equal(service?.mainEntityOfPage?.["@id"], webpage["@id"]);
         assert.equal(webpage.mainEntity?.["@id"], service["@id"]);
@@ -340,8 +421,19 @@ for (const name of [
   "Claude-User",
   "ClaudeBot",
   "PerplexityBot",
-])
-  assert.ok(robots.includes(`User-Agent: ${name}`), name);
+]) {
+  const group = robots
+    .split(/\r?\n\s*\r?\n/)
+    .find((block) => block.split(/\r?\n/).includes(`User-Agent: ${name}`));
+  assert.ok(group, name);
+  assert.match(group, /^Allow: \/\s*$/m, name);
+  for (const [, rule] of group.matchAll(/^Disallow:[ \t]*(\S+)/gm)) {
+    assert.ok(
+      !webPath.startsWith(rule) && !rule.includes("*"),
+      `${name} restriction requires review: ${rule}`,
+    );
+  }
+}
 assert.ok(robots.includes(`Sitemap: ${origin}/sitemap.xml`));
 for (const [source, target] of [
   ["/portfolio", "/work/"],

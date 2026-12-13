@@ -29,7 +29,10 @@ export default function WorkPage() {
           <p>
             Browse {projects.length} website experiences. Compare desktop and
             mobile captures, open live previews where available, or explore the
-            decisions behind a project.
+            decisions behind a project.{" "}
+            <Link className="text-link" href="/web-development/">
+              See how I build business websites ↗
+            </Link>
           </p>
           <Link className="archive-stories-link" href="/case-studies/">
             <span>

@@ -43,6 +43,7 @@ export function ContentPage({
   title,
   intro,
   label,
+  byline = "Hamid",
   crumbs,
   children,
   type,
@@ -54,6 +55,7 @@ export function ContentPage({
   title: string;
   intro: string;
   label: string;
+  byline?: string;
   crumbs?: Crumb[];
   children: React.ReactNode;
   type?: string;
@@ -66,7 +68,7 @@ export function ContentPage({
       <Breadcrumbs items={crumbs || [{ label, href: path }]} />
       <header className="content-hero">
         <span className="eyebrow">
-          <i className="accent-dot" /> {label} / Hamid
+          <i className="accent-dot" /> {label} / {byline}
         </span>
         <h1>{title}</h1>
         <p>{intro}</p>

@@ -135,6 +135,20 @@ try {
             one(data, "twitter:description"),
             design.home.twitterDescription,
           );
+        } else if (route === "/web-development/") {
+          assert.equal(
+            one(data, "og:title"),
+            "Web Developer in Islamabad — Muhammad Hamid",
+          );
+          assert.equal(
+            one(data, "og:description"),
+            "Explore Muhammad Hamid’s website projects, compare build options and plan a custom website or landing page for your Islamabad business.",
+          );
+          assert.equal(one(data, "twitter:title"), one(data, "og:title"));
+          assert.equal(
+            one(data, "twitter:description"),
+            one(data, "og:description"),
+          );
         } else {
           assert.equal(one(data, "og:title"), data.title);
           assert.equal(one(data, "og:description"), one(data, "description"));

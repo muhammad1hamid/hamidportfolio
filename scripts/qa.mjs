@@ -273,7 +273,7 @@ await check(
         items.map((item) => item.getAttribute("href")),
       ),
       [
-        "/services/#web-experiences",
+        "/web-development/",
         "/growth/",
         "/services/#smart-systems",
         "/services/#ai-conversations",
@@ -281,7 +281,13 @@ await check(
     );
     await links.first().focus();
     await page.keyboard.press("Enter");
-    await page.waitForURL("**/services/#web-experiences");
+    await page.waitForURL("**/web-development/");
+    await page
+      .getByRole("heading", {
+        name: "Web development for Islamabad businesses.",
+      })
+      .waitFor();
+    await page.goto(new URL("/services/#web-experiences", baseURL).href);
     const groups = page.locator("[data-service-grid] [data-category]");
     await groups.first().waitFor({ state: "visible" });
     assert.equal(await groups.count(), 4);

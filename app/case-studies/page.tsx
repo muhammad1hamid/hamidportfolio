@@ -52,7 +52,11 @@ export default function ProjectStoriesPage() {
             Self-directed demos show what a concept explores. Experience notes
             describe what visitors can inspect in a website or saved capture.
             ElevateX Lab is Hamid’s own official agency website. Business
-            outcomes need separate evidence.
+            outcomes need separate evidence. Read about{" "}
+            <Link className="text-link" href="/web-development/">
+              planning a website with Hamid
+            </Link>{" "}
+            to compare scope and handover.
           </p>
           <Link className="text-link" href="/editorial-policy/">
             Read the editorial standards <Arrow diagonal />
