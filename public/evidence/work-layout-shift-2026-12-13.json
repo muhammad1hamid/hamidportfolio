@@ -1,0 +1,148 @@
+{
+  "prepared": "2026-12-13",
+  "page": "https://itshamid.com/work/",
+  "scope": "Local lab comparisons of the gallery with reduced motion. Each phase used three fresh Chromium contexts per profile on each of six routes. These are individual Work page measurements, not field percentiles or measurements of the animated corridor.",
+  "method": "CPU is a slowdown factor, latency is in milliseconds and download is bytes per second. The article compares the maximum CLS and median LCP in each set of three. The final phase was the local candidate for the named release.",
+  "baseline": {
+    "date": "2026-12-10T11:01:39.114Z",
+    "commit": "cd706f1",
+    "conditions": "Cold browser contexts, measured with Chrome DevTools, reduced motion, external requests blocked",
+    "profiles": [
+      {
+        "name": "mobile",
+        "width": 390,
+        "height": 844,
+        "cpu": 4,
+        "latency": 150,
+        "download": 200000,
+        "mobile": true
+      },
+      {
+        "name": "desktop",
+        "width": 1440,
+        "height": 960,
+        "cpu": 1,
+        "latency": 40,
+        "download": 1250000,
+        "mobile": false
+      }
+    ],
+    "routes": [
+      "/",
+      "/web-development/",
+      "/work/",
+      "/work/realnet-property/",
+      "/insights/measure-whatsapp-enquiries/",
+      "/contact/"
+    ],
+    "workSamples": [
+      {
+        "profile": "mobile",
+        "run": 1,
+        "lcpMs": 1076,
+        "cls": 0.2557309169570799
+      },
+      {
+        "profile": "mobile",
+        "run": 2,
+        "lcpMs": 1060,
+        "cls": 0.2557309169570799
+      },
+      {
+        "profile": "mobile",
+        "run": 3,
+        "lcpMs": 2840,
+        "cls": 0.2557309169570799
+      },
+      {
+        "profile": "desktop",
+        "run": 1,
+        "lcpMs": 284,
+        "cls": 0.1513867127218364
+      },
+      {
+        "profile": "desktop",
+        "run": 2,
+        "lcpMs": 304,
+        "cls": 0.1513867127218364
+      },
+      {
+        "profile": "desktop",
+        "run": 3,
+        "lcpMs": 292,
+        "cls": 0.1513867127218364
+      }
+    ]
+  },
+  "final": {
+    "date": "2026-12-10T11:49:44.894Z",
+    "commit": "319a63b",
+    "conditions": "Cold browser contexts, measured with Chrome DevTools, reduced motion, external requests blocked",
+    "profiles": [
+      {
+        "name": "mobile",
+        "width": 390,
+        "height": 844,
+        "cpu": 4,
+        "latency": 150,
+        "download": 200000,
+        "mobile": true
+      },
+      {
+        "name": "desktop",
+        "width": 1440,
+        "height": 960,
+        "cpu": 1,
+        "latency": 40,
+        "download": 1250000,
+        "mobile": false
+      }
+    ],
+    "routes": [
+      "/",
+      "/web-development/",
+      "/work/",
+      "/work/realnet-property/",
+      "/insights/measure-whatsapp-enquiries/",
+      "/contact/"
+    ],
+    "workSamples": [
+      {
+        "profile": "mobile",
+        "run": 1,
+        "lcpMs": 1404,
+        "cls": 0
+      },
+      {
+        "profile": "mobile",
+        "run": 2,
+        "lcpMs": 1280,
+        "cls": 0
+      },
+      {
+        "profile": "mobile",
+        "run": 3,
+        "lcpMs": 1084,
+        "cls": 0.023815771391770466
+      },
+      {
+        "profile": "desktop",
+        "run": 1,
+        "lcpMs": 284,
+        "cls": 0.0006465305909207819
+      },
+      {
+        "profile": "desktop",
+        "run": 2,
+        "lcpMs": 300,
+        "cls": 0.0006465305909207819
+      },
+      {
+        "profile": "desktop",
+        "run": 3,
+        "lcpMs": 320,
+        "cls": 0.0006465305909207819
+      }
+    ]
+  }
+}

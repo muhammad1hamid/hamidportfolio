@@ -235,7 +235,9 @@ try {
           url.pathname,
         );
       if (
-        ["/robots.txt", "/sitemap.xml"].includes(url.pathname) ||
+        ["/robots.txt", "/sitemap.xml", "/image-sitemap.xml"].includes(
+          url.pathname,
+        ) ||
         isPublicEvidence
       ) {
         assets.add(url.pathname);

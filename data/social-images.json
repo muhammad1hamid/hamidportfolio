@@ -188,6 +188,27 @@
     "height": 630,
     "type": "image/jpeg"
   },
+  "/insights/website-chatbot-testing/": {
+    "image": "/images/social/hamid-insights-website-chatbot-testing-v2.jpg",
+    "alt": "Website Chatbot Testing With 10 Sample Questions. Ask twice. Test both. An orange speech bubble with a check mark, an ivory question bubble and a black stamp.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg"
+  },
+  "/insights/image-seo-audit/": {
+    "image": "/images/social/hamid-insights-image-seo-audit-v2.jpg",
+    "alt": "How to Run an Image SEO Audit Beyond Alt Text. Describe the image. An orange luggage tag hangs beside a stack of prints showing a sunlit arch in the sand.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg"
+  },
+  "/insights/react-hydration-layout-shift/": {
+    "image": "/images/social/hamid-insights-react-hydration-layout-shift-v2.jpg",
+    "alt": "Why a React Page Jumps After It Loads. Hold the space. An orange block slides out of a tower of cream blocks, leaving a rectangular gap.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg"
+  },
   "/insights/ai-generated-content-seo/": {
     "image": "/images/social/hamid-insights-ai-generated-content-seo-v2.jpg",
     "alt": "AI-Generated Content SEO: How to Add Original Value. AI can draft. Make it original. Bold black and orange lettering beside one tall orange pencil among grey pencils on a warm cream background.",

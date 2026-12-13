@@ -1,4 +1,37 @@
 {
+  "/insights/website-chatbot-testing/": {
+    "primaryIntent": "Check how a chatbot handles paraphrases, unsupported requests and escalation before launch",
+    "primaryKeyword": "website chatbot testing",
+    "supportingTerms": [
+      "chatbot test cases",
+      "FAQ answer quality",
+      "human handover testing"
+    ],
+    "contentCompleteness": "Worked example, primary sources, dated evidence and a contextual next step",
+    "recommendation": "Review when the underlying example or platform guidance changes"
+  },
+  "/insights/image-seo-audit/": {
+    "primaryIntent": "Audit an image in context and verify responsive files and search discovery",
+    "primaryKeyword": "image SEO audit",
+    "supportingTerms": [
+      "alt text examples",
+      "srcset width descriptors",
+      "image sitemap coverage"
+    ],
+    "contentCompleteness": "Worked example, primary sources, dated evidence and a contextual next step",
+    "recommendation": "Review when the underlying example or platform guidance changes"
+  },
+  "/insights/react-hydration-layout-shift/": {
+    "primaryIntent": "Diagnose and verify a layout shift after React starts on a static site",
+    "primaryKeyword": "React hydration layout shift",
+    "supportingTerms": [
+      "Cumulative Layout Shift",
+      "Chrome DevTools",
+      "reserve space for controls"
+    ],
+    "contentCompleteness": "Worked example, primary sources, dated evidence and a contextual next step",
+    "recommendation": "Review when the underlying example or platform guidance changes"
+  },
   "/": {
     "primaryIntent": "Find Hamid and choose website, search or automation support",
     "primaryKeyword": "Muhammad Hamid web developer",

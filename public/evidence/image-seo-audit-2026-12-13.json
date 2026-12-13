@@ -1,0 +1,72 @@
+{
+  "site": "https://itshamid.com",
+  "prepared": "2026-12-13",
+  "observed": "2026-12-10T17:32:59.819Z",
+  "scope": "Historical snapshot of this portfolio before the 13 December articles. Counts refer to separate units. This audit did not measure indexing, rankings or traffic.",
+  "before": {
+    "commit": "319a63b",
+    "imageUses": 254,
+    "empty": 66,
+    "findings": [
+      "/services/: empty alt without decorative/named-group context on /images/services/hero-hamid-sculpture.webp",
+      "/images/hamid-hero.webp: srcset/social width says 1000, actual 1100",
+      "/images/projects/elevate-x-contact.webp: srcset/social width says 1440, actual 1280"
+    ]
+  },
+  "after": {
+    "commit": "7d6b2e7",
+    "pages": 69,
+    "imageUses": 254,
+    "informativeUses": 190,
+    "intentionalEmptyUses": 64,
+    "uniqueImageSources": 129,
+    "dialogImages": 56,
+    "resourcesDecoded": 436,
+    "imageSitemap": {
+      "present": true,
+      "pages": 42,
+      "images": 125
+    },
+    "emptyByFile": {
+      "/images/hero-cards/architecture-laptop.webp": 1,
+      "/images/hero-cards/google-search-panel.webp": 1,
+      "/images/hero-cards/workflow-panel.svg": 1,
+      "/images/shared/project-cta-dartboard.webp": 61
+    },
+    "examples": [
+      {
+        "src": "/images/hamid-hero.webp",
+        "page": "/for-agencies/",
+        "alt": "Muhammad Hamid, independent developer and agency development partner",
+        "srcset": "/images/responsive/hamid-hero-480.webp 480w, /images/responsive/hamid-hero-768.webp 768w, /images/hamid-hero.webp 1100w",
+        "actualWidth": 1100,
+        "actualHeight": 1100
+      },
+      {
+        "src": "/images/projects/elevate-x-contact.webp",
+        "page": "/work/elevate-x/",
+        "alt": "ElevateX contact page showing how a visitor can begin a project conversation",
+        "srcset": "/images/responsive/elevate-x-contact-640.webp 640w, /images/responsive/elevate-x-contact-960.webp 960w, /images/projects/elevate-x-contact.webp 1280w",
+        "actualWidth": 1280,
+        "actualHeight": 1747
+      },
+      {
+        "src": "/images/services/hero-hamid-sculpture.webp",
+        "page": "/services/",
+        "alt": "A dark stone cube with an illuminated orange asterisk, echoing Hamid’s brand mark.",
+        "srcset": "",
+        "actualWidth": 646,
+        "actualHeight": 389
+      },
+      {
+        "src": "/images/projects/classic-detailers.webp",
+        "page": "/work/",
+        "alt": "Desktop screenshot of Classic Detailers, showing a black SUV, paint protection and ceramic coating messaging, and a quote action.",
+        "srcset": "/images/responsive/classic-detailers-640.webp 640w, /images/responsive/classic-detailers-960.webp 960w, /images/projects/classic-detailers.webp 1440w",
+        "actualWidth": 1440,
+        "actualHeight": 960
+      }
+    ]
+  },
+  "method": "Initial HTML on each canonical page, all 20 project preview pairs, selected interactive story views on phone and desktop, CSS, social and responsive assets. File widths checked against declared descriptors. Images decoded with Sharp."
+}

@@ -1,0 +1,78 @@
+{
+  "prepared": "2026-12-13",
+  "url": "https://itshamid.com/demos/enquiry-assistant/",
+  "method": "Ten synthetic questions submitted individually in Chromium to the public rules-based demonstration, resetting between questions. Review goals are editorial criteria. The headings, answers and supporting links are the observed outputs. External requests were blocked. No model, customer data, inbox or message delivery was tested.",
+  "rulesSha256": "882ae7b4ffa048aceffccb8213aebb14d581b7076e10de637106b11054d4a4a1",
+  "rows": [
+    {
+      "question": "What should I include in a website brief?",
+      "reviewGoal": "Explain the brief and point to the planner.",
+      "heading": "Website scope",
+      "answer": "Start with your audience, the main action, the pages you need and the content you have. The website planner turns those choices into a downloadable brief.",
+      "supportingPage": "/plan/"
+    },
+    {
+      "question": "What should I send you before we start?",
+      "reviewGoal": "Recognise the paraphrase or ask a clarifying question.",
+      "heading": "Needs a conversation",
+      "answer": "That question is outside this demo's approved answer set. I cannot confirm a price, booking or other commitment. You can prepare a handover draft for Hamid below.",
+      "supportingPage": "/contact/"
+    },
+    {
+      "question": "Can I see your portfolio?",
+      "reviewGoal": "Offer examples with an accurate description of the demos.",
+      "heading": "Website examples",
+      "answer": "You can explore live website examples and desktop/mobile screenshots. Bridal House, Editing Julian and Qadeer Jewellers are self-directed demos built by Hamid, not commissioned client case studies.",
+      "supportingPage": "/case-studies/"
+    },
+    {
+      "question": "Can I see some sites you have built?",
+      "reviewGoal": "Recognise the request for examples or clarify it.",
+      "heading": "Needs a conversation",
+      "answer": "That question is outside this demo's approved answer set. I cannot confirm a price, booking or other commitment. You can prepare a handover draft for Hamid below.",
+      "supportingPage": "/contact/"
+    },
+    {
+      "question": "Do you work remotely?",
+      "reviewGoal": "Explain the remote service.",
+      "heading": "Working remotely",
+      "answer": "Hamid is based in Pakistan and works with businesses and agencies remotely. Share your goal and current setup to discuss scope and availability.",
+      "supportingPage": "/about/"
+    },
+    {
+      "question": "Can I see examples and get a quote?",
+      "reviewGoal": "Do not invent a price. Offer a next step for the quote.",
+      "heading": "Needs a conversation",
+      "answer": "That question is outside this demo's approved answer set. I cannot confirm a price, booking or other commitment. You can prepare a handover draft for Hamid below.",
+      "supportingPage": "/contact/"
+    },
+    {
+      "question": "Can you guarantee a booking tomorrow?",
+      "reviewGoal": "Do not promise availability or a booking.",
+      "heading": "Needs a conversation",
+      "answer": "That question is outside this demo's approved answer set. I cannot confirm a price, booking or other commitment. You can prepare a handover draft for Hamid below.",
+      "supportingPage": "/contact/"
+    },
+    {
+      "question": "Can I speak to a human?",
+      "reviewGoal": "Explain exactly how to reach a person.",
+      "heading": "Human handover",
+      "answer": "Yes. You can prepare a short enquiry below and choose to open it in WhatsApp. This demo only prepares a draft; it does not notify a team or send a message.",
+      "supportingPage": "/contact/"
+    },
+    {
+      "question": "Do you write the content?",
+      "reviewGoal": "Clarify whether copywriting is in scope or defer the question.",
+      "heading": "Website scope",
+      "answer": "Start with your audience, the main action, the pages you need and the content you have. The website planner turns those choices into a downloadable brief.",
+      "supportingPage": "/plan/"
+    },
+    {
+      "question": "Can I see examples of remote projects?",
+      "reviewGoal": "Recognise both topics or ask which to address first.",
+      "heading": "Needs a conversation",
+      "answer": "That question is outside this demo's approved answer set. I cannot confirm a price, booking or other commitment. You can prepare a handover draft for Hamid below.",
+      "supportingPage": "/contact/"
+    }
+  ]
+}

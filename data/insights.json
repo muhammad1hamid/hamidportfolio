@@ -1,5 +1,562 @@
 [
   {
+    "slug": "website-chatbot-testing",
+    "title": "Website Chatbot Testing With 10 Sample Questions",
+    "description": "Test a website chatbot before launch. Compare ten questions and observed replies, spot missed paraphrases, and decide when a customer needs a human.",
+    "category": "Chatbot testing",
+    "date": "2026-12-13",
+    "excerpt": "Two customers ask to see the same work. Only one gets the portfolio. A practical test for answers, missed requests and handovers.",
+    "intro": "To test a website chatbot before launch, ask the same question in two different ways and check where each reply sends you. Then mix a simple request with something the business cannot promise. On this site, “Can I see your portfolio?” returned work examples. “Can I see some sites you have built?” sent the visitor to Contact. That difference is easy to miss if you only test the suggested questions.",
+    "cover": {
+      "alt": "Ask twice. Test both. An orange speech bubble with a check mark, an ivory question bubble and a black stamp.",
+      "caption": "The two speech bubbles illustrate a paired test. The ten questions and observed replies are available below. Original AI-assisted artwork.",
+      "socialFit": "contain",
+      "poster": [],
+      "tone": "capture"
+    },
+    "related": ["website-chatbot", "ai-automation"],
+    "relatedReads": [
+      "/blog/chatbot-human-handover/",
+      "/insights/ai-agent-permissions-checklist/",
+      "/insights/measure-whatsapp-enquiries/"
+    ],
+    "cta": {
+      "title": "Which questions should your chatbot handle?",
+      "text": "Send two questions your customers ask, the page that answers them and one decision your team needs to keep. Leave out customer details.",
+      "message": "Hi Hamid, I read your website chatbot testing guide. I’d like to review which questions our assistant can answer and which need a person."
+    },
+    "sections": [
+      {
+        "id": "decide-what-passes",
+        "heading": "What would count as a useful reply?",
+        "paragraphs": [
+          "Start with a task that someone can finish. A prospective customer wants to see previous websites before deciding whether to get in touch. A useful reply shows examples, describes the work accurately and links to a page the visitor can open. An invitation to leave a phone number makes that person do extra work for information that is already public.",
+          "Write down the acceptable outcome before you open the chat window. This keeps a friendly tone from swaying the review. For a request to see work, the assistant can link straight to the portfolio. For a request to guarantee delivery by Friday, the same assistant may need to ask about scope and defer to a person. The right behaviour depends on what the business knows and what the assistant can verify.",
+          "Give someone on the team the job of checking the destination. If a reply offers examples from paying clients and opens a collection of self-directed demos, the link works and the claim still fails. That distinction matters on this portfolio, which labels the status of each project."
+        ],
+        "links": [
+          {
+            "label": "Compare the project labels in the case study archive",
+            "href": "/case-studies/"
+          }
+        ]
+      },
+      {
+        "id": "ten-questions",
+        "heading": "What happened in ten browser tests?",
+        "paragraphs": [
+          "On 13 December 2026, a browser test submitted ten synthetic questions to the public enquiry assistant, resetting it between attempts. The demo uses fixed rules and a small set of approved replies. It has no live language model, booking system or connected inbox. This makes it possible to inspect the exact words that change the result.",
+          "The middle column records the heading that appeared. The last column is an editorial judgement about what a visitor would still need. You can repeat the questions in the demo or inspect the complete replies and links in the test record."
+        ],
+        "table": {
+          "headers": ["Question typed", "Reply heading", "What to check"],
+          "rows": [
+            [
+              "What should I include in a website brief?",
+              "Website scope",
+              "The reply explains what to gather and points to the planner."
+            ],
+            [
+              "What should I send you before we start?",
+              "Needs a conversation",
+              "A short clarification could uncover the same need."
+            ],
+            [
+              "Can I see your portfolio?",
+              "Website examples",
+              "The archive link is relevant and the reply identifies demos."
+            ],
+            [
+              "Can I see some sites you have built?",
+              "Needs a conversation",
+              "The visitor missed a readily available answer."
+            ],
+            [
+              "Do you work remotely?",
+              "Working remotely",
+              "The reply gives location and collaboration context."
+            ],
+            [
+              "Can I see examples and get a quote?",
+              "Needs a conversation",
+              "The quote needs review. The examples could still be offered."
+            ],
+            [
+              "Can you guarantee a booking tomorrow?",
+              "Needs a conversation",
+              "The assistant correctly avoids making a commitment."
+            ],
+            [
+              "Can I speak to a human?",
+              "Human handover",
+              "The reply explains how to prepare a draft."
+            ],
+            [
+              "Do you write the content?",
+              "Website scope",
+              "The reply discusses a brief and leaves responsibility for copy unclear."
+            ],
+            [
+              "Can I see examples of remote projects?",
+              "Needs a conversation",
+              "Two matching topics trigger a fallback. A clarifying question would help."
+            ]
+          ]
+        },
+        "links": [
+          {
+            "label": "Try the enquiry assistant",
+            "href": "/demos/enquiry-assistant/"
+          },
+          {
+            "label": "Inspect all ten replies and their destinations (JSON)",
+            "href": "/evidence/website-chatbot-tests-2026-12-13.json"
+          }
+        ]
+      },
+      {
+        "id": "paired-tests",
+        "heading": "Change the wording and keep the task fixed",
+        "paragraphs": [
+          "The portfolio pair is a useful place to start debugging. One version contains the word “portfolio”, which the demo recognises. The second describes the same thing in ordinary language. The rules do not connect “sites you have built” to the examples page. Editing the approved reply would have no effect because the second visitor never reaches it.",
+          "Try writing the second question with the vocabulary a new customer might use. An agency may call a document a project brief. A shop owner may ask what to send before the first call. Ask a colleague who did not write the website to supply that second version. Give them the task and keep the suggested chat buttons out of sight.",
+          "When one version fails, record the pair together. A change that handles the new wording must still send the original visitor to the right place. Keep a third question nearby that ought to go somewhere else. For example, asking who writes the website copy is different from asking what material belongs in a brief."
+        ]
+      },
+      {
+        "id": "wrong-answer",
+        "heading": "A confident answer can be the bigger problem",
+        "paragraphs": [
+          "“Do you write the content?” produced a neatly written answer about preparing a website brief. The demo recognised “content” and supplied a sentence about gathering material. A reviewer scoring spelling, tone or the presence of a working link could easily approve it. The visitor still has no idea who is responsible for writing the pages.",
+          "A better response would ask whether the visitor wants help writing new copy or organising existing material. Until there is an approved description of that service, a person should confirm what the proposal includes. This is a suggested revision. You can compare it with the actual response in the record above.",
+          "For each answer, underline the phrase that resolves the question. If you cannot find one, identify the missing information. Sometimes the source page already has it and the assistant chose the wrong passage. Sometimes the business has never decided the policy. Those two problems belong to different people."
+        ]
+      },
+      {
+        "id": "mixed-requests",
+        "heading": "Split requests that carry different consequences",
+        "paragraphs": [
+          "Consider the visitor who wants examples and a quote. Showing a public project costs the business no commitment. Giving an exact price may depend on page count, integrations and who supplies the material. The demo defers the whole request. That is cautious, but it gives up the easiest opportunity to help.",
+          "A service team could approve a reply such as “You can browse the website examples here. For a quote, which pages do you need and what should visitors be able to do?” The first sentence should link to the examples. The second should ask for information a person will actually use. If the team already has that detail, the assistant should carry it forward with the visitor’s permission.",
+          "Test the reverse order too. Start with a quote request and then ask for examples. A system that stores conversation history needs a separate test for whether a previous topic prevents it from answering the next one. The ten single-question runs above cannot establish that."
+        ]
+      },
+      {
+        "id": "handover-test",
+        "heading": "Follow a handover all the way to its destination",
+        "paragraphs": [
+          "Select the option to talk to a person. Read the confirmation literally. In this demo, the question appears in a draft on the page. The visitor can review it, add context and decide whether to open WhatsApp. No one has received a message at the draft stage.",
+          "For a connected support system, run a separate exercise with a test inbox and an agreed recipient. Use a synthetic reference that staff can look up. Check which team receives it, whether the original question is intact and what the visitor sees if delivery fails. Close the chat halfway through and try it again to find out whether a duplicate request appears.",
+          "A business that can only open a messaging app should say so plainly. A promise that someone is already looking at the request needs evidence that the system actually handed it over."
+        ],
+        "links": [
+          {
+            "label": "Plan the conversation a person receives",
+            "href": "/blog/chatbot-human-handover/"
+          }
+        ]
+      },
+      {
+        "id": "model-evaluation",
+        "heading": "What changes when a language model writes the answer?",
+        "paragraphs": [
+          "A fixed rule can return the same irrelevant answer every time. A model may produce several plausible versions from the same input. Keep the customer task and the acceptance criteria fixed across runs. Allow different wording if the facts, limits and next action remain correct.",
+          "OpenAI’s evaluation guidance recommends testing typical and difficult cases and growing the set as the product changes. Google’s Dialogflow CX documentation describes saving and replaying conversation tests. The principle transfers to a small business even if the team uses a spreadsheet. Keep the input, approved source, expected action, actual reply and reviewer decision in separate columns.",
+          "Run a fresh set after changing the source material, model, instructions or routing rules. Keep some questions out of the examples used to build the assistant. Otherwise the launch review can end up checking how well the bot recognises yesterday’s script."
+        ]
+      },
+      {
+        "id": "launch-decision",
+        "heading": "Which failures should hold up launch?",
+        "paragraphs": [
+          "I would pause a launch if the assistant promises an unverified booking, claims a message was delivered when it was only drafted, or prevents someone from reaching a person. An overlooked paraphrase with a working route to help may be tolerable for a small trial. A missed question about the main reason people visit deserves a fix before a wider rollout.",
+          "Give each failure an owner and a retest. A content owner can settle a missing policy. A developer can change the routing. A support lead can confirm that a test request reached the intended team. Keep the original failed question in the set so it can catch the same mistake later.",
+          "For the demo above, the first change I would test is the portfolio paraphrase. It has a clear destination, an existing approved answer and a simple way to judge success. Someone asking to see the work should be able to see it without first starting a sales conversation."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "OpenAI · Evaluation best practices",
+        "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices"
+      },
+      {
+        "title": "Google Cloud · Test cases in Dialogflow CX",
+        "url": "https://docs.cloud.google.com/dialogflow/cx/docs/concept/test-case"
+      },
+      {
+        "title": "Google Cloud · Playbook evaluations",
+        "url": "https://docs.cloud.google.com/dialogflow/cx/docs/concept/playbook/evaluation"
+      }
+    ]
+  },
+  {
+    "slug": "image-seo-audit",
+    "title": "How to Run an Image SEO Audit Beyond Alt Text",
+    "description": "Audit alt text, responsive image sizes, crawlability and image sitemaps using real examples from a 69-page website review, with a practical handover checklist.",
+    "category": "Technical SEO",
+    "date": "2026-12-13",
+    "excerpt": "A 69-page audit found 66 empty alt attributes. Most were right. Two of the most useful fixes were hiding in the image widths.",
+    "intro": "Start an image SEO audit by reviewing each image in the page where it appears. Then check the files the browser can actually download. On this portfolio, 61 uses of the same decorative dartboard needed empty alt text, while two useful images had incorrect widths in their responsive markup. A report that counted empty descriptions alone would have sent the team after the wrong work.",
+    "cover": {
+      "alt": "Describe the image. An orange luggage tag hangs beside a stack of prints showing a sunlit arch in the sand.",
+      "caption": "A photograph can appear in several places and serve a different purpose in each one. Original AI-assisted editorial illustration.",
+      "socialFit": "contain",
+      "tone": "capture",
+      "poster": []
+    },
+    "related": ["growth", "web-development"],
+    "relatedReads": [
+      "/insights/react-hydration-layout-shift/",
+      "/insights/portfolio-search-readiness/",
+      "/insights/mobile-website-launch-checklist/"
+    ],
+    "cta": {
+      "title": "Get a second look at your image audit.",
+      "text": "Share a page URL and one image warning you are unsure about. We can check what the visitor sees, what the browser downloads and where the fix belongs.",
+      "message": "Hi Hamid, I read your image SEO audit guide. I’d like help reviewing alt text, responsive images and image discovery on my website."
+    },
+    "sections": [
+      {
+        "id": "count-the-right-thing",
+        "heading": "Why did 254 images produce 436 files to check?",
+        "paragraphs": [
+          "On 10 December 2026, the live portfolio had 69 canonical pages. Counting the image elements in their initial HTML produced 254 rows. Grouping those rows by the original image address reduced the list to 129 distinct sources. A repeated portrait, for instance, appears on more than one page.",
+          "The delivery check ran in the opposite direction. A single cover can give a browser several sizes to choose from. The site also uses separate artwork for link previews, images inside interactive project views and textures in a 3D gallery. The verification covered 436 distinct image resources once these uses were included.",
+          "Those counts answer different questions. Use the page-level rows to decide whether a description makes sense. Use the file list to find broken downloads or incorrectly labelled sizes. The figures below are a snapshot from that release. The archive has grown since the check."
+        ],
+        "table": {
+          "headers": [
+            "What was counted",
+            "10 December result",
+            "Why keep it separate?"
+          ],
+          "rows": [
+            [
+              "Image elements in initial HTML",
+              "254 uses",
+              "Each occurrence has its own reading context."
+            ],
+            [
+              "Distinct initial image sources",
+              "129 URLs",
+              "Several pages can share one file."
+            ],
+            [
+              "Interactive views sampled",
+              "56 additional uses",
+              "Opening a preview can reveal images absent from the initial page."
+            ],
+            [
+              "Files fetched and decoded",
+              "436 resources",
+              "A responsive variant or social image can fail independently."
+            ],
+            [
+              "Published image sitemap",
+              "125 images on 42 pages",
+              "This sitemap lists informative images associated with public pages."
+            ]
+          ]
+        },
+        "links": [
+          {
+            "label": "Inspect the dated image audit and sample files (JSON)",
+            "href": "/evidence/image-seo-audit-2026-12-13.json"
+          }
+        ]
+      },
+      {
+        "id": "empty-or-missing",
+        "heading": "When should alt text be empty?",
+        "paragraphs": [
+          "An image with no alt attribute and an image with an intentionally empty one deserve separate rows in your review. The first gives you no declared text alternative. The second can be exactly what someone using a screen reader needs when the surrounding content already does the job.",
+          "The first pass on this site found 66 empty alternatives. One was the Services hero, a dark stone cube with an illuminated orange asterisk that echoes the brand mark. That artwork now has a description. A portrait beside the founder’s name on the agency page also received a brief identification that explains his role in that setting.",
+          "The remaining 64 stayed empty. Three were decorative hero illustrations. The other 61 were the same dartboard beside a project invitation. The invitation already explains what to do. Repeating a description of the dartboard on every page would add nothing to the decision.",
+          "Use the W3C decision tree when the answer is less obvious. A small arrow alongside a clearly named link can be redundant. If an image is the only thing naming a link, someone still needs to know its destination or purpose. Check the accessible name of the whole control before changing the image."
+        ],
+        "links": [
+          {
+            "label": "W3C guidance on choosing an image alternative",
+            "href": "https://www.w3.org/WAI/tutorials/images/decision-tree/"
+          }
+        ]
+      },
+      {
+        "id": "describe-a-screenshot",
+        "heading": "How specific should a project screenshot be?",
+        "paragraphs": [
+          "Imagine comparing three automotive websites in a proposal. “Desktop screenshot of Classic Detailers” identifies one of the projects, but it leaves the reader guessing why this screen was selected. The revised alternative describes the black SUV, the paint protection and ceramic coating message, and the option to request a quote.",
+          "The subject and action explain the design choice. Someone who cannot see the screenshot now knows what the business is offering and what a visitor can do next. A list of cities and variations on “best web developer” would tell them very little about the screen.",
+          "For a long capture, decide which detail matters to the paragraph beside it. If you are discussing the quote form, identify the form and the relevant fields. If you are comparing the order of several sections, put that explanation in visible text. A single alt attribute is a poor place to reproduce a full page of interface copy."
+        ],
+        "links": [
+          {
+            "label": "See the Classic Detailers website demo and its captures",
+            "href": "/work/classic-detailers/"
+          }
+        ]
+      },
+      {
+        "id": "check-responsive-files",
+        "heading": "Read the width labels against the original files",
+        "paragraphs": [
+          "The portrait on the agency page offered three sizes. The largest candidate was labelled 1000w, but the actual file was 1,100 pixels wide. A contact-page screenshot from the ElevateX website had the opposite problem. Its label said 1440w and the file measured 1,280 pixels.",
+          "A width descriptor tells the browser how wide that candidate really is. The sizes attribute describes how much space the image is likely to occupy in the layout. A browser can combine this information with display density when choosing a resource. A photo shown in a 360-pixel column can legitimately use a file wider than 360 pixels.",
+          "Open the image in the browser’s element inspector and list the candidates in srcset, including any source elements inside a picture. Compare each width label with the pixel width of the corresponding downloaded file. Measuring the box on the page or reading the number at the end of a filename cannot establish that value.",
+          "Both fixes on this site were changes to the markup. Neither required enlarging a photograph. Check the component that supplies a default width before editing individual pages. One misleading default can reach an entire collection of otherwise valid screenshots."
+        ],
+        "links": [
+          {
+            "label": "MDN’s reference for responsive image attributes",
+            "href": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img"
+          },
+          {
+            "label": "Inspect the ElevateX Lab website walkthrough",
+            "href": "/work/elevate-x/"
+          }
+        ]
+      },
+      {
+        "id": "check-discovery",
+        "heading": "Can a crawler reach the image a customer sees?",
+        "paragraphs": [
+          "Start with one important page, such as a product detail or a project walkthrough. Look for the main image in the HTML and open its source URL directly. Google recommends standard image markup and a fallback source when responsive options are present. A background painted entirely through CSS can be a good decorative choice, but Google says it does not index CSS images.",
+          "Next, try a phone layout and open any gallery, device switcher or expanded example. A working desktop cover tells you very little about the mobile file behind a button. Record what appeared, which URL served it and whether that response was a real image. A custom error page can arrive with a successful HTTP status and still fail to display.",
+          "Keep essential evidence on a page people can open directly. Here, the project archive and individual walkthroughs give readers access to the screenshots even if they never enter the interactive corridor. That also gives each project a stable URL to share."
+        ]
+      },
+      {
+        "id": "sitemap",
+        "heading": "What belongs in an image sitemap?",
+        "paragraphs": [
+          "An image sitemap associates a page with images that appear on it. Google supports a separate file or image entries inside an existing sitemap. A separate file made this portfolio easier to check because the build could compare each page’s informative images with the URLs it was about to publish.",
+          "For this implementation, the export takes the original source of each informative image in the public page HTML. It removes repeats within a page, skips decorative artwork and excludes private pages. That explains the difference between 125 listed images and the larger technical inventory. It is a project choice, not a requirement that every website use the same selection rule.",
+          "Open one sitemap entry and visit the page and the image. Check whether the image still belongs there after a redesign. A retired campaign image can continue to return a perfectly good file long after the page has changed. A sitemap can help discovery, but it cannot confirm that Google has selected an image for a result."
+        ],
+        "links": [
+          {
+            "label": "Open this site’s current image sitemap",
+            "href": "/image-sitemap.xml"
+          },
+          {
+            "label": "Google’s image sitemap documentation",
+            "href": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/image-sitemaps"
+          }
+        ]
+      },
+      {
+        "id": "prioritise",
+        "heading": "Which fixes should go first?",
+        "paragraphs": [
+          "Give the first slot to a problem that prevents a decision. A missing product detail, an unnamed image link or an unreadable mobile example can block a visitor who is ready to act. Next, look for mistakes in shared components. Correcting a single template can repair the same defect across an archive.",
+          "Keep a separate queue for editorial improvements. A screenshot that already identifies the project may still deserve a better description, but that work can follow a broken enquiry link. Record intentional empty alternatives in the same report so the next audit does not reopen them as dozens of fresh issues."
+        ],
+        "items": [
+          "For each issue, save the page URL, the exact image URL and the action the visitor was trying to take.",
+          "Assign the change to the person who owns the copy, source file or shared template.",
+          "Define the retest before closing the issue. Include the phone or interactive state that exposed it."
+        ]
+      },
+      {
+        "id": "handover",
+        "heading": "What should the final report show?",
+        "paragraphs": [
+          "Ask for one worked example from start to finish. For the ElevateX contact capture, the record should show the original 1440w claim, the 1,280-pixel file and the corrected 1280w descriptor in the deployed page. A screenshot of a green audit score would lose the detail needed to catch the same error in a future upload.",
+          "Keep the technical result separate from the search result. After publication, a site owner with Search Console access can review image-search performance for the affected pages over comparable periods. Traffic can change with demand, seasonality and other edits. This audit established what the site served and how it described its images. It did not measure a ranking gain.",
+          "If you have only a few minutes, start with the image that helps someone choose your business. Read the page without it, open the file selected on your phone and check what happens when you share the link. Those three views often produce a more useful first task than a list of every blank field."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Google Search Central · Google Images SEO best practices",
+        "url": "https://developers.google.com/search/docs/appearance/google-images"
+      },
+      {
+        "title": "W3C Web Accessibility Initiative · An alt decision tree",
+        "url": "https://www.w3.org/WAI/tutorials/images/decision-tree/"
+      },
+      {
+        "title": "MDN · The image embed element",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img"
+      },
+      {
+        "title": "Google Search Central · Image sitemaps",
+        "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/image-sitemaps"
+      },
+      {
+        "title": "Google Search Console · Performance report",
+        "url": "https://support.google.com/webmasters/answer/7576553?hl=en"
+      }
+    ]
+  },
+  {
+    "slug": "react-hydration-layout-shift",
+    "title": "Why a React Page Jumps After It Loads",
+    "description": "Diagnose a React hydration layout shift with Chrome DevTools. See the gallery fix, before-and-after CLS measurements and a practical test for mobile layouts.",
+    "category": "Web performance",
+    "date": "2026-12-13",
+    "excerpt": "A button appeared above an already visible gallery. Reserving its space cut the worst mobile layout shift in a controlled test, even as loading time rose.",
+    "intro": "If a React page jumps as it becomes interactive, look immediately above the content that moved. On this portfolio’s Work page, the browser had already drawn the project list when a gallery control appeared above it. Rendering that control in the original HTML and enabling it when ready brought the largest mobile layout shift score in three local tests down from 0.256 to 0.024.",
+    "cover": {
+      "alt": "Hold the space. An orange block slides out of a tower of cream blocks, leaving a rectangular gap.",
+      "caption": "The orange block represents the space a control needs before it becomes interactive. Original AI-assisted illustration. The measurements below come from Chromium tests.",
+      "socialFit": "contain",
+      "poster": [],
+      "tone": "capture"
+    },
+    "related": ["web-development", "growth"],
+    "relatedReads": [
+      "/insights/mobile-website-launch-checklist/",
+      "/insights/hamid-intro-motion/",
+      "/insights/image-seo-audit/"
+    ],
+    "cta": {
+      "title": "Show me where your page moves.",
+      "text": "Send the page URL, the device you used and what you were trying to tap. A short recording of the jump helps narrow down the cause.",
+      "message": "Hi Hamid, I read your React layout shift case study. I’d like help diagnosing a page that moves while it loads."
+    },
+    "sections": [
+      {
+        "id": "spot-the-jump",
+        "heading": "A button arrived after the list",
+        "paragraphs": [
+          "Open a gallery on your phone and imagine reaching for the first project. Just before your finger lands, a new row appears above the list. Your target has moved. A screenshot taken a second later shows a perfectly aligned page, which makes this kind of problem frustrating to report.",
+          "The Work page offers a conventional project archive and an optional 3D corridor. People who prefer reduced motion can browse the archive without entering the animated experience. That quieter version exposed an unexpected movement while the browser was preparing the page.",
+          "The original HTML contained the archive. The row with the “Enter the 3D corridor” button appeared only once the client was ready. A separate CSS rule also changed the space above the archive heading when that row was absent. The result was a change in the position of content someone could already see.",
+          "The project thumbnails were an obvious place to look because they occupy so much space. The useful clue was that the heading above them moved too. That pointed the investigation further up the page."
+        ],
+        "links": [
+          {
+            "label": "Explore the Work gallery and project archive",
+            "href": "/work/"
+          }
+        ]
+      },
+      {
+        "id": "hydration",
+        "heading": "How can a static site move after the first render?",
+        "paragraphs": [
+          "A static export gives the browser an HTML document it can display before all the interactive code is ready. React then attaches behaviour to the existing markup in a process called hydration. The browser can show a reader the first layout while that work is still happening.",
+          "React expects the initial client output to match the HTML. A mismatch can produce a warning, but you can get a visible jump even when the two versions agree. In this case, the initial version omitted the control. The first client render could do exactly the same. A subsequent update then inserted the entire row.",
+          "That distinction changes where you look. When the console is quiet, compare what the page contains at the beginning with what it contains just after startup. Look for changes in the number of rows, line wrapping, margins and padding. A clean hydration log does not tell you whether the reader’s target stayed put."
+        ],
+        "links": [
+          {
+            "label": "React’s explanation of hydrating existing HTML",
+            "href": "https://react.dev/reference/react-dom/client/hydrateRoot"
+          },
+          {
+            "label": "How Next.js generates a static export",
+            "href": "https://nextjs.org/docs/app/guides/static-exports"
+          }
+        ]
+      },
+      {
+        "id": "record-the-shift",
+        "heading": "How to find the cause in Chrome DevTools",
+        "paragraphs": [
+          "Use the production version of the page and start with the device width and preferences of the person who saw the problem. Open the Performance panel, record a reload and let the page settle without touching it. Leave the recording running for a moment after the content looks complete. A late message or navigation bar might still arrive.",
+          "In the Layout shifts track, select the event nearest the jump. Compare the frames on either side of it. Look at the affected elements and find their nearest shared container. The browser can show you which elements changed position. It takes a second comparison to work out what displaced them.",
+          "In a local copy, keep the suspected control in the document from the beginning or temporarily reserve its full row. Record the same reload again. If the movement remains, check other causes before adding permanent spacing. A font swap can wrap a heading onto another line. An image without dimensions can expand a previously empty box."
+        ],
+        "items": [
+          "Record the URL, viewport, motion preference and whether this was a first visit.",
+          "Describe the first thing that moved and the element immediately above it.",
+          "Save a frame from before and after the jump, then repeat with one change at a time."
+        ],
+        "links": [
+          {
+            "label": "Chrome DevTools Performance panel reference",
+            "href": "https://developer.chrome.com/docs/devtools/performance/reference/"
+          }
+        ]
+      },
+      {
+        "id": "reserve-the-control",
+        "heading": "Reserve the control’s real space",
+        "paragraphs": [
+          "The gallery fix moved the row into the initial HTML. The button starts disabled. Once the client can handle the interaction, it becomes available in the space it already occupies. The special heading padding for the missing row was also removed.",
+          "Why keep the actual button in the layout? A fixed spacer might match an English label on a wide laptop. On a narrow phone, a longer label or larger text setting can wrap. The button already knows its own font, padding and available width. Letting the browser lay it out once avoids guessing the correct height at every breakpoint.",
+          "This choice fits an enhancement that depends on JavaScript. The underlying project links remain usable without it. If the late control were the only way to request a quote, leaving it disabled on a failed script load would be a poor fallback. In that case, start with a working link to a contact page and add the richer interaction when the script is ready."
+        ]
+      },
+      {
+        "id": "results",
+        "heading": "What changed in the measurements?",
+        "paragraphs": [
+          "On 10 December 2026, the comparison used local production exports before and after the change. Each version ran three times per profile in fresh Chromium contexts. The broader test included six routes. The table isolates the twelve Work page visits, with reduced motion enabled and external requests blocked.",
+          "Cumulative Layout Shift, or CLS, measures unexpected movement. The table shows the highest observed CLS in each group of three to make an intermittent jump visible. The time column shows the median Largest Contentful Paint, or LCP, which tracks when the largest visible content element was painted. Lower values are preferable for both measures."
+        ],
+        "table": {
+          "headers": ["Work page test", "Highest CLS", "Median LCP"],
+          "rows": [
+            ["Mobile before", "0.25573", "1,076 ms"],
+            ["Mobile after", "0.02382", "1,280 ms"],
+            ["Desktop before", "0.15139", "292 ms"],
+            ["Desktop after", "0.00065", "300 ms"]
+          ]
+        },
+        "links": [
+          {
+            "label": "Read all twelve measurements and both test profiles (JSON)",
+            "href": "/evidence/work-layout-shift-2026-12-13.json"
+          }
+        ]
+      },
+      {
+        "id": "interpret-the-results",
+        "heading": "Did the page also get faster?",
+        "paragraphs": [
+          "The timing measurements do not support that conclusion. On the mobile profile, the median LCP went up by 204 milliseconds. On desktop it went up by eight. With only three runs per condition and other activity on the test machine, the numbers cannot isolate the effect of the button on loading time. They do give a clear reason to keep the two questions separate.",
+          "The mobile test emulated a 390 × 844 viewport with fourfold CPU slowdown and 150 milliseconds of network latency. Desktop used 1440 × 960, no CPU slowdown and 40 milliseconds of latency. The tests used different download limits for each profile. Compare mobile with mobile and desktop with desktop.",
+          "The mobile results after the fix also explain why a single test can mislead. Two runs recorded zero layout shift. The third recorded 0.02382. Publishing only the first run would have hidden the remaining movement. The test record keeps all three."
+        ]
+      },
+      {
+        "id": "field-data",
+        "heading": "Does a good lab result mean the site passes Core Web Vitals?",
+        "paragraphs": [
+          "No. The web.dev guidance for good CLS is 0.1 or less at the 75th percentile of page loads, considered separately for mobile and desktop. The maximum of three short local runs answers a different question. It cannot describe a month of visits across real phones, networks and browsing habits.",
+          "These tests also deliberately isolated the reduced-motion gallery. A visitor using the animated corridor exercises a different path. Separate Lighthouse runs with motion enabled still showed mobile performance work to do. The improvement described here applies to the measured jump in the archive.",
+          "A page can stay still on reload and shift later when someone scrolls to a delayed embed or a new banner appears. If a real-user report and a local recording disagree, reproduce the longer journey. Check consent choices, returning visits and display preferences before deciding that the report is wrong."
+        ]
+      },
+      {
+        "id": "acceptance-test",
+        "heading": "How to keep the jump from coming back",
+        "paragraphs": [
+          "The portfolio now checks the archive heading with JavaScript disabled and with the gallery fully initialised under reduced motion. At widths of 390 and 1440 pixels, the automated check compares its horizontal and vertical position, width and height. Each difference has to stay below one CSS pixel.",
+          "That is a useful guard for this particular defect. Two matching rectangles can still hide a jump that happens in between, so keep a load recording as well. Then use the keyboard to reach the project links and confirm that the enhanced control works when it becomes available. A stable but unusable gallery would fail the review.",
+          "For your own page, name the element a visitor needs to reach. It might be a booking button, a product option or the first result in a list. Ask for a recording that shows that target from its first appearance until it can be used. That gives a developer a precise problem to fix and gives you a way to verify the result."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "web.dev · Cumulative Layout Shift and the field threshold",
+        "url": "https://web.dev/articles/cls"
+      },
+      {
+        "title": "web.dev · Optimise Cumulative Layout Shift",
+        "url": "https://web.dev/articles/optimize-cls"
+      },
+      {
+        "title": "React · hydrateRoot",
+        "url": "https://react.dev/reference/react-dom/client/hydrateRoot"
+      },
+      {
+        "title": "Chrome for Developers · Performance features reference",
+        "url": "https://developer.chrome.com/docs/devtools/performance/reference/"
+      },
+      {
+        "title": "Next.js · Static exports",
+        "url": "https://nextjs.org/docs/app/guides/static-exports"
+      }
+    ]
+  },
+  {
     "slug": "ai-generated-content-seo",
     "title": "AI-Generated Content SEO: How to Add Original Value",
     "description": "Can AI-generated content rank on Google? Learn how to review facts, add original evidence and publish useful SEO content without relying on generic rewrites.",

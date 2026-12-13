@@ -292,15 +292,18 @@ try {
           const portrait =
             route === "/"
               ? page.locator("[data-human-portrait]")
-              : page.locator(`img[src="${design.portrait.image}"]`);
+              : page.locator("img[data-authentic-portrait]");
           assert.equal(await portrait.count(), 1);
           assert.equal(
             await portrait.getAttribute("src"),
-            route === "/"
-              ? "/images/hamid-hero-warm.webp"
-              : design.portrait.image,
+            "/images/hamid-hero-warm.webp",
           );
-          assert.equal(await portrait.getAttribute("alt"), design.portrait.alt);
+          assert.equal(
+            await portrait.getAttribute("alt"),
+            route === "/"
+              ? design.portrait.alt
+              : "Muhammad Hamid, independent developer and founder of ElevateX.",
+          );
           assert.equal(
             await page.locator('link[rel="icon"]').getAttribute("href"),
             "/favicon.svg",

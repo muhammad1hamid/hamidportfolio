@@ -2133,6 +2133,186 @@
       ]
     },
     {
+      "path": "/insights/website-chatbot-testing/",
+      "kind": "editorial",
+      "headline": [
+        "Website Chatbot Testing With 10 Sample Questions"
+      ],
+      "label": "HAMID Insights",
+      "line": "Chatbot testing",
+      "source": "/images/insights/website-chatbot-testing.webp",
+      "imageFit": "contain",
+      "alt": "Website Chatbot Testing With 10 Sample Questions. Ask twice. Test both. An orange speech bubble with a check mark, an ivory question bubble and a black stamp.",
+      "image": "/images/social/hamid-insights-website-chatbot-testing-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 103267,
+      "sha256": "1238cc13547a709f02ca7b18b41aaab964dbb5200eb99c32144f3d67b393668c",
+      "textFrames": [
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "HAMID Insights",
+          "x": 66,
+          "y": 151,
+          "width": 118,
+          "height": 17,
+          "size": 17
+        },
+        {
+          "text": "Website Chatbot Testing With 10 Sample Questions",
+          "x": 62,
+          "y": 220,
+          "width": 525,
+          "height": 234,
+          "size": 62
+        },
+        {
+          "text": "Chatbot testing",
+          "x": 66,
+          "y": 509,
+          "width": 133,
+          "height": 17,
+          "size": 18
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
+      "path": "/insights/image-seo-audit/",
+      "kind": "editorial",
+      "headline": [
+        "How to Run an Image SEO Audit Beyond Alt Text"
+      ],
+      "label": "HAMID Insights",
+      "line": "Technical SEO",
+      "source": "/images/insights/image-seo-audit.webp",
+      "imageFit": "contain",
+      "alt": "How to Run an Image SEO Audit Beyond Alt Text. Describe the image. An orange luggage tag hangs beside a stack of prints showing a sunlit arch in the sand.",
+      "image": "/images/social/hamid-insights-image-seo-audit-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 93924,
+      "sha256": "4f84962fe557fc57977352d7663094fd0fc399f87dbce33f5051a67b54ece7da",
+      "textFrames": [
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "HAMID Insights",
+          "x": 66,
+          "y": 151,
+          "width": 118,
+          "height": 17,
+          "size": 17
+        },
+        {
+          "text": "How to Run an Image SEO Audit Beyond Alt Text",
+          "x": 62,
+          "y": 220,
+          "width": 465,
+          "height": 233,
+          "size": 62
+        },
+        {
+          "text": "Technical SEO",
+          "x": 66,
+          "y": 509,
+          "width": 118,
+          "height": 13,
+          "size": 18
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
+      "path": "/insights/react-hydration-layout-shift/",
+      "kind": "editorial",
+      "headline": [
+        "Why a React Page Jumps After It Loads"
+      ],
+      "label": "HAMID Insights",
+      "line": "Web performance",
+      "source": "/images/insights/react-hydration-layout-shift.webp",
+      "imageFit": "contain",
+      "alt": "Why a React Page Jumps After It Loads. Hold the space. An orange block slides out of a tower of cream blocks, leaving a rectangular gap.",
+      "image": "/images/social/hamid-insights-react-hydration-layout-shift-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 83228,
+      "sha256": "fea10c25331a0861d869da303f55e246dc2d8afe471b7cd3e1000bee2093935d",
+      "textFrames": [
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "HAMID Insights",
+          "x": 66,
+          "y": 151,
+          "width": 118,
+          "height": 17,
+          "size": 17
+        },
+        {
+          "text": "Why a React Page Jumps After It Loads",
+          "x": 62,
+          "y": 220,
+          "width": 534,
+          "height": 231,
+          "size": 66
+        },
+        {
+          "text": "Web performance",
+          "x": 66,
+          "y": 509,
+          "width": 150,
+          "height": 17,
+          "size": 18
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
       "path": "/insights/ai-generated-content-seo/",
       "kind": "editorial",
       "headline": [
