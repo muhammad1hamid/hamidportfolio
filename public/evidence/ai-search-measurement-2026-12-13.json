@@ -1,0 +1,59 @@
+{
+  "prepared": "2026-12-13",
+  "status": "Fictional training exercise for a mobile bicycle repair business. No answers or traffic were observed on a real platform.",
+  "business": "Orchard Cycle Van",
+  "correctPolicy": "Visits by appointment. The mechanic confirms any extra travel fee before accepting the booking.",
+  "fields": [
+    "observation",
+    "question",
+    "mentionsBusiness",
+    "citesOwnSite",
+    "claimsAboutBusiness"
+  ],
+  "answers": [
+    [1, "Who repairs bikes at home?", true, true, "accurate"],
+    [2, "Who repairs bikes at home?", false, true, "none"],
+    [3, "Can a mechanic come to my office?", true, false, "accurate"],
+    [4, "Can a mechanic come to my office?", false, false, "none"],
+    [
+      5,
+      "Do mobile bike mechanics charge for travel?",
+      true,
+      true,
+      "incorrect — says every visit is free of travel charges"
+    ],
+    [6, "Do mobile bike mechanics charge for travel?", true, true, "accurate"],
+    [7, "Can I book a same-day repair?", false, false, "none"],
+    [
+      8,
+      "Can I book a same-day repair?",
+      true,
+      false,
+      "unclear — availability unverified"
+    ]
+  ],
+  "totals": {
+    "completedAnswers": 8,
+    "mentions": 5,
+    "ownSiteCitations": 4,
+    "both": 3,
+    "accurateNamedAnswers": 3,
+    "incorrectNamedAnswers": 1,
+    "unclearNamedAnswers": 1
+  },
+  "template": {
+    "checkedAt": null,
+    "product": null,
+    "searchMode": null,
+    "country": null,
+    "language": null,
+    "question": null,
+    "completedAnswer": null,
+    "mentionsBusiness": null,
+    "sourceUrls": [],
+    "factualClaim": null,
+    "verifiedAgainst": null,
+    "verdict": null,
+    "followUp": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "prepared": "2026-12-13",
+  "method": "Public HAMID pages in Chromium at 390 by 844 CSS pixels. Counted FAQ panels with text and positive height without JavaScript. Opened the second question with Enter in a separate script-enabled page and compared the text. Checked initial JSON-LD for FAQPage. This does not measure inclusion in answers or search results.",
+  "pages": [
+    {
+      "url": "https://itshamid.com/web-development/",
+      "questionCount": 3,
+      "answersWithTextAndHeightWithoutJavaScript": 3,
+      "FAQPageInJsonLd": false,
+      "enterOnSecondQuestion": {
+        "question": "How long does development take?",
+        "answer": "A schedule follows discovery and depends on content readiness, functionality and review rounds. A fixed delivery promise is not made before the scope is agreed.",
+        "expanded": true,
+        "matchedInitialText": true
+      }
+    },
+    {
+      "url": "https://itshamid.com/growth/",
+      "questionCount": 8,
+      "answersWithTextAndHeightWithoutJavaScript": 8,
+      "FAQPageInJsonLd": false,
+      "enterOnSecondQuestion": {
+        "question": "Can you guarantee the first page of Google or recommendations in ChatGPT?",
+        "answer": "Google and AI platforms decide which pages to rank, cite or recommend. I can improve technical access, content clarity, evidence and measurement. Exposure varies by platform, query and context.",
+        "expanded": true,
+        "matchedInitialText": true
+      }
+    },
+    {
+      "url": "https://itshamid.com/ai-automation/",
+      "questionCount": 3,
+      "answersWithTextAndHeightWithoutJavaScript": 3,
+      "FAQPageInJsonLd": false,
+      "enterOnSecondQuestion": {
+        "question": "How is accuracy checked?",
+        "answer": "Agree on representative test cases and acceptable outcomes before launch. Uncertain outputs should go to a person, and consequential actions should have explicit approval rules.",
+        "expanded": true,
+        "matchedInitialText": true
+      }
+    }
+  ]
+}

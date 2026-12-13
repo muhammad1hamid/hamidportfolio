@@ -9,6 +9,9 @@ The [ElevateX editorial requirements](../../CONTENT-PUBLISHING.md) guide article
 | `/` | Identify Hamid and decide if the work is relevant. Portfolio screenshots and service scope | `/services/`, `/growth/`, `/work/`, `/insights/` | `/contact/?source=home` |
 | `/growth/` | Understand audit, content and conversion implementation. Visible service scope and example scenarios | `/insights/portfolio-search-readiness/`, `/insights/measure-whatsapp-enquiries/`, `/insights/mobile-website-launch-checklist/` | `/contact/#growth-enquiry` |
 | `/insights/` | Read build notes and examples. Current technical article has a real capture and browser evidence | `/insights/hamid-intro-motion/`, `/insights/measure-whatsapp-enquiries/`, `/blog/` | Select an article |
+| `/insights/measure-ai-search-visibility/` | Score mentions, citations and accuracy with a fictional training set | `/growth/`, `/insights/measure-whatsapp-enquiries/` | Review the source of one answer |
+| `/insights/faq-schema-ai-search/` | Decide how to maintain FAQs using a 14-answer browser check and current guidance | `/growth/`, `/web-development/` | Review one answer and its conditions |
+| `/insights/local-seo-city-pages/` | Decide which locations warrant a page using real meeting language and a fictional collection example | `/web-development/`, `/growth/` | Compare two service areas |
 | `/insights/website-chatbot-testing/` | Decide which replies to fix before launch using ten synthetic questions and observed demo outputs | `/demos/enquiry-assistant/`, `/website-chatbot/` | Discuss chatbot test cases |
 | `/insights/image-seo-audit/` | Prioritise warnings using a dated audit of rendered images and responsive files | `/growth/`, `/image-sitemap.xml` | Review one image warning |
 | `/insights/react-hydration-layout-shift/` | Trace a moving gallery control using twelve before-and-after observations | `/work/`, `/web-development/` | Diagnose a layout shift |

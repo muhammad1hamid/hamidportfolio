@@ -2133,6 +2133,186 @@
       ]
     },
     {
+      "path": "/insights/measure-ai-search-visibility/",
+      "kind": "editorial",
+      "headline": [
+        "How to Measure AI Search Visibility for Your Business"
+      ],
+      "label": "HAMID Insights",
+      "line": "AI search measurement",
+      "source": "/images/insights/measure-ai-search-visibility.webp",
+      "imageFit": "contain",
+      "alt": "How to Measure AI Search Visibility for Your Business. Track the source. A black magnifying glass enlarges orange quotation marks on a stack of cream cards.",
+      "image": "/images/social/hamid-insights-measure-ai-search-visibility-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 98239,
+      "sha256": "72fcfcb5f8e23622b4560408267ac396b8650dbe9a0ea2ff113943a3d1853384",
+      "textFrames": [
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "HAMID Insights",
+          "x": 66,
+          "y": 151,
+          "width": 118,
+          "height": 17,
+          "size": 17
+        },
+        {
+          "text": "How to Measure AI Search Visibility for Your Business",
+          "x": 62,
+          "y": 220,
+          "width": 522,
+          "height": 219,
+          "size": 62
+        },
+        {
+          "text": "AI search measurement",
+          "x": 66,
+          "y": 509,
+          "width": 194,
+          "height": 13,
+          "size": 18
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
+      "path": "/insights/faq-schema-ai-search/",
+      "kind": "editorial",
+      "headline": [
+        "Does FAQ Schema Help With AI Search in 2026?"
+      ],
+      "label": "HAMID Insights",
+      "line": "Answer engine optimisation",
+      "source": "/images/insights/faq-schema-ai-search.webp",
+      "imageFit": "contain",
+      "alt": "Does FAQ Schema Help With AI Search in 2026?. Keep the answer. A checked card sits in an orange file behind a black question mark.",
+      "image": "/images/social/hamid-insights-faq-schema-ai-search-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 91202,
+      "sha256": "9f1333d78592b1b167c31b2c349f0d5324cceefab090b354f89770dc41a9426e",
+      "textFrames": [
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "HAMID Insights",
+          "x": 66,
+          "y": 151,
+          "width": 118,
+          "height": 17,
+          "size": 17
+        },
+        {
+          "text": "Does FAQ Schema Help With AI Search in 2026?",
+          "x": 62,
+          "y": 220,
+          "width": 535,
+          "height": 227,
+          "size": 64
+        },
+        {
+          "text": "Answer engine optimisation",
+          "x": 66,
+          "y": 509,
+          "width": 231,
+          "height": 17,
+          "size": 18
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
+      "path": "/insights/local-seo-city-pages/",
+      "kind": "editorial",
+      "headline": [
+        "Do You Need a Page for Every City You Serve?"
+      ],
+      "label": "HAMID Insights",
+      "line": "Local SEO",
+      "source": "/images/insights/local-seo-city-pages.webp",
+      "imageFit": "contain",
+      "alt": "Do You Need a Page for Every City You Serve?. One city. One page? A bright orange location pin stands on an ivory street map with miniature buildings.",
+      "image": "/images/social/hamid-insights-local-seo-city-pages-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 93701,
+      "sha256": "7c32833a4094ed831fb56d9f12e74141651e42322c52cf196bc4a1633aa8f506",
+      "textFrames": [
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "HAMID Insights",
+          "x": 66,
+          "y": 151,
+          "width": 118,
+          "height": 17,
+          "size": 17
+        },
+        {
+          "text": "Do You Need a Page for Every City You Serve?",
+          "x": 62,
+          "y": 220,
+          "width": 535,
+          "height": 219,
+          "size": 62
+        },
+        {
+          "text": "Local SEO",
+          "x": 66,
+          "y": 509,
+          "width": 82,
+          "height": 13,
+          "size": 18
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
       "path": "/insights/website-chatbot-testing/",
       "kind": "editorial",
       "headline": [

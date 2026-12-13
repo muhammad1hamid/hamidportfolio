@@ -1,4 +1,37 @@
 {
+  "/insights/measure-ai-search-visibility/": {
+    "primaryIntent": "Measure AI search visibility by checking claims, citations, traffic and enquiries separately",
+    "primaryKeyword": "measure AI search visibility",
+    "supportingTerms": [
+      "AI citation tracking",
+      "Google AI Overviews reporting",
+      "ChatGPT answer accuracy"
+    ],
+    "contentCompleteness": "Direct answer, decision table, worked example, source links and supporting record",
+    "recommendation": "Check guidance and supporting evidence on review"
+  },
+  "/insights/faq-schema-ai-search/": {
+    "primaryIntent": "Decide what to keep in a website FAQ after the Google rich result change",
+    "primaryKeyword": "FAQ schema and AI search",
+    "supportingTerms": [
+      "FAQ rich results",
+      "AEO for service pages",
+      "accessible FAQ accordions"
+    ],
+    "contentCompleteness": "Direct answer, decision table, worked example, source links and supporting record",
+    "recommendation": "Check guidance and supporting evidence on review"
+  },
+  "/insights/local-seo-city-pages/": {
+    "primaryIntent": "Choose between a shared service page, a coverage section and a separate local destination",
+    "primaryKeyword": "local SEO city pages",
+    "supportingTerms": [
+      "service area pages",
+      "Islamabad website planning",
+      "Google Business Profile service areas"
+    ],
+    "contentCompleteness": "Direct answer, decision table, worked example, source links and supporting record",
+    "recommendation": "Check guidance and supporting evidence on review"
+  },
   "/insights/website-chatbot-testing/": {
     "primaryIntent": "Check how a chatbot handles paraphrases, unsupported requests and escalation before launch",
     "primaryKeyword": "website chatbot testing",

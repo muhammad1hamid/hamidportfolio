@@ -1,5 +1,556 @@
 [
   {
+    "slug": "measure-ai-search-visibility",
+    "title": "How to Measure AI Search Visibility for Your Business",
+    "description": "Track mentions, citations, clicks and enquiries across Google, Bing and ChatGPT. Use a worked example to check whether an AI answer gets your business right.",
+    "category": "AI search measurement",
+    "date": "2026-12-13",
+    "excerpt": "An answer can link to your website and still get your offer wrong. An eight-answer exercise shows how to catch that mistake.",
+    "intro": "To measure AI search visibility, track how often your business is named, which pages are cited and whether the answer describes your offer accurately. Then check clicks, visits and qualified enquiries separately. The most useful finding might be a single answer that sends customers to the right business with the wrong price in mind.",
+    "cover": {
+      "alt": "Track the source. A black magnifying glass enlarges orange quotation marks on a stack of cream cards.",
+      "caption": "A source link is a starting point. Open it and check the claim beside it. Original AI-assisted illustration.",
+      "socialFit": "contain",
+      "poster": [],
+      "tone": "capture"
+    },
+    "related": ["growth", "web-development"],
+    "relatedReads": [
+      "/insights/ai-search-service-page-checklist/",
+      "/insights/faq-schema-ai-search/",
+      "/insights/measure-whatsapp-enquiries/"
+    ],
+    "cta": {
+      "title": "Which answer do you want to check?",
+      "text": "Share one buyer question, the public page that should answer it and the detail you want a customer to get right.",
+      "message": "Hi Hamid, I read your guide to measuring AI search visibility. I’d like to check how a buyer question is answered and which pages get cited."
+    },
+    "sections": [
+      {
+        "id": "what-to-count",
+        "heading": "What does AI search visibility actually measure?",
+        "paragraphs": [
+          "Imagine a mobile bicycle mechanic who charges for longer journeys. A search assistant lists the business, links to the booking page and says travel is always free. A report counting mentions and links would give that answer full marks. The mechanic has to start the call by correcting a price expectation.",
+          "That is why I use three columns for an answer review. A mention means the answer names the business. A citation means it links to a page on a domain the business owns. Accuracy describes whether the claims about the offer agree with the current evidence. A directory link can help a customer, so record it in a separate source column.",
+          "These definitions keep an answer engine optimisation (AEO) review focused on the question a customer asked. For generative engine optimisation (GEO), the same notes show which sources contributed to the response and where a misleading description may have come from."
+        ]
+      },
+      {
+        "id": "choose-the-questions",
+        "heading": "Which questions belong in a visibility test?",
+        "paragraphs": [
+          "Take a recent sales conversation and remove personal details. Look for the words someone used before they knew the name of your service. A rider might ask who can fix a bike at their office. The mechanic may call that a mobile repair appointment. Both phrases deserve a place in the test.",
+          "Keep discovery questions separate from questions that already contain the brand. Asking whether a named business charges for travel is a useful accuracy check. Including it in a report on spontaneous mentions gives the business credit for a name you supplied.",
+          "Choose one question about finding a provider, one about suitability and one about terms. Write the expected fact and its source beside each. Include a question where the responsible answer is to check availability. This makes it easier to recognise a confident promise that nobody on the team can keep."
+        ],
+        "links": [
+          {
+            "label": "Check which buying questions your service page answers",
+            "href": "/insights/ai-search-service-page-checklist/"
+          }
+        ]
+      },
+      {
+        "id": "platform-reports",
+        "heading": "Where can I see Google, Bing and ChatGPT data?",
+        "paragraphs": [
+          "Start with the report closest to your question. In Google Search Console, the generative AI features report for Search covers appearances in features such as AI Overviews and AI Mode. Google’s December 2026 update describes clicks, impressions and click-through rate as well as grouped queries in Insights. A group can tell you which subject to investigate without revealing the exact wording of an individual conversation.",
+          "Bing Webmaster Tools reports citations across the AI experiences it supports. Its page view can help you find an unexpected source, such as an old delivery policy. Bing describes grounding queries as a sample of phrases used to retrieve information. Treat them as research clues.",
+          "For a specific ChatGPT Search response, open the linked sources. Check whether the cited page supports the sentence you are reviewing. A link to the homepage may establish the business name while leaving the travel charge entirely unverified."
+        ],
+        "table": {
+          "headers": ["Question", "Where to look", "Record separately"],
+          "rows": [
+            [
+              "Did a URL appear in a Google AI feature?",
+              "Search Console generative AI report",
+              "Impressions and clicks for the selected scope"
+            ],
+            [
+              "Which of our pages did Bing cite?",
+              "Bing Webmaster Tools AI Performance",
+              "Citations by page and period"
+            ],
+            [
+              "Was the answer accurate?",
+              "Saved answer and its open sources",
+              "Claim, evidence and verdict"
+            ],
+            [
+              "Did someone visit?",
+              "GA4 Traffic acquisition",
+              "Recorded sessions by source and medium"
+            ],
+            [
+              "Was the enquiry useful?",
+              "Enquiry record reviewed by the team",
+              "Fit, outcome and known discovery source"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "worked-example",
+        "heading": "How do you calculate mention and citation rates?",
+        "paragraphs": [
+          "Count each completed answer once per measure. Divide the number of answers naming the business by all completed answers in that sample. Use the same denominator for answers that cite your own site. Three links to one domain in one answer still count as one answer with a citation.",
+          "The worksheet below uses a fictional business called Orchard Cycle Van. It contains four unbranded questions, each considered twice. The eight rows are invented to make the arithmetic easy to inspect. They provide no information about how often a real search product recommends a repair service.",
+          "Five of the eight answers name the business, giving a sample mention rate of 62.5%. Four cite its website, giving a citation rate of 50%. Three do both. The apparent ninth observation you get by adding five and four comes from counting some answers twice.",
+          "Two of the five named answers need attention. One promises free travel and one leaves same-day availability unclear. The worksheet records three accurate named answers, one incorrect and one uncertain. Combining those last two into a single failure count would hide the difference between correcting a false statement and finding a missing fact."
+        ],
+        "links": [
+          {
+            "label": "Inspect eight scored examples and copy the blank review record (JSON)",
+            "href": "/evidence/ai-search-measurement-2026-12-13.json"
+          }
+        ]
+      },
+      {
+        "id": "repeat-the-test",
+        "heading": "How can you repeat the test fairly?",
+        "paragraphs": [
+          "Record the product, search mode, language, country, date and exact question. Start each independent check with a fresh conversation. If you want to test a follow-up question, keep the earlier exchange and label it as a separate scenario. The phrase “what about Friday?” means very little once you discard the conversation that came before it.",
+          "Choose the number of attempts and the treatment of failures before starting. Record a technical error as a missed observation. Keep a completed answer that recommends nobody in the denominator. Removing the quiet results makes a business appear more visible simply because of how you counted.",
+          "Compare like periods and repeat the original wording alongside any new questions. With eight completed answers, one different result moves a rate by 12.5 percentage points. Show the counts beside every percentage so a colleague can judge whether a change is worth pursuing."
+        ]
+      },
+      {
+        "id": "trace-an-enquiry",
+        "heading": "Can you connect an AI citation to a sale?",
+        "paragraphs": [
+          "You can sometimes document a journey, but a citation count alone cannot establish one. In Google Analytics 4, use Traffic acquisition and the session source and medium to inspect identifiable referrals. Check which page the visitor reached and which action followed. A visit may have no usable referral information, especially when someone copies a link or comes back later.",
+          "A customer might first hear about a mechanic in an AI answer, search the business name the next day and book by phone. Ask how they found you and keep that voluntary answer alongside the recorded source. The two records describe different moments.",
+          "For a WhatsApp enquiry, distinguish an outbound click from a message received. Ask the person handling the conversation whether the job fits the service area and schedule. Report the number of qualified requests your team could verify and leave the source unknown when the evidence stops there."
+        ],
+        "links": [
+          {
+            "label": "Follow a WhatsApp click through to an actual enquiry",
+            "href": "/insights/measure-whatsapp-enquiries/"
+          }
+        ]
+      },
+      {
+        "id": "choose-a-fix",
+        "heading": "What should you change when a citation is wrong?",
+        "paragraphs": [
+          "Read the booking page as if you were answering the original question. Suppose the top of the page says “free call-out” and a paragraph near the bottom limits that offer to a small area. A reader can easily miss the restriction. Put the covered area and the charge rule together wherever the offer appears.",
+          "Check the source that actually supplied the claim. An old directory entry may need a correction even when the website is clear. Save the original answer, source URL, date and the revised wording. Repeat the same question after the public source reflects the change. If the error persists, record that result too.",
+          "Where the answer is accurate and visits are rising but bookings remain scarce, try the booking form on a phone. A missing service area selector can explain a lost customer more directly than another round of content edits."
+        ]
+      },
+      {
+        "id": "monthly-review",
+        "heading": "What belongs in a monthly AI visibility report?",
+        "paragraphs": [
+          "Give the team one decision to make. For the mechanic, that decision is whether to clarify travel charges before promoting mobile appointments. Show the misleading sentence next to the actual policy, the source it cited and the person responsible for correcting it.",
+          "Below that, keep platform figures in their original units. Google impressions, Bing citations and the eight answers in a manual exercise describe different sets of events. Adding them together creates a total that nobody can use to calculate a reliable conversion rate.",
+          "Finish with a date to repeat the check and the evidence that would change your decision. If the travel rule is now correct across the sampled answers and customers still call about the fee, ask where else they saw the offer. That question gives the next review a useful starting point."
+        ],
+        "links": [
+          {
+            "label": "Explore a search visibility and enquiry review",
+            "href": "/growth/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Google Search Central · Generative AI performance reports",
+        "url": "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports"
+      },
+      {
+        "title": "Google Search Central · December updates to clicks, query groups and impressions",
+        "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+      },
+      {
+        "title": "Microsoft Bing · AI Performance in Bing Webmaster Tools",
+        "url": "https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview"
+      },
+      {
+        "title": "OpenAI · Reviewing sources in ChatGPT Search",
+        "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt"
+      },
+      {
+        "title": "Google Analytics · Traffic acquisition report",
+        "url": "https://support.google.com/analytics/answer/12923437?hl=en"
+      }
+    ]
+  },
+  {
+    "slug": "faq-schema-ai-search",
+    "title": "Does FAQ Schema Help With AI Search in 2026?",
+    "description": "Google stopped showing FAQ rich results. See what to keep, how to check an accordion and how to rewrite an answer without losing important conditions.",
+    "category": "Answer engine optimisation",
+    "date": "2026-12-13",
+    "excerpt": "Google retired FAQ rich results. A review of 14 answers on three service pages shows what is still worth checking.",
+    "intro": "Google does not require FAQ schema for AI Overviews or AI Mode. It stopped showing FAQ rich results on 7 May 2026. Keep questions that help customers make a decision. Check that people can read the answers, that important conditions appear beside each claim and that any structured data you maintain agrees with the page.",
+    "cover": {
+      "alt": "Keep the answer. A checked card sits in an orange file behind a black question mark.",
+      "caption": "An FAQ can still help a buyer after a search feature changes. Original AI-assisted illustration.",
+      "socialFit": "contain",
+      "poster": [],
+      "tone": "capture"
+    },
+    "related": ["growth", "web-development"],
+    "relatedReads": [
+      "/insights/measure-ai-search-visibility/",
+      "/insights/ai-search-service-page-checklist/",
+      "/insights/website-chatbot-testing/"
+    ],
+    "cta": {
+      "title": "Which question keeps coming back?",
+      "text": "Send the question as customers phrase it and the public page where they should find the answer. Leave out names and private enquiry details.",
+      "message": "Hi Hamid, I read your FAQ schema guide. I’d like to check whether our service page gives buyers a clear answer they can verify."
+    },
+    "sections": [
+      {
+        "id": "what-changed",
+        "heading": "What happened to FAQ rich results on Google?",
+        "paragraphs": [
+          "A business owner opens a search result and sees only the usual link and description. The extra questions that once appeared below some results are gone. If the FAQ still works on the website, what exactly needs fixing?",
+          "Google’s Search documentation records the end of the FAQ rich result feature in May 2026. Older advice about adding FAQPage markup to win that display is out of date. A search appearance can disappear even when the page, the questions and the underlying code remain unchanged.",
+          "It helps to separate three things. The FAQ is the text a visitor reads. FAQPage is a way to describe that text in machine-readable form. A rich result is a presentation chosen by a search product. A change to the third item does not decide whether the first is worth keeping.",
+          "Google’s guidance for generative search also says there is no special schema requirement. That guidance applies to Google. A claim about a different assistant needs evidence from that product or a carefully described observation."
+        ]
+      },
+      {
+        "id": "keep-or-remove",
+        "heading": "Should you remove existing FAQPage markup?",
+        "paragraphs": [
+          "Start by identifying what creates it. A content editor may control the visible questions while an older plugin still publishes answers from a separate field. Compare the two versions before deciding what to remove. Pay particular attention to pricing, service areas, availability and promises about delivery.",
+          "If another system uses the data and it stays accurate, document the dependency. Where nobody uses it and each edit creates two versions to maintain, retiring the extra output can be a sensible housekeeping change. Check the rest of the page after disabling a plugin. A single setting may also control the article or breadcrumb data you want to keep.",
+          "Google’s general structured data guidelines require the information in markup to match what readers can find. If the public page says a site visit requires an appointment, an older machine-readable answer offering walk-ins deserves immediate attention. The visible policy should give an editor a clear reference for that correction."
+        ],
+        "table": {
+          "headers": ["What you find", "First action", "How to verify it"],
+          "rows": [
+            [
+              "A useful answer with no FAQPage data",
+              "Keep the answer available",
+              "Ask someone to find it on a phone"
+            ],
+            [
+              "Markup still promises an old price",
+              "Correct or remove the outdated field",
+              "Compare the published text and JSON-LD again"
+            ],
+            [
+              "An unused FAQ plugin also creates breadcrumbs",
+              "Check the other outputs before retiring it",
+              "Inspect the article and navigation data after the change"
+            ],
+            [
+              "The same question has two conflicting answers",
+              "Confirm the policy with its owner",
+              "Check every place that quotes the policy"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "reviewed-pages",
+        "heading": "What did a check of 14 published answers show?",
+        "paragraphs": [
+          "On 13 December 2026, I checked the Web Development, Growth Engine and AI Automation pages on this portfolio. The browser used a 390 by 844 pixel viewport. With JavaScript disabled, all 14 FAQ panels contained text and occupied space on the page. None of the three pages included FAQPage in its initial JSON-LD.",
+          "I then loaded each page with JavaScript enabled, focused the second question and pressed Enter. On all three pages, the button reported an expanded state and the answer matched the initial text. That is three keyboard spot checks. The other eleven questions were included in the text check only.",
+          "This exercise can show whether an answer reaches the browser and whether a person can open a particular panel. It cannot tell us whether a search engine indexed the paragraph or an assistant chose it as a source. Those are separate questions with different evidence."
+        ],
+        "table": {
+          "headers": [
+            "Page reviewed",
+            "Answers present without JavaScript",
+            "Second question tested with Enter"
+          ],
+          "rows": [
+            ["Web Development", "3 of 3", "Development timeline"],
+            [
+              "Growth Engine",
+              "8 of 8",
+              "Ranking and recommendation guarantees"
+            ],
+            ["AI Automation", "3 of 3", "How accuracy is checked"]
+          ]
+        },
+        "links": [
+          {
+            "label": "Read the test method and the three checked answers (JSON)",
+            "href": "/evidence/faq-answer-review-2026-12-13.json"
+          },
+          {
+            "label": "Try the Growth Engine questions",
+            "href": "/growth/"
+          }
+        ]
+      },
+      {
+        "id": "rewrite",
+        "heading": "How do you write an FAQ answer that stands on its own?",
+        "paragraphs": [
+          "Take the question “How long does development take?” A reply like “It depends on your needs” leaves the buyer with the same problem. A reply like “Two weeks” is easier to remember, but the developer may still be waiting for product photographs, access to the catalogue and a final decision about checkout.",
+          "The web development page explains that a schedule follows discovery and depends on content, functionality and review rounds. Here is a sample rewrite for a team that follows that process.",
+          "“We can give you a delivery schedule once we agree on the pages, features and review dates. Send your page list and tell us which copy and images are ready. If several people need to approve the design, include the dates they are available.”",
+          "The first sentence answers when a schedule becomes possible. The next sentence names the material that would move the decision forward. A customer can forward those lines to a colleague without carrying the whole page along. For answer engine optimisation, that is a useful editorial test you can perform before publishing."
+        ],
+        "links": [
+          {
+            "label": "Read the current development scope and timing guidance",
+            "href": "/web-development/"
+          }
+        ]
+      },
+      {
+        "id": "conditions",
+        "heading": "Where should exceptions and limits go?",
+        "paragraphs": [
+          "Put a condition in the same sentence as the promise it qualifies whenever the two belong together. “We offer collection” at the top of a page and “only on Fridays for orders placed by Tuesday” in a collapsed panel create two different impressions of the service.",
+          "In a fictional repair shop, a more useful line would be “We collect repairs on Fridays if you book by Tuesday.” The FAQ can then explain where to leave the item, what happens on a public holiday and whom to contact for a missed collection.",
+          "Try reading just the answer aloud. Replace an ambiguous “it” with the name of the service if there are two offers on the page. Keep a date on a temporary policy and link to the place where a buyer can check the latest terms. This helps a person judge whether the information still applies when they encounter it through a search summary."
+        ]
+      },
+      {
+        "id": "accordion",
+        "heading": "Can search engines read answers inside an accordion?",
+        "paragraphs": [
+          "The implementation matters. One accordion sends the answer with the page and uses a button to reveal it. Another downloads the answer only after someone taps the question. Both can look identical in a screenshot. On the second site, someone reading the initial document will find only the question.",
+          "Choose a distinctive phrase from a closed answer and search for it in the initial HTML. Check that it appears in the actual article or answer panel. A match inside a script containing application data does not establish that the visitor has readable text. Then reload with JavaScript disabled to see what the visitor can still read.",
+          "For an interactive accordion, use the W3C pattern as a reference. Tab to a question, press Enter or Space and check that the right panel opens. Confirm that the button communicates its state and points to the matching panel. Repeat after enlarging text. The last line is often where a customer learns about a restriction."
+        ]
+      },
+      {
+        "id": "pick-the-question",
+        "heading": "Which questions should move out of the FAQ?",
+        "paragraphs": [
+          "Move an answer into the main offer when the buyer needs it before taking the next step. If an appointment is compulsory, say so near the booking link. If a quote excludes hosting, explain that beside the price. Someone ready to act may never reach the last section of the page.",
+          "Give a longer comparison its own guide when the decision needs several examples. A short FAQ can explain when a landing page fits a campaign and point to a fuller comparison for someone planning several services. Keep the immediate answer on the page so the link adds detail.",
+          "Look for recurring misunderstandings in enquiries. Three calls asking whether weekend collection is available may be a better reason to rewrite a heading than a long list of suggested questions from a keyword tool."
+        ],
+        "links": [
+          {
+            "label": "Compare a landing page with a full website",
+            "href": "/blog/landing-page-or-full-website/"
+          }
+        ]
+      },
+      {
+        "id": "check-results",
+        "heading": "How can you tell whether a revised answer helped?",
+        "paragraphs": [
+          "Before editing, write down the misunderstanding you want to reduce. For a service with a deadline, the question might be whether buyers know which materials to send before the team can confirm a date. Review a comparable set of enquiries after the edit and count how often the necessary details arrive.",
+          "Keep that measure separate from search visibility. If a generated answer cites the page, copy the specific claim into your review notes. Open the source and check whether the reply preserved the deadline and its conditions. A citation that leaves out the booking cutoff still needs investigation.",
+          "For a first pass, choose the question that costs the team the most time to correct. Check one answer in the browser, one version in any markup and one real customer journey. That is enough to decide whether the next edit belongs in the copy, the accordion or the offer itself."
+        ],
+        "links": [
+          {
+            "label": "Measure citations and answer accuracy separately",
+            "href": "/insights/measure-ai-search-visibility/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Google Search Central · May 2026 FAQ rich result change",
+        "url": "https://developers.google.com/search/updates"
+      },
+      {
+        "title": "Google Search Central · Optimising for generative AI features",
+        "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+      },
+      {
+        "title": "Google Search Central · General structured data guidelines",
+        "url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies"
+      },
+      {
+        "title": "W3C Web Accessibility Initiative · Accordion pattern",
+        "url": "https://www.w3.org/WAI/ARIA/apg/patterns/accordion/"
+      }
+    ]
+  },
+  {
+    "slug": "local-seo-city-pages",
+    "title": "Do You Need a Page for Every City You Serve?",
+    "description": "Decide when a local SEO city page is useful. Compare service areas, physical branches and remote work with examples for Islamabad and Rawalpindi.",
+    "category": "Local SEO",
+    "date": "2026-12-13",
+    "excerpt": "An Islamabad meeting, a pickup route and a staffed branch need different information. Find out which one deserves its own page.",
+    "intro": "No. Create a separate city page when a customer in that city needs different information to book, visit or decide whether you can help. If the service, terms and next step are the same everywhere, explain your coverage on the main service page. A useful local page can answer a question that changing the city name alone cannot.",
+    "cover": {
+      "alt": "One city. One page? A bright orange location pin stands on an ivory street map with miniature buildings.",
+      "caption": "The map is illustrative. A business needs to verify where and how it actually serves customers. Original AI-assisted illustration.",
+      "socialFit": "contain",
+      "poster": [],
+      "tone": "capture"
+    },
+    "related": ["growth", "web-development"],
+    "relatedReads": [
+      "/insights/faq-schema-ai-search/",
+      "/insights/measure-ai-search-visibility/",
+      "/blog/what-affects-website-cost/"
+    ],
+    "cta": {
+      "title": "Deciding which local pages to build?",
+      "text": "Send your main service URL and two places you serve. Include one detail that changes between them, such as pickup days or appointment options.",
+      "message": "Hi Hamid, I read your local SEO city pages guide. I’d like help deciding which service areas need their own page and what local information to publish."
+    },
+    "sections": [
+      {
+        "id": "city-page-test",
+        "heading": "When does a city deserve its own page?",
+        "paragraphs": [
+          "Put the proposed city name at the top of a blank sheet. Underneath, write the first three things a customer needs to know before they commit. Perhaps the team collects an item on Tuesdays, requires an appointment for fittings or charges for travel outside a defined area. Now replace the heading with the next city on your list.",
+          "If every answer survives the swap, the customer may be better served by one clear coverage section. If the answers change, consider how much explanation they need. Two collection days might fit in a small table. Two workshops with different entrances, services and booking calendars can each justify a complete page.",
+          "The deciding factor is the customer’s next action. Ask what somebody could do wrong if they followed the instructions for the other city. Driving to the wrong branch, missing a pickup or paying an unexpected fee gives you a concrete problem to solve."
+        ]
+      },
+      {
+        "id": "page-or-section",
+        "heading": "Should you use a service page, a coverage table or a branch page?",
+        "paragraphs": [
+          "A service page explains the work and who it suits. A coverage section tells a customer whether that work is available where they are. A branch page helps someone deal with a particular physical location. All three can be useful on the same website when each answers a different question.",
+          "Consider a tailor with a central workshop, two collection routes and a small showroom. A visitor who needs a first fitting has a different task from someone returning a garment for a minor alteration. The website should make that distinction before asking either person to pick a location.",
+          "The following examples are planning scenarios. They do not describe opening hours or service commitments for a real business."
+        ],
+        "table": {
+          "headers": [
+            "How the business operates",
+            "Where to put the information",
+            "What the customer needs"
+          ],
+          "rows": [
+            [
+              "Remote service with the same process across Pakistan",
+              "Main service page",
+              "How to share a brief and arrange a call"
+            ],
+            [
+              "One workshop with two weekly collection routes",
+              "Coverage table beside the booking link",
+              "Pickup day, cutoff and any fee"
+            ],
+            [
+              "A city has its own appointment rules and service restrictions",
+              "Dedicated service area page if the detail warrants it",
+              "Eligibility, exclusions and the correct request form"
+            ],
+            [
+              "Two customer-facing branches with different facilities",
+              "One page per branch",
+              "Accurate address, opening times, access and booking route"
+            ],
+            [
+              "The business hopes to enter another city",
+              "Keep the proposed location out of current coverage",
+              "State availability once the team can deliver"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "islamabad-example",
+        "heading": "How should an Islamabad business describe meetings?",
+        "paragraphs": [
+          "A business can work with Islamabad customers remotely, travel to an agreed meeting or welcome visitors at a staffed office. Those arrangements sound similar in a short search result. They create very different expectations for someone about to leave home.",
+          "On 13 December 2026, I compared three public service sections on this portfolio with their published source text. The Web Development page explains that an Islamabad project can start remotely and an in-person meeting can be discussed by arrangement. The Growth Engine page connects the meeting option to a review of the business identity and actual service area. The AI Automation page asks the buyer to bring a repeated task for an initial discussion.",
+          "Those details belong on the individual service pages because the preparation changes with the work. A website buyer can bring a page list. An operations lead can explain who receives a form submission. Neither needs directions to a public reception desk to get started.",
+          "The comparison checks the wording on this website. It establishes no physical office or Google Business Profile status. A buyer who needs to meet should agree on a time and location before travelling."
+        ],
+        "links": [
+          {
+            "label": "Compare the three published Islamabad service descriptions (JSON)",
+            "href": "/evidence/city-page-review-2026-12-13.json"
+          },
+          {
+            "label": "See how an Islamabad website project can start",
+            "href": "/web-development/"
+          }
+        ]
+      },
+      {
+        "id": "two-routes",
+        "heading": "What would change for Islamabad and Rawalpindi?",
+        "paragraphs": [
+          "Imagine an alterations business that collects existing orders in Islamabad on Tuesdays and in Rawalpindi on Thursdays. In both places the customer must confirm collection by noon the previous day. First fittings take place only at the workshop. These are fictional rules for the example.",
+          "A short coverage table can answer both cities at once. Put the fitting restriction above it, where someone requesting a first appointment will see it. A customer in Rawalpindi can then check the Thursday route without visiting a second page. Someone moving between the two cities can compare options directly.",
+          "Now change one fact. The business opens a staffed Rawalpindi branch offering evening fittings, with a different calendar and a step-free entrance. Once those details are verified, a separate branch page can provide real directions, booking availability and access information. The reason to split the page is the new visit a customer can make.",
+          "Before commissioning extra pages, ask the person who takes bookings to mark every instruction that differs. Their corrections often reveal a much smaller writing job than a list of city keywords suggests."
+        ]
+      },
+      {
+        "id": "doorway-pages",
+        "heading": "When can local landing pages become doorway pages?",
+        "paragraphs": [
+          "Google’s spam policies describe doorway abuse as creating pages for similar searches that take people through less useful intermediate destinations. One warning sign is a set of location pages that all send visitors to a generic page where the useful details finally appear.",
+          "Try opening one proposed city page directly from a search result. Can the visitor check coverage, understand the relevant conditions and start the correct request? A shared contact form can work well when the page has already answered those questions and the form carries the selected location forward.",
+          "Remove the town name and read the rest of the draft. Generic praise for the neighbourhood, a skyline photograph and a paragraph about local landmarks add very little to a repair booking. A verified collection boundary or a clear explanation of who provides the service can change the customer’s decision.",
+          "For an existing set of nearly identical pages, review their incoming links, local enquiries and unique information before combining anything. Preserve useful directions and arrange redirects to the closest relevant destination if you retire an old URL."
+        ]
+      },
+      {
+        "id": "business-profile",
+        "heading": "Does every service area need a Google Business Profile?",
+        "paragraphs": [
+          "A city on your website does not automatically qualify for its own Google Business Profile. Google generally allows a service-area business that travels to customers from one base to use one profile for its service area. A business with distinct locations, separate staff and separate service areas should check the eligibility rules for each location.",
+          "Google distinguishes businesses that receive customers, businesses that travel to them and those that do both. A service-area business that does not receive customers at its address should hide that address on its profile. A mailing address rented solely to appear local does not establish a staffed operation.",
+          "Keep these decisions separate from the website structure. A mobile team can have a useful page about a particular route while operating from a single base. A company serving a city remotely can describe that arrangement honestly without claiming a local branch.",
+          "Google explains that relevance, distance and how well known a business is influence local results. Adding a city to a heading cannot change the distance between a customer and an actual location."
+        ]
+      },
+      {
+        "id": "answer-accuracy",
+        "heading": "How can you make local details clearer in AI answers?",
+        "paragraphs": [
+          "Write the location and the condition together. For the fictional alterations business, “Rawalpindi collection is available on Thursdays for existing orders confirmed by noon on Wednesday” gives a reader the service, place, day and cutoff in one sentence. Follow it with the rule for first fittings.",
+          "Check nearby headings, booking buttons, contact details and any public profiles you maintain. A button saying “Visit our Rawalpindi store” would undermine a collection-only policy. If you publish LocalBusiness structured data, Google describes its address field as the physical location of the business. A service area alone does not supply that address.",
+          "Ask a colleague to answer three questions using only the published page. Can a new customer walk in? Can someone arrange collection? What must they do first? If an AI answer later cites that page, check the same three facts against the source. Record any dropped restriction before deciding which wording to revise."
+        ],
+        "links": [
+          {
+            "label": "Check whether a cited answer kept the important details",
+            "href": "/insights/measure-ai-search-visibility/"
+          }
+        ]
+      },
+      {
+        "id": "review",
+        "heading": "How do you know whether a local page is working?",
+        "paragraphs": [
+          "Start with the problem that justified the page. A branch page might aim to reduce calls for directions. A service area page might help people check availability before they request a visit. Choose one of those outcomes and agree what the team will record.",
+          "For a collection service, compare the number of eligible requests with all requests that included a location. Keep missing locations in their own count. A decline in out-of-area enquiries means little if the form has stopped collecting the city altogether.",
+          "Review new requests with the person who fulfils them. If buyers consistently select the right city but still miss the cutoff, move the deadline closer to the booking action. If a route changes, update the website and the booking instructions together. A short page that the team can keep accurate gives customers a better reason to trust the next step."
+        ],
+        "links": [
+          {
+            "label": "Review local search visibility and the route to an enquiry",
+            "href": "/growth/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Google Search Central · Doorway abuse and keyword stuffing",
+        "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+      },
+      {
+        "title": "Google Business Profile · Managing service areas",
+        "url": "https://support.google.com/business/answer/9157481?hl=en"
+      },
+      {
+        "title": "Google Business Profile · Business representation and eligibility",
+        "url": "https://support.google.com/business/answer/3038177?hl=en"
+      },
+      {
+        "title": "Google Business Profile · Factors behind local results",
+        "url": "https://support.google.com/business/answer/7091?hl=en"
+      },
+      {
+        "title": "Google Search Central · LocalBusiness structured data and address fields",
+        "url": "https://developers.google.com/search/docs/appearance/structured-data/local-business"
+      }
+    ]
+  },
+  {
     "slug": "website-chatbot-testing",
     "title": "Website Chatbot Testing With 10 Sample Questions",
     "description": "Test a website chatbot before launch. Compare ten questions and observed replies, spot missed paraphrases, and decide when a customer needs a human.",

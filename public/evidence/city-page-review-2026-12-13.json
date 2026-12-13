@@ -1,0 +1,21 @@
+{
+  "prepared": "2026-12-13",
+  "method": "Matched each heading and summary against the published main content in Chromium without JavaScript. This checks website copy only. No office, Business Profile, enquiry or ranking has been inferred.",
+  "pages": [
+    {
+      "url": "https://itshamid.com/web-development/",
+      "heading": "A website project for your Islamabad business.",
+      "summary": "I work directly with business owners and agency teams on websites that explain the offer and make enquiries easy. For an Islamabad project, we can begin remotely, and discuss an in-person meeting by arrangement. The useful starting point is your audience, content and the work the site needs to do."
+    },
+    {
+      "url": "https://itshamid.com/growth/",
+      "heading": "Search visibility for Islamabad businesses.",
+      "summary": "Growth Engine starts with the pages and enquiries your business needs, then checks access, content and the route to contact. For an Islamabad service business, I review the real service area and business identity alongside the website. Remote work is available, and meetings are by arrangement."
+    },
+    {
+      "url": "https://itshamid.com/ai-automation/",
+      "heading": "AI automation for an Islamabad business process.",
+      "summary": "Bring one repeated task: enquiries copied into a sheet, documents summarised for review, or follow-ups waiting for an owner. I can help define a pilot with the inputs, receiving tools and human decisions written down. Discovery can happen remotely; in-person discussion is by arrangement."
+    }
+  ]
+}

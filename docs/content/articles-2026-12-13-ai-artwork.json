@@ -1,0 +1,23 @@
+{
+  "method": "Built-in ImageGen. Three original illustrations prepared as WebP with Sharp.",
+  "covers": [
+    {
+      "slug": "measure-ai-search-visibility",
+      "prompt": "Use case: stylized-concept. Generate a finished editorial Insights article cover in wide 16:9 landscape. A clean warm pale cream paper studio floor and backdrop with a hint of grain and tactile shadows. High-end photographic still life, minimalist studio art direction. Large heavy tightly spaced Swiss grotesk bold uppercase headline on left aligned to a single left edge, only two lines. Exact text on its own first line in black \"TRACK THE\" and the second line in vibrant burnt orange \"SOURCE.\". Text block fills left 44%, positioned vertically near center of frame and with a generous margin of 7% from the left. On the RIGHT half, A large functional magnifying glass with a round dark charcoal metal rim and short textured handle angled diagonally right, leaning on a stack of ivory index cards, magnifying an unmistakable bold orange pair of sculptural quotation marks on one card. Emphasize refraction, crisp black rim and warm caustics. No letters on the cards. Keep key objects and type well within a central vertical safe zone for a wide crop. Crisp legible words, even at thumbnail size. No extra words, numbers or typography. No logo or watermark. No overlay, no people, no border.",
+      "source": "exec-45323761-66b6-46fa-8647-821cb8942bae.png",
+      "file": "public/images/insights/measure-ai-search-visibility.webp"
+    },
+    {
+      "slug": "faq-schema-ai-search",
+      "prompt": "Use case: stylized-concept. Generate a finished editorial Insights article cover in wide 16:9 landscape. A clean warm pale cream paper studio floor and backdrop with a hint of grain and tactile shadows. High-end photographic still life, minimalist studio art direction. Large heavy tightly spaced Swiss grotesk bold uppercase headline on left aligned to a single left edge, only two lines. Exact text on its own first line in black \"KEEP THE\" and the second line in vibrant burnt orange \"ANSWER.\". Text block fills left 44%, positioned vertically near center of frame and with a generous margin of 7% from the left. On the RIGHT half, A small freestanding upright bright orange accordion file with a single cream answer card coming out diagonally. On the ivory card one large embossed black check mark, no other marks. In front a tactile black three dimensional punctuation question mark standing up. Art direct as a clean sophisticated desk still life. Keep key objects and type well within a central vertical safe zone for a wide crop. Crisp legible words, even at thumbnail size. No extra words, numbers or typography. No logo or watermark. No overlay, no people, no border.",
+      "source": "exec-a9b73bcc-d52e-4b56-bc44-b3ed635c7025.png",
+      "file": "public/images/insights/faq-schema-ai-search.webp"
+    },
+    {
+      "slug": "local-seo-city-pages",
+      "prompt": "Use case: stylized-concept. Generate a finished editorial Insights article cover in wide 16:9 landscape. A clean warm pale cream paper studio floor and backdrop with a hint of grain and tactile shadows. High-end photographic still life, minimalist studio art direction. Large heavy tightly spaced Swiss grotesk bold uppercase headline on left aligned to a single left edge, only two lines. Exact text on its own first line in black \"ONE CITY.\" and the second line in vibrant burnt orange \"ONE PAGE?\". Text block fills left 44%, positioned vertically near center of frame and with a generous margin of 7% from the left. On the RIGHT half, A miniature folded ivory paper street map unfolded across the right half of the studio floor with embossed pale tan street lines and just one gigantic upright glossy orange map pin with circular cutout. A few miniature cream architectural building blocks on the map. Soft directional sunlight, diagonal map placement. No names anywhere. Keep key objects and type well within a central vertical safe zone for a wide crop. Crisp legible words, even at thumbnail size. No extra words, numbers or typography. No logo or watermark. No overlay, no people, no border.",
+      "source": "exec-b05feeee-e39b-4929-992b-b75c5908c063.png",
+      "file": "public/images/insights/local-seo-city-pages.webp"
+    }
+  ]
+}
