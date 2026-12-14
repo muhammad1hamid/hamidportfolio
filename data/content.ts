@@ -1,5 +1,3 @@
-import type { Milestone } from "@/components/ui/scroll-timeline";
-
 export const faqs = [
   {
     question: "What can we build together?",
@@ -33,36 +31,3 @@ export const faqs = [
       "Yes. We can discuss ongoing development, search visibility, automation improvements or support. The scope is shaped around what your business actually needs.",
   },
 ];
-
-export const processMilestones = [
-  {
-    id: "discover",
-    title: "Discover",
-    description:
-      "We start with your goals, audience, and what's already in place.",
-  },
-  {
-    id: "define",
-    title: "Define",
-    description:
-      "We agree on scope, deliverables, and how the work will be reviewed.",
-  },
-  {
-    id: "build",
-    title: "Build",
-    description:
-      "I turn the agreed plan into a working website, experience, or system.",
-  },
-  {
-    id: "check",
-    title: "Check",
-    description:
-      "We test key interactions, review the result, and refine what needs attention.",
-  },
-  {
-    id: "launch",
-    title: "Launch & improve",
-    description:
-      "I hand over the work and make next steps clear, including what to revisit later.",
-  },
-] as const satisfies readonly Milestone[];

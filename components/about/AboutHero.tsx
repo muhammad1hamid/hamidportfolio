@@ -43,44 +43,19 @@ export function AboutHero() {
         <div className={styles.heroCopy}>
           <p className={styles.heroLabel}>About / Hamid</p>
           <h1 className={styles.heroTitle}>
-            <span>The person</span>
-            <span>behind the</span>
-            <em>work.</em>
+            <span>The person</span> <span>behind the</span> <em>work.</em>
           </h1>
           <p className={styles.heroLead}>
             I’m {site.personName}, an independent developer and the founder of
             ElevateX. I work from Pakistan with businesses and agencies
             worldwide.
           </p>
-          <ul className={styles.identity} aria-label="About Hamid">
-            <li>
-              <IdentityIcon type="location" />
-              <div>
-                <strong>Based in Pakistan</strong>
-                <span>Working worldwide</span>
-              </div>
-            </li>
-            <li>
-              <IdentityIcon type="builder" />
-              <div>
-                <strong>Independent builder</strong>
-                <span>Founder of ElevateX</span>
-              </div>
-            </li>
-            <li>
-              <IdentityIcon type="people" />
-              <div>
-                <strong>Direct collaboration</strong>
-                <span>With businesses & agencies</span>
-              </div>
-            </li>
-          </ul>
         </div>
         <div className={styles.portrait}>
           <img
             src="/images/hamid-hero-warm.webp"
             srcSet="/images/responsive/hamid-hero-warm-320.webp 320w, /images/responsive/hamid-hero-warm-480.webp 480w, /images/responsive/hamid-hero-warm-640.webp 640w, /images/responsive/hamid-hero-warm-768.webp 768w, /images/responsive/hamid-hero-warm-960.webp 960w, /images/hamid-hero-warm.webp 1100w"
-            sizes="(max-width: 600px) 100vw, (max-width: 1000px) 58vw, 690px"
+            sizes="(max-width: 600px) 90vw, 480px"
             width={1100}
             height={1100}
             alt="Muhammad Hamid, independent developer and founder of ElevateX."
@@ -90,6 +65,29 @@ export function AboutHero() {
             data-authentic-portrait
           />
         </div>
+        <ul className={styles.identity} aria-label="About Hamid">
+          <li>
+            <IdentityIcon type="location" />
+            <div>
+              <strong>Based in Pakistan</strong>
+              <span>Working worldwide</span>
+            </div>
+          </li>
+          <li>
+            <IdentityIcon type="builder" />
+            <div>
+              <strong>Independent builder</strong>
+              <span>Founder of ElevateX</span>
+            </div>
+          </li>
+          <li>
+            <IdentityIcon type="people" />
+            <div>
+              <strong>Direct collaboration</strong>
+              <span>With businesses & agencies</span>
+            </div>
+          </li>
+        </ul>
       </div>
     </header>
   );

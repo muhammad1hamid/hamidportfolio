@@ -47,6 +47,8 @@ try {
     "scripts/qa-answer-readiness.mjs",
     "scripts/qa-growth-overview.mjs",
     "scripts/qa-about-overview.mjs",
+    "scripts/qa-interactive-capabilities.mjs",
+    "scripts/qa-centered-layout.mjs",
   ]) {
     const test = spawn(process.execPath, [script], { env, stdio: "inherit" });
     const [code] = await once(test, "exit");

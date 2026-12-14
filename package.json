@@ -13,6 +13,8 @@
     "assets:brand": "node scripts/brand-assets.mjs",
     "start": "node scripts/serve.mjs",
     "test:browser": "node scripts/qa.mjs",
+    "test:centered-layout": "node scripts/qa-centered-layout.mjs",
+    "test:interactive-capabilities": "node scripts/qa-interactive-capabilities.mjs",
     "test:seo": "node scripts/qa-seo.mjs",
     "seo:audit": "node scripts/seo-audit.mjs",
     "test:search-policy": "node --test scripts/qa-search-policy.mjs",

@@ -2,7 +2,7 @@ import { Hero } from "@/components/hero/Hero";
 import { Capabilities } from "@/components/sections/Capabilities";
 import { Work } from "@/components/projects/Work";
 import { HumanBehindWork } from "@/components/sections/HumanBehindWork";
-import { Process } from "@/components/sections/Process";
+import { InteractiveCapabilitiesSection } from "@/components/sections/InteractiveCapabilitiesSection";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { Faq } from "@/components/sections/Faq";
 import { Contact } from "@/components/sections/Contact";
@@ -22,7 +22,7 @@ export default function Home() {
       <Capabilities />
       <HumanBehindWork />
       <Testimonials />
-      <Process />
+      <InteractiveCapabilitiesSection />
       <ExploreFurther />
       <Faq />
       <Contact />

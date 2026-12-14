@@ -9,13 +9,6 @@ export function AboutRole() {
   return (
     <section className={styles.role} aria-labelledby="about-role-title">
       <div className={`wrap ${styles.roleInner}`}>
-        <div className={styles.roleArt} data-reveal>
-          <AboutArtwork
-            name="role-chess-king"
-            alt="A prominent orange chess king stands among dark pawns, representing independent thinking and practical execution."
-            sizes="(max-width: 700px) 100vw, 62vw"
-          />
-        </div>
         <div className={styles.roleCopy}>
           <p className={styles.label} data-reveal>
             My role
@@ -59,10 +52,7 @@ export function AboutServices() {
           What I do
         </p>
         <h2 id="about-services-title" data-reveal>
-          Build.
-          <br />
-          Improve.
-          <br />
+          <span>Build. Improve.</span>
           <em>Support.</em>
         </h2>
         <p data-reveal>
