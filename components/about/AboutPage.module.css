@@ -215,11 +215,11 @@
   text-decoration: underline;
   text-underline-offset: 5px;
 }
-.textLinks svg {
+.textLinks > :is(a, button) svg {
   width: 15px;
   height: 15px;
 }
-.textLinks a:hover {
+.textLinks > a:hover {
   color: var(--about-orange);
 }
 .services {

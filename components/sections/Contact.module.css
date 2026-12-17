@@ -25,6 +25,13 @@
   width: 17px;
   height: 17px;
 }
+.channels {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+}
 .links {
   display: flex;
   gap: 6px 22px;
@@ -37,12 +44,16 @@
   min-height: 44px;
 }
 .utilities :is(a, button):focus-visible {
-  outline: 2px solid #ff7925;
+  outline: 2px solid var(--accent);
   outline-offset: 4px;
 }
 @media (max-width: 650px) {
   .utilities {
     align-items: flex-start;
     flex-direction: column;
+  }
+  .channels {
+    width: 100%;
+    justify-content: center;
   }
 }

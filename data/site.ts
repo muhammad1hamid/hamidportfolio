@@ -48,7 +48,8 @@ export const site = {
   email: "hamidwork360@gmail.com",
   whatsapp: "https://wa.me/923356709222",
   linkedin: "https://www.linkedin.com/in/muhammad-hamid-2072b6401/",
-  instagram: "https://www.instagram.com/m.hamid_2006/?hl=en",
+  instagram: "https://www.instagram.com/m.hamid_2006/",
+  youtube: "https://www.youtube.com/@itshamid006",
   agency: {
     name: "ElevateX",
     alternateName: "ElevateX Lab",

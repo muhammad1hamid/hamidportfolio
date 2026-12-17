@@ -5,6 +5,7 @@ import { site } from "@/data/site";
 import { growthGoal } from "@/data/planner";
 import { Arrow } from "@/components/ui/Arrow";
 import { ProjectConversionCTA } from "@/components/shared/ProjectConversionCTA";
+import { SocialLinks } from "@/components/shared/SocialLinks";
 import styles from "./Contact.module.css";
 
 function fitBriefToViewport(modal: HTMLDialogElement | null) {
@@ -46,8 +47,6 @@ export function Contact() {
   const contacts = [
     { title: "Email", url: site.email ? `mailto:${site.email}` : "" },
     { title: "WhatsApp", url: site.whatsapp },
-    { title: "LinkedIn", url: site.linkedin },
-    { title: "Instagram", url: site.instagram },
   ].filter((c) => c.url);
   const prepare = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -87,24 +86,27 @@ export function Contact() {
           >
             Prepare a project brief <Arrow diagonal />
           </button>
-          {contacts.length ? (
-            <div className={styles.links}>
-              {contacts.map((c) => (
-                <a
-                  key={c.title}
-                  href={c.url}
-                  target={c.title === "Email" ? undefined : "_blank"}
-                  rel="noopener noreferrer"
-                >
-                  {c.title} ↗
-                </a>
-              ))}
-            </div>
-          ) : (
-            <span className="contact-pending">
-              Direct contact details are being added.
-            </span>
-          )}
+          <div className={styles.channels}>
+            {contacts.length ? (
+              <div className={styles.links}>
+                {contacts.map((c) => (
+                  <a
+                    key={c.title}
+                    href={c.url}
+                    target={c.title === "Email" ? undefined : "_blank"}
+                    rel="noopener noreferrer"
+                  >
+                    {c.title} ↗
+                  </a>
+                ))}
+              </div>
+            ) : (
+              <span className="contact-pending">
+                Direct contact details are being added.
+              </span>
+            )}
+            <SocialLinks label="Follow Hamid’s work" />
+          </div>
         </div>
       </div>
       <dialog

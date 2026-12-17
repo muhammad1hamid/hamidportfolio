@@ -130,7 +130,7 @@ export const entityGraph = {
       jobTitle: site.role,
       description: site.description,
       homeLocation: { "@type": "Country", name: "Pakistan" },
-      sameAs: [site.linkedin, site.instagram],
+      sameAs: [site.linkedin, site.instagram, site.youtube],
       knowsAbout: site.expertise,
       worksFor: { "@id": absolute("/#organization") },
       affiliation: { "@id": `${site.agency.url}#organization` },

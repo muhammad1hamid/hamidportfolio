@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Arrow } from "@/components/ui/Arrow";
 import { aboutServices } from "@/data/about-services";
 import { site } from "@/data/site";
+import { SocialLinks } from "@/components/shared/SocialLinks";
 import { AboutArtwork } from "./AboutArtwork";
 import styles from "./AboutPage.module.css";
 
@@ -134,12 +135,7 @@ export function AboutApproach() {
             the way your team operates.
           </p>
           <div className={styles.textLinks}>
-            <a href={site.linkedin} target="_blank" rel="noopener noreferrer">
-              LinkedIn <Arrow diagonal />
-            </a>
-            <a href={site.instagram} target="_blank" rel="noopener noreferrer">
-              Instagram <Arrow diagonal />
-            </a>
+            <SocialLinks label="Hamid’s professional and creative profiles" />
             <a href={site.agency.url} target="_blank" rel="noopener noreferrer">
               ElevateX Lab <Arrow diagonal />
             </a>

@@ -2,13 +2,9 @@ import Link from "next/link";
 import { site } from "@/data/site";
 import { CurrentYear } from "@/components/ui/CurrentYear";
 import { AnalyticsPreferences } from "@/components/seo/AnalyticsPreferences";
+import { SocialLinks } from "@/components/shared/SocialLinks";
 
 export function Footer() {
-  const socials = [
-    { label: "LinkedIn", url: site.linkedin },
-    { label: "Instagram", url: site.instagram },
-    { label: "WhatsApp", url: site.whatsapp },
-  ].filter((s) => s.url);
   return (
     <footer className="footer wrap">
       <div className="footer-top">
@@ -63,18 +59,11 @@ export function Footer() {
           © <CurrentYear initialYear={new Date().getFullYear()} /> Hamid
         </span>
         <span>Based in Pakistan · Working worldwide</span>
-        <div>
-          {socials.map((s) => (
-            <a
-              key={s.label}
-              href={s.url}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {s.label} ↗
-            </a>
-          ))}
-        </div>
+        <SocialLinks
+          className="footer-socials"
+          includeWhatsApp
+          label="Hamid’s social and contact profiles"
+        />
         <span>Thoughtfully built.</span>
       </div>
       {!site.noindex && <AnalyticsPreferences origin={site.url} />}
