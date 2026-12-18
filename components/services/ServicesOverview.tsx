@@ -28,8 +28,9 @@ function ServicesHero() {
           </span>
         </h1>
         <p className={styles.heroDescription}>
-          Websites, search visibility, automation and AI assistants — built to
-          help your business attract, engage and grow.
+          Build a website, improve how people find it, connect a repeatable
+          workflow or guide customer enquiries. Start with the work your
+          business needs.
         </p>
         <div className={styles.heroActions}>
           <Link
@@ -222,6 +223,15 @@ export function ServicesOverview() {
             What I can do
             <br className={styles.mobileBreak} /> for your business.
           </h2>
+          <p className={styles.choiceGuide}>
+            Need a website? Start with{" "}
+            <Link href="/web-development/">Web Experiences</Link>. Have a live
+            site that is hard to find? Explore{" "}
+            <Link href="/growth/">Growth Engine</Link>. For repeatable work,
+            choose <a href="#smart-systems">Smart Systems</a>. For website or
+            WhatsApp questions, explore{" "}
+            <a href="#ai-conversations">AI Conversations</a>.
+          </p>
         </div>
         <ServiceCategoryGrid categories={serviceCategories} />
       </section>

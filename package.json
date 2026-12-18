@@ -38,6 +38,7 @@
     "test:about": "node scripts/qa-human-behind-work.mjs",
     "test:about-overview": "node scripts/qa-about-overview.mjs",
     "test:agency": "node scripts/qa-agency.mjs",
+    "test:audit-priorities": "node scripts/qa-audit-priorities.mjs",
     "check:public": "node scripts/check-public-launch.mjs",
     "indexnow": "node scripts/indexnow.mjs",
     "test:architect-engine": "node scripts/qa-architect-engine.mjs",

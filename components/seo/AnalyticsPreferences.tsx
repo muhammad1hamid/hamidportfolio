@@ -59,6 +59,7 @@ export function AnalyticsPreferences({ origin }: { origin: string }) {
   });
   const [open, setOpen] = useState(false);
   const settings = useRef<HTMLButtonElement>(null);
+  const customize = useRef<HTMLButtonElement>(null);
   const googleChoice = useRef<HTMLInputElement>(null);
   const fromFooter = useRef(false);
 
@@ -81,7 +82,13 @@ export function AnalyticsPreferences({ origin }: { origin: string }) {
   };
   const closeSettings = () => {
     setOpen(false);
-    if (fromFooter.current) settings.current?.focus({ preventScroll: true });
+    requestAnimationFrame(() => {
+      const trigger = fromFooter.current ? settings.current : customize.current;
+      const destination = trigger?.getClientRects().length
+        ? trigger
+        : settings.current;
+      destination?.focus({ preventScroll: true });
+    });
   };
   const save = (choices: Choices) => {
     let persisted = false;
@@ -123,16 +130,15 @@ export function AnalyticsPreferences({ origin }: { origin: string }) {
         aria-labelledby="analytics-choice-title"
         data-lenis-prevent
         hidden={!showPanel}
+        onKeyDown={(event) => {
+          if (event.key === "Escape" && open) closeSettings();
+        }}
       >
         <h2 id="analytics-choice-title">Optional analytics</h2>
-        <p>
-          Google Analytics measures visits. Microsoft Clarity records site
-          interactions with project fields masked. Change your choices at any
-          time in Analytics settings.
-        </p>
+        <p>Optional visit and interaction analytics. Your choice.</p>
         {open ? (
           <>
-            <fieldset className="analytics-choices">
+            <fieldset id="analytics-tools" className="analytics-choices">
               <legend>Analytics tools</legend>
               <label>
                 <input
@@ -184,27 +190,42 @@ export function AnalyticsPreferences({ origin }: { origin: string }) {
             </button>
             <button
               type="button"
-              className="button button-accent"
+              className="button button-outline"
               onClick={() => save({ google: true, clarity: true })}
             >
               Allow analytics
             </button>
+          </div>
+        )}
+        <div className="analytics-choice-secondary">
+          {!open && (
             <button
+              ref={customize}
               type="button"
               className="analytics-settings"
+              aria-controls="analytics-choice"
               onClick={() => edit(false)}
             >
               Customize
             </button>
-          </div>
-        )}
-        <div className="analytics-privacy-links">
-          <a href="https://policies.google.com/technologies/partner-sites">
-            Google privacy
-          </a>
-          <a href="https://privacy.microsoft.com/privacystatement">
-            Microsoft privacy
-          </a>
+          )}
+          <details className="analytics-details">
+            <summary>Details &amp; privacy</summary>
+            <p>
+              Google Analytics measures visits. Microsoft Clarity records site
+              interactions with project fields masked. Both are optional and
+              stay off until you allow them. Change your choices at any time in
+              Analytics settings in the footer.
+            </p>
+            <div className="analytics-privacy-links">
+              <a href="https://policies.google.com/technologies/partner-sites">
+                Google privacy
+              </a>
+              <a href="https://privacy.microsoft.com/privacystatement">
+                Microsoft privacy
+              </a>
+            </div>
+          </details>
         </div>
       </section>
       {saved.clarity && (

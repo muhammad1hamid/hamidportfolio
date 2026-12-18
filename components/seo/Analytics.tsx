@@ -58,29 +58,20 @@ export function Analytics() {
   useEffect(() => {
     const previous = lastPathname.current;
     lastPathname.current = pathname;
-    // The Google tag records the initial load. Report later client navigations.
+    // The existing Google tag owns initial and history-based page views. A
+    // second React page_view event would count one navigation twice.
     if (previous === pathname) return;
     const origin = window.location.origin;
     const pageLocation = isAgencyPage(pathname)
       ? agencyMeasurementLocation(window.location)
       : `${origin}${pathname}`;
     const pageReferrer = `${origin}${previous}`;
-    if (
-      window.hamidGoogleAnalyticsAllowed &&
-      (isAgencyPage(previous) || isAgencyPage(pathname))
-    ) {
+    if (window.hamidGoogleAnalyticsAllowed) {
       window.gtag?.("set", {
         page_location: pageLocation,
         page_referrer: pageReferrer,
       });
     }
-    if (!window.hamidGoogleTagLoaded) return;
-    trackGoogleEvent("page_view", {
-      page_location: pageLocation,
-      page_referrer: pageReferrer,
-      page_title: document.title,
-      discovery_source: identifyReferral(document.referrer),
-    });
   }, [pathname]);
 
   useEffect(() => {

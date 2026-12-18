@@ -9,7 +9,8 @@ import { serviceBySlug, type GrowthService } from "@/data/services";
 import markets from "@/data/service-markets.json";
 import { site } from "@/data/site";
 import { projectLinkData } from "@/data/project-events";
-import { growthReading, growthWorkstreams } from "@/data/growth-engine";
+import { growthReading } from "@/data/growth-engine";
+import { DeliveryEvidence } from "@/components/seo/DeliveryEvidence";
 import { growthContactHref } from "@/data/growth-engine";
 import { ProjectConversionCTA } from "@/components/shared/ProjectConversionCTA";
 import { GrowthArtwork } from "./GrowthArtwork";
@@ -68,8 +69,9 @@ function GrowthHero() {
             <em>Be chosen.</em>
           </h1>
           <p className={styles.heroLead}>
-            SEO, AI search visibility and conversion — built around your
-            business.
+            SEO, AI search visibility and enquiry paths for Islamabad businesses
+            and remote teams. Work directly with Hamid, an independent developer
+            based in Pakistan.
           </p>
           <div className={styles.heroActions}>
             <GrowthCta placement="hero" />
@@ -204,25 +206,10 @@ function GrowthDeliverables({ service }: { service: GrowthService }) {
           </h2>
         </div>
         <p>
-          We agree the pages, deliverables and verification before work begins.
-          Not every engagement includes every workstream.
+          Agree the pages, outputs and checks before work begins. Start with an
+          audit, a defined implementation sprint or scheduled reviews.
         </p>
       </div>
-      <dl className={styles.deliveryRows}>
-        {growthWorkstreams.map((item) => (
-          <div key={item.id}>
-            <dt>{item.title}</dt>
-            <dd>
-              <span>May be reviewed</span>
-              {item.review}
-            </dd>
-            <dd>
-              <span>Example output</span>
-              {item.output}
-            </dd>
-          </div>
-        ))}
-      </dl>
       <details className={`${styles.compactDetails} ${styles.auditDetails}`}>
         <summary>
           See sample findings and how the work is delivered{" "}
@@ -563,6 +550,7 @@ export function GrowthOverview({ service }: { service: GrowthService }) {
       <GrowthDiscoveryJourney />
       <GrowthDiagnostic />
       <GrowthDeliverables service={service} />
+      <DeliveryEvidence kind="search" />
       <GrowthEvidence />
       <GrowthBusinessTypes service={service} />
       <GrowthLocalVisibility />

@@ -122,7 +122,8 @@ export default function AgencyPage() {
                 data-agency-placement="hero"
                 data-agency-destination="enquiry"
               >
-                Discuss an agency project <Arrow diagonal />
+                {siteKey ? "Send an agency brief" : "Agency brief on WhatsApp"}{" "}
+                <Arrow diagonal />
               </a>
               <a
                 className="text-link agency-link"
@@ -424,7 +425,11 @@ export default function AgencyPage() {
             )}
           </div>
           <div className="contact-panel agency-enquiry-panel">
-            <h3>Send an agency brief</h3>
+            <h3>
+              {siteKey
+                ? "Send an agency brief"
+                : "Start your brief on WhatsApp"}
+            </h3>
             {siteKey ? (
               <ProjectEnquiryForm
                 siteKey={siteKey}
@@ -434,9 +439,9 @@ export default function AgencyPage() {
             ) : (
               <div className="agency-fallback">
                 <p>
-                  Website submissions are currently unavailable. Share a short
-                  project summary on WhatsApp and keep private client material
-                  for a later conversation.
+                  WhatsApp opens with an editable project summary. Nothing is
+                  sent until you choose to send it. Keep private client material
+                  for a later agreed channel.
                 </p>
                 <a
                   href={whatsapp}
@@ -447,7 +452,7 @@ export default function AgencyPage() {
                   data-agency-placement="enquiry"
                   data-agency-destination="whatsapp"
                 >
-                  Message about an agency project <Arrow diagonal />
+                  Open WhatsApp for your agency project <Arrow diagonal />
                 </a>
               </div>
             )}

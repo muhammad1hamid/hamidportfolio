@@ -1,0 +1,42 @@
+{
+  "title": "Scoped public-page search-readiness review",
+  "preparedBy": "BeyondSEO-assisted audit for Muhammad Hamid",
+  "website": "https://itshamid.com/",
+  "captureDates": ["2026-12-15", "2026-12-18"],
+  "reviewCompletedOn": "2026-12-18",
+  "sourceRevisionBeforeImplementation": "66966e1f14ee5a2544dc2b5779918b56467dc30d",
+  "type": "Dated pre-implementation public-page observations, not business results",
+  "scope": {
+    "sitemapMembers": 75,
+    "distinctPagesInspected": 19,
+    "httpCapturesAcrossTwoDates": 21,
+    "pagesWithPartialBrowserChecks": 7,
+    "sitemapMembersNotInspected": 56
+  },
+  "method": "Inspect initial HTTP HTML for the selected URLs and compare bounded browser observations on a subset. Use the latest capture of each URL for aggregate counts. Browser checks are a subset of the 19 URLs, not additional pages.",
+  "observed": {
+    "http200Pages": 19,
+    "pagesWithOneTitle": 19,
+    "pagesWithOneH1": 19,
+    "pagesWithDescription": 19,
+    "pagesWithSelfCanonical": 19,
+    "imageOccurrences": 124,
+    "uniqueImageSources": 70,
+    "imagesMissingAltAttribute": 0,
+    "imagesWithEmptyAlt": 25,
+    "imagesMissingDimensions": 0,
+    "jsonLdParseErrors": 0,
+    "observedNoindexBlockers": 0
+  },
+  "interpretation": "The selected pages had a usable technical foundation. An empty alternative can be appropriate for decorative or redundant artwork; attribute presence does not prove every description is ideal. Findings support clearer service decisions, enquiry channels and inspectable proof.",
+  "limitations": [
+    "This is a 19-of-75 URL sample, not a sitewide clean bill of health.",
+    "No Search Console, GA4, server logs or private customer records were accessed.",
+    "Actual indexing, rankings, traffic, AI citations and received qualified enquiries were not measured.",
+    "The PageSpeed request was rate-limited; no valid Lighthouse or field Core Web Vitals result was obtained in this source audit.",
+    "No real contact submission or WhatsApp message was sent.",
+    "This record describes the dated release before the subsequent PDF-recommendation implementation."
+  ],
+  "methodReading": "https://itshamid.com/insights/portfolio-search-readiness/",
+  "historicalNote": "The linked article documents a separate November 2026 audit of 46 URLs. Its original date and scope are retained."
+}

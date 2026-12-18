@@ -129,7 +129,8 @@
   font-size: inherit;
 }
 
-.trigger {
+/* Keep the shared FAQ independent of page-level button skins, including Labs. */
+.section .trigger {
   display: grid;
   grid-template-columns: var(--faq-badge) 1px minmax(0, 1fr) var(--faq-control);
   align-items: center;
@@ -142,6 +143,12 @@
   background: none;
   text-align: left;
   touch-action: manipulation;
+}
+
+.section .trigger:hover {
+  color: var(--faq-ink);
+  background: none;
+  border-color: transparent;
 }
 
 .item:first-child .trigger {
@@ -387,7 +394,7 @@
     padding: 22px 30px 46px;
   }
 
-  .trigger,
+  .section .trigger,
   .item:first-child .trigger {
     min-height: 78px;
     padding-block: 18px;
@@ -441,7 +448,7 @@
     padding: 15px 20px 34px;
   }
 
-  .trigger,
+  .section .trigger,
   .item:first-child .trigger {
     grid-template-columns: var(--faq-badge) minmax(0, 1fr) var(--faq-control);
     min-height: 74px;

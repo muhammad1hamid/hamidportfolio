@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { mkdir, writeFile } from "node:fs/promises";
 import { setTimeout as delay } from "node:timers/promises";
 import { chromium } from "playwright-core";
+import { enquirySource, isEnquiryService } from "../data/project-enquiry.mjs";
 
 const origin = "https://itshamid.com";
 const base = process.env.QA_BASE_URL || "http://127.0.0.1:3000";
@@ -59,6 +60,22 @@ async function session() {
             ? { campaignQuery: location.search }
             : {}),
           consent: url.searchParams.get("gcs"),
+          ...(event === "page_view"
+            ? {
+                hasQuery: Boolean(location.search),
+                // The site's own contact links carry bounded source/service
+                // enums. Keep arbitrary visitor data out of these journeys.
+                hasUntrustedQuery:
+                  location.pathname !== "/for-agencies/" &&
+                  [...location.searchParams].some(([key, value]) =>
+                    key === "source"
+                      ? enquirySource(value) !== value
+                      : key === "service"
+                        ? !isEnquiryService(value)
+                        : true,
+                  ),
+              }
+            : {}),
           ...(event === "ai_referral_landing"
             ? {
                 aiSource:
@@ -154,7 +171,9 @@ try {
     .getByRole("link", { name: "Discuss a project" })
     .click();
   await page.waitForURL("**/contact/?source=home");
-  await page.getByRole("link", { name: "Message Hamid on WhatsApp" }).waitFor();
+  await page
+    .getByRole("form", { name: "Project enquiry", exact: true })
+    .waitFor();
   await page.waitForFunction(() =>
     window.dataLayer.some(
       (entry) =>
@@ -173,9 +192,13 @@ try {
       ["/contact/", "G101"],
     ],
   );
+  assert.ok(
+    clientPageViews.every((hit) => !hit.hasUntrustedQuery),
+    "App-generated contact navigation must contain only bounded source/service context",
+  );
   assert.equal(requests.container, 1);
   checks.push(
-    "Client navigation sends one new page view through the existing tag",
+    "Client navigation sends one history-based page view through the existing tag",
   );
 
   const homeViews = requests.hits.filter(

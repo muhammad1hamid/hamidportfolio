@@ -88,6 +88,23 @@
   line-height: 1.7;
   text-wrap: pretty;
 }
+
+.choiceGuide {
+  max-width: 760px;
+  margin: 18px auto 0;
+  color: var(--soft);
+  font-size: 15px;
+  line-height: 1.7;
+  text-align: center;
+  text-wrap: pretty;
+}
+
+.choiceGuide a {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 4px;
+}
 .heroActions {
   display: flex;
   justify-content: center;

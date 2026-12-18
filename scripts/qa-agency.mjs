@@ -143,7 +143,9 @@ try {
           `Width ${width}`,
         );
         const cta = await page
-          .getByRole("link", { name: "Discuss an agency project", exact: true })
+          .locator(
+            'a[data-agency-placement="hero"][data-agency-destination="enquiry"]',
+          )
           .boundingBox();
         assert.ok(
           cta && cta.height >= 44 && cta.y + cta.height < height,
@@ -222,7 +224,7 @@ try {
     async () => {
       const paths = [
         ["/", "#about", /For agencies/i],
-        ["/services/", "main", /Explore Agency Partnerships/i],
+        ["/services/", "main", /Development for agencies/i],
         [
           "/work/bridal-house/",
           "main",
@@ -242,7 +244,7 @@ try {
       }
       await visit("/services/");
       await page
-        .getByRole("link", { name: "Explore Agency Partnerships" })
+        .getByRole("link", { name: /Development for agencies/i })
         .click();
       await page.waitForURL("**/for-agencies/");
       assert.equal(
@@ -305,7 +307,7 @@ try {
           .tap();
         await mobile.waitForURL("**/#agency-enquiry");
         const send = mobile.getByRole("link", {
-          name: "Message about an agency project",
+          name: "Open WhatsApp for your agency project",
         });
         const target = new URL(await send.getAttribute("href"));
         assert.equal(
@@ -359,7 +361,9 @@ try {
         );
         assert.equal(
           await staticPage
-            .getByRole("link", { name: "Message about an agency project" })
+            .getByRole("link", {
+              name: "Open WhatsApp for your agency project",
+            })
             .isVisible(),
           true,
         );
@@ -400,12 +404,21 @@ try {
         await moving.waitForFunction(
           () => !document.documentElement.hasAttribute("data-origin-intro"),
         );
+        // With full motion, below-fold resources enter the accessibility tree
+        // when the visitor reaches them through the existing scroll reveal.
         await moving
-          .getByRole("link", { name: "Explore Agency Partnerships" })
+          .locator("#services-agency-title")
+          .evaluate((link) =>
+            link.scrollIntoView({ block: "center", behavior: "instant" }),
+          );
+        await moving
+          .getByRole("link", { name: /Development for agencies/i })
           .click();
         await moving.waitForURL("**/for-agencies/");
         await moving
-          .getByRole("link", { name: "Discuss an agency project" })
+          .locator(
+            'a[data-agency-placement="hero"][data-agency-destination="enquiry"]',
+          )
           .click();
         await moving.waitForURL("**/#agency-enquiry");
         assert.equal(

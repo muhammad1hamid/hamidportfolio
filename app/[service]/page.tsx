@@ -15,6 +15,7 @@ import { GrowthEngine } from "@/components/seo/GrowthEngine";
 import { WebDevelopmentWork } from "@/components/seo/WebDevelopmentWork";
 import { site } from "@/data/site";
 import { EditorialFAQ } from "@/components/ui/EditorialFAQ";
+import { DeliveryEvidence } from "@/components/seo/DeliveryEvidence";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -162,6 +163,10 @@ export default async function ServicePage({
             Read practical planning guides ↗
           </Link>
         </aside>
+      )}
+      {web && <DeliveryEvidence kind="website" />}
+      {service.slug === "workflow-automation" && (
+        <DeliveryEvidence kind="workflow" />
       )}
       <ServiceBuyerGuide slug={service.slug} />
       <EditorialFAQ

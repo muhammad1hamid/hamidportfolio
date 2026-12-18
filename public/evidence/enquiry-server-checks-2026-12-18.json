@@ -1,0 +1,87 @@
+{
+  "title": "Controlled enquiry endpoint checks",
+  "preparedBy": "Automated verification for Muhammad Hamid's portfolio",
+  "checkedAt": "2026-12-18T10:31:51.304Z",
+  "environment": "Node test runner with an in-memory store and simulated CAPTCHA and email providers",
+  "command": "node --test scripts/qa-enquiry-server.mjs",
+  "scope": "Validation, duplicate and concurrent requests, retry idempotency, provider acceptance and agency-specific rules",
+  "counts": {
+    "tests": 12,
+    "pass": 12,
+    "fail": 0
+  },
+  "checks": [
+    {
+      "name": "shared validation normalizes input and restricts enum, URL and field sizes",
+      "passed": true
+    },
+    {
+      "name": "missing or incomplete provider configuration keeps all submissions unavailable",
+      "passed": true
+    },
+    {
+      "name": "HTTP method, exact origin, MIME, size, malformed JSON and fields are checked before provider access",
+      "passed": true
+    },
+    {
+      "name": "Turnstile must confirm the token, expected hostname and action",
+      "passed": true
+    },
+    {
+      "name": "verified provider acceptance creates a durable receipt and a plain-text notification",
+      "passed": true
+    },
+    {
+      "name": "replays and conflicting content never send again",
+      "passed": true
+    },
+    {
+      "name": "a simultaneous identical request returns pending while one email is in flight",
+      "passed": true
+    },
+    {
+      "name": "failure or timeout yields no receipt and a retry sends the same idempotent payload",
+      "passed": true
+    },
+    {
+      "name": "a retry after lost receipt settlement does not cause a second provider acceptance",
+      "passed": true
+    },
+    {
+      "name": "limits by trusted address and global capacity before delivery",
+      "passed": true
+    },
+    {
+      "name": "agency company is required and agency-only choices are allowlisted",
+      "passed": true
+    },
+    {
+      "name": "agency acceptance produces a labeled plain-text notification on the existing delivery path",
+      "passed": true
+    }
+  ],
+  "sourceFiles": [
+    {
+      "file": "scripts/qa-enquiry-server.mjs",
+      "sha256": "dc8233ea3d8cdc31122918d0439c719c91e11f79349a840b85984583ea01fbdf"
+    },
+    {
+      "file": "scripts/enquiry-test-fixture.mjs",
+      "sha256": "e422648e299f2649a1e1ba5afd21f4897ce680d137f37436679ae54c19d5baa9"
+    },
+    {
+      "file": "api/enquiry.mjs",
+      "sha256": "18d94a495a6a4e5db892e67e51050bbdcda91e64ed71b3d526d82c2899829cc2"
+    },
+    {
+      "file": "server/enquiry/config.mjs",
+      "sha256": "4f2bad18ad2e9e5336153660574fe26fde8fec28ede0cfaff3a949bce868194d"
+    }
+  ],
+  "limitations": [
+    "Controlled tests use synthetic visitor details and fixture providers; no external service or receiving inbox was contacted.",
+    "This verifies implementation behavior under the recorded conditions. It does not establish production configuration, inbox delivery, uptime, conversion improvements or client business results.",
+    "A provider-accepted receipt, an actual received message and a qualified enquiry are separate measurements."
+  ],
+  "methodReading": "https://itshamid.com/insights/first-workflow-to-automate/"
+}
