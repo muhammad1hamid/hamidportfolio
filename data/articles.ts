@@ -16,6 +16,12 @@ export type Article = {
     items?: string[];
     links?: { label: string; href: string }[];
     table?: { headers: string[]; rows: string[][] };
+    codeBlocks?: {
+      id: string;
+      title: string;
+      code: string;
+      caption?: string;
+    }[];
   }[];
   sources: { title: string; url: string }[];
 };

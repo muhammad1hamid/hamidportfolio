@@ -27,6 +27,7 @@
     "test:seo-foundation": "node scripts/qa-seo-foundation.mjs",
     "test:local-search": "node scripts/qa-local-search.mjs",
     "test:social": "node scripts/qa-social-preview.mjs",
+    "test:article-toolkit": "node scripts/qa-article-toolkit.mjs",
     "test:performance": "node scripts/qa-performance.mjs",
     "test:origin": "node scripts/qa-origin.mjs",
     "test:discovery": "node scripts/qa-discovery.mjs",

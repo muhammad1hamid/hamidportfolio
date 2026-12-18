@@ -1,4 +1,16 @@
 {
+  "/insights/ai-web-design-toolkit/": {
+    "primaryIntent": "Understand the three tools in Hamid’s design reel and copy a complete agent-compatible setup prompt",
+    "primaryKeyword": "AI web design tools",
+    "supportingTerms": [
+      "Taste Skill design-taste-frontend",
+      "UI UX Pro Max setup",
+      "21st.dev MCP",
+      "AI website design prompt"
+    ],
+    "contentCompleteness": "Answer-first comparison, fictional reel example, per-tool user guides, official sources, copyable complete setup prompt and browser-checked reading",
+    "recommendation": "Review when official packages or agent integrations change; keep installation instructions distinct from verified local use"
+  },
   "/insights/measure-ai-search-visibility/": {
     "primaryIntent": "Measure AI search visibility by checking claims, citations, traffic and enquiries separately",
     "primaryKeyword": "measure AI search visibility",

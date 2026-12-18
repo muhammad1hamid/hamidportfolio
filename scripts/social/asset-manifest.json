@@ -2133,6 +2133,66 @@
       ]
     },
     {
+      "path": "/insights/ai-web-design-toolkit/",
+      "kind": "editorial",
+      "headline": [
+        "3 AI Design Tools You Need to Know"
+      ],
+      "label": "HAMID Insights",
+      "line": "AI-assisted web design",
+      "source": "/images/insights/ai-web-design-toolkit.webp",
+      "imageFit": "contain",
+      "alt": "3 AI Design Tools You Need to Know. Orange typography and layout board, cream color swatches and modular browser panels representing three parts of an AI web design toolkit.",
+      "image": "/images/social/hamid-insights-ai-web-design-toolkit-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 80461,
+      "sha256": "5b63607ce0b5f9852ea1585df873b64297300b964e2994a732e78ff44e4f3967",
+      "textFrames": [
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "HAMID Insights",
+          "x": 66,
+          "y": 151,
+          "width": 118,
+          "height": 17,
+          "size": 17
+        },
+        {
+          "text": "3 AI Design Tools You Need to Know",
+          "x": 62,
+          "y": 220,
+          "width": 511,
+          "height": 232,
+          "size": 66
+        },
+        {
+          "text": "AI-assisted web design",
+          "x": 66,
+          "y": 509,
+          "width": 193,
+          "height": 17,
+          "size": 18
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
+    },
+    {
       "path": "/insights/measure-ai-search-visibility/",
       "kind": "editorial",
       "headline": [

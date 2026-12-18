@@ -6,6 +6,7 @@ The [ElevateX editorial requirements](../../CONTENT-PUBLISHING.md) guide article
 
 | Route | Reader intent and evidence | Contextual destinations | Main next step |
 | --- | --- | --- | --- |
+| `/insights/ai-web-design-toolkit/` | Follow the owner’s three-design-tools reel; compare each tool and copy the complete setup prompt. Current official documentation and a fictional Solaire example | `/blog/business-website-brief/`, `/insights/mobile-website-launch-checklist/`, `/web-development/` | Copy the setup prompt or discuss a page improvement |
 | `/` | Identify Hamid and decide if the work is relevant. Portfolio screenshots and service scope | `/services/`, `/growth/`, `/work/`, `/insights/` | `/contact/?source=home` |
 | `/growth/` | Understand audit, content and conversion implementation. Visible service scope and example scenarios | `/insights/portfolio-search-readiness/`, `/insights/measure-whatsapp-enquiries/`, `/insights/mobile-website-launch-checklist/` | `/contact/#growth-enquiry` |
 | `/insights/` | Read build notes and examples. Current technical article has a real capture and browser evidence | `/insights/hamid-intro-motion/`, `/insights/measure-whatsapp-enquiries/`, `/blog/` | Select an article |

@@ -1,5 +1,320 @@
 [
   {
+    "slug": "ai-web-design-toolkit",
+    "title": "3 AI Design Tools You Need to Know",
+    "description": "Use Taste Skill, UI UX Pro Max and 21st.dev to improve AI-built websites. Follow the reel, try practical examples and copy the complete setup prompt.",
+    "category": "AI-assisted web design",
+    "date": "2026-12-18",
+    "excerpt": "Your AI agent can write the page. These three tools help you give it a clearer design direction. Here is the guide and setup prompt from my DESIGN reel.",
+    "intro": "Taste Skill helps with visual direction, UI UX Pro Max helps establish a design system, and 21st.dev helps you find and adapt UI components. Use them with a clear business brief and browser checks to improve an AI-built website. This guide follows my three-design-tools reel and includes the complete setup prompt you can copy into your coding agent.",
+    "cover": {
+      "alt": "Orange typography and layout board, cream color swatches and modular browser panels representing three parts of an AI web design toolkit.",
+      "caption": "Art direction, a consistent design system and reusable components. Original AI-assisted editorial illustration; not a project screenshot.",
+      "poster": [],
+      "tone": "capture",
+      "socialFit": "contain"
+    },
+    "related": ["web-development", "landing-page-development"],
+    "relatedReads": [
+      "/blog/business-website-brief/",
+      "/insights/mobile-website-launch-checklist/",
+      "/insights/react-hydration-layout-shift/"
+    ],
+    "cta": {
+      "title": "Have a page you want to improve?",
+      "text": "Share the page, its audience and one reference you like. We can work out which design and usability changes will help it do its job.",
+      "message": "Hi Hamid, I came from your three AI design tools guide. I’d like help improving a website. Here is the page, its audience and a reference I like:"
+    },
+    "sections": [
+      {
+        "id": "start-here",
+        "heading": "Why does an AI-built website still look generic?",
+        "paragraphs": [
+          "The page loads. The buttons work. Yet it could belong to almost any business: the same large headline, repeated cards and an image that adds little to the story. Asking the agent to make it more professional often produces another variation of that page.",
+          "My reel uses Solaire, a fictional perfume website, to make the problem visible. A fragrance brand needs a different pace, photography and product presentation from a software dashboard. Writing more code does not tell the agent which of those choices fits.",
+          "The three tools below address different parts of that decision. If you arrived after commenting DESIGN on Instagram, the full installation prompt is linked here. You can copy it first and return to the examples when setup is finished."
+        ],
+        "table": {
+          "headers": [
+            "Tool",
+            "What it helps you decide",
+            "Useful output to ask for"
+          ],
+          "rows": [
+            [
+              "Taste Skill",
+              "How the page should look and feel",
+              "A visual direction, composition and browser review"
+            ],
+            [
+              "UI UX Pro Max",
+              "Which design rules the interface should share",
+              "A palette, type scale, spacing and UX guidance"
+            ],
+            [
+              "21st.dev",
+              "Which component pattern suits a specific job",
+              "A relevant component adapted to your existing site"
+            ]
+          ]
+        },
+        "links": [
+          {
+            "label": "Jump to the complete setup prompt ↓",
+            "href": "#installation-prompt"
+          },
+          {
+            "label": "Find me on Instagram ↗",
+            "href": "https://www.instagram.com/m.hamid_2006/"
+          }
+        ]
+      },
+      {
+        "id": "taste-skill",
+        "heading": "1. Taste Skill: give the page a visual direction",
+        "paragraphs": [
+          "Taste Skill is an instruction pack for your coding agent. Its frontend skill covers art direction, layout, typography, imagery and checking the result in a browser. It gives the agent guidance to use while building; it does not replace the agent or your project.",
+          "In the reel’s perfume example, think about the bottle first. Is it large enough to see? Does the type suit the packaging? Is the space around the product deliberate? Those are more useful questions than asking for extra animation.",
+          "To set it up, check whether design-taste-frontend is already available. If it is missing, the official repository documents the command below; choose your supported agent when prompted. Then explicitly ask the agent to use the skill on one page. Installation is complete only when it can load the instructions."
+        ],
+        "codeBlocks": [
+          {
+            "id": "taste-install",
+            "title": "Taste Skill · documented install command",
+            "code": "npx skills add Leonxlnx/taste-skill --skill design-taste-frontend",
+            "caption": "Run from your project only after checking the official repository and existing setup. Choose your actual coding agent."
+          },
+          {
+            "id": "taste-example",
+            "title": "Try this · Taste Skill prompt",
+            "code": "Use the design-taste-frontend skill to improve this perfume product page.\n\nBrand: Solaire, a fictional fragrance label.\nAudience: perfume collectors comparing scents on a phone.\nGoal: help visitors understand the fragrance and choose a sample.\nAssets: use the approved bottle photograph and packaging colors I attach.\n\nPropose a visual direction before editing. Explain the type, image crop and spacing choices. Keep the existing product information and working controls. Check the finished page in a browser at phone and desktop widths."
+          }
+        ],
+        "links": [
+          {
+            "label": "Taste Skill · official GitHub and installation guide ↗",
+            "href": "https://github.com/Leonxlnx/taste-skill"
+          }
+        ]
+      },
+      {
+        "id": "ui-ux-pro-max",
+        "heading": "2. UI UX Pro Max: make the design choices consistent",
+        "paragraphs": [
+          "UI UX Pro Max supplies design guidance for palettes, typography, interface styles and usability. Use it to establish rules the whole site can share. For Solaire, that could mean choosing a restrained product palette and a readable type pairing, then keeping those choices consistent through the product and sample-selection pages.",
+          "The current official CLI package is ui-ux-pro-max-cli; its command is still uipro. The repository warns that older uipro-cli releases are stale. For Codex CLI, the documented initialization target is codex. Use claude or cursor only when that is the agent you are actually using. Its search scripts require Python 3.",
+          "After setup, ask the agent to load ui-ux-pro-max and explain the proposed design system. On an existing website, have it reuse your current tokens and components. Recommendations need to be applied to the page and checked; a generated palette alone changes nothing on screen."
+        ],
+        "codeBlocks": [
+          {
+            "id": "uipro-install",
+            "title": "UI UX Pro Max · documented Codex CLI example",
+            "code": "npm install -g ui-ux-pro-max-cli\n\n# Run inside the intended project. Choose your actual agent.\nuipro init --ai codex",
+            "caption": "This is an example for Codex CLI, not a command to run for every editor. Check installed tools and Python first."
+          },
+          {
+            "id": "uipro-example",
+            "title": "Try this · design system prompt",
+            "code": "Use ui-ux-pro-max to propose a design system for Solaire, a fictional perfume shop.\n\nThe audience is perfume collectors; the main action is choosing a sample. Inspect the existing framework, styles and design tokens first. Recommend a palette, heading/body type pairing, spacing scale and button states. Explain how the choices support product comparison on a phone.\n\nKeep the existing site identity. Apply the agreed rules to one product page, then check contrast, keyboard focus and mobile readability. Do not invent reviews or sales figures."
+          }
+        ],
+        "links": [
+          {
+            "label": "UI UX Pro Max · official GitHub, CLI and agent options ↗",
+            "href": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+          }
+        ]
+      },
+      {
+        "id": "21st-dev",
+        "heading": "3. 21st.dev: find a component that fits the job",
+        "paragraphs": [
+          "21st.dev is a UI component library with CLI and MCP access. MCP lets a supported coding agent use a connected tool to search the library and retrieve component code. This is different from adding an instruction-only skill.",
+          "The official setup page provides agent-specific connections and a CLI route. CLI login opens a browser; MCP authentication depends on the client. If you already have a working connection, use it. You can browse the library before setting up an agent integration.",
+          "For Solaire, start with one need: a product-image gallery that works on a phone. Search for that component, compare the matches, then adapt the best fit to the site’s typography and controls. Check the component’s license and dependencies before adding its code.",
+          "Verify the connection by asking for a real library search. Then review the adapted component in your project. Finding a component is not evidence that its keyboard behavior, layout or dependencies work in your application."
+        ],
+        "codeBlocks": [
+          {
+            "id": "21st-cli",
+            "title": "21st.dev · documented CLI route",
+            "code": "npm i -g @21st-dev/cli\n21st login",
+            "caption": "Use the official MCP page for your agent’s integration. Complete any browser sign-in yourself; keep tokens out of prompts and source code."
+          },
+          {
+            "id": "21st-example",
+            "title": "Try this · component discovery prompt",
+            "code": "Use the connected 21st.dev tools to find a product-image gallery for this perfume page.\n\nInspect the existing components and design tokens first. Compare suitable library results and link the chosen source. Adapt the gallery to our typography, colors and product images. Review its license, dependencies, image alternatives, keyboard controls and touch behavior. Verify it at mobile and desktop widths before calling it finished."
+          }
+        ],
+        "links": [
+          {
+            "label": "21st.dev · component library ↗",
+            "href": "https://21st.dev/"
+          },
+          {
+            "label": "21st.dev · official CLI and MCP setup ↗",
+            "href": "https://21st.dev/mcp"
+          },
+          {
+            "label": "21st Labs · official GitHub repositories ↗",
+            "href": "https://github.com/21st-dev"
+          }
+        ]
+      },
+      {
+        "id": "give-it-context",
+        "heading": "The part that matters most: give the agent context",
+        "paragraphs": [
+          "Near the end of the reel, the focus moves from tools to the brief. This is where the exercise becomes useful: a perfume storefront, its customers, the type and colors, and the shopping experience belong in the same conversation.",
+          "Compare “make a premium website” with “help a perfume collector compare scent notes and choose a sample on a phone.” The second request gives the agent a visitor, a decision and a device. You can now judge whether the design helps that person.",
+          "Attach screenshots you are allowed to share and say what you like about each: the image crop, the pace of the headings or the way a product option is explained. Keep the reference specific enough to guide a choice. Reproduce your own brand and content rather than copying somebody else’s page.",
+          "Solaire is a fictional demonstration in the reel. The prompts here extend that example; they are not a client case study or a measured comparison of the tools."
+        ],
+        "codeBlocks": [
+          {
+            "id": "design-brief",
+            "title": "Fill this in · your next website brief",
+            "code": "Business and offer: [What do you sell or provide?]\nAudience: [Who is the page for, and what do they need to know?]\nPrimary action: [One action the page should make easy.]\nBrand and assets: [Existing colors, fonts, logo and approved images.]\nReferences: [Attach examples and explain one useful detail in each.]\nExisting project: [Framework, routes and working features to preserve.]\nConstraints: [Budget, content, performance and accessibility needs.]\nSuccess check: [What should a visitor be able to understand or complete?]\n\nFirst inspect the project and summarize this brief. Recommend a design direction, explain the choices, and identify missing facts before building."
+          }
+        ],
+        "links": [
+          {
+            "label": "Plan the content and scope of your website brief ↗",
+            "href": "/blog/business-website-brief/"
+          }
+        ]
+      },
+      {
+        "id": "use-them-together",
+        "heading": "How should you use the three tools together?",
+        "paragraphs": [
+          "The reel introduces Taste Skill, UI UX Pro Max and 21st.dev in that order. For an actual build, I suggest establishing the shared design rules before refining the visual direction and selecting components. Keep the same brief available throughout.",
+          "Start with a single page you can compare before and after. For the perfume example, check whether a visitor can see the bottle, understand the scent, select an option and reach the sample action. A beautiful screenshot is only one part of that review."
+        ],
+        "items": [
+          "Write the brief: business, visitor, action, assets and references.",
+          "Use UI UX Pro Max to propose consistent typography, colors, spacing and usability rules.",
+          "Use Taste Skill to shape the page’s composition, imagery and visual hierarchy around that brief.",
+          "Use 21st.dev for a specific component need, then adapt the selected code to the agreed design.",
+          "Open the real page. Check narrow and wide screens, keyboard navigation, readable text, working controls and reduced motion. Fix the issues you observe."
+        ],
+        "links": [
+          {
+            "label": "Use the mobile website launch checklist for the final pass ↗",
+            "href": "/insights/mobile-website-launch-checklist/"
+          }
+        ]
+      },
+      {
+        "id": "installation-prompt",
+        "heading": "Copy the complete installation and configuration prompt",
+        "paragraphs": [
+          "Open the project in your coding agent, then copy the whole prompt below into its chat. It asks the agent to inspect the environment before choosing a supported setup. This is the full prompt from the reel resource, followed by the practical checks below.",
+          "The text scrolls inside its own box; the Copy button takes the entire prompt, including the part you cannot currently see. Complete any required authentication yourself. If a command or integration has changed, have the agent follow the current official documentation and explain the difference."
+        ],
+        "codeBlocks": [
+          {
+            "id": "full-toolkit-prompt",
+            "title": "Complete AI web design toolkit prompt",
+            "code": "# Install & Configure My AI Web Design Toolkit\n\nI want you to install and configure three tools that will improve the quality of websites and UI designs you build for me.\n\nFirst, inspect my current coding environment, installed tools, and project structure. Identify which AI coding agent you are running in (Codex, Claude Code, Cursor, or another supported agent).\n\nThen install and configure the following three tools using their official documentation and the installation method supported by my environment.\n\n## 1. Taste Skill — Frontend Design Quality\n\nGitHub: [https://github.com/Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)\n\nInstall the `design-taste-frontend` skill.\n\nIts purpose is to improve:\n\n- Visual direction and art direction.\n- Professional layouts and section composition.\n- Typography, spacing, and visual hierarchy.\n- Realistic imagery and appropriate visual assets.\n- Subtle animations and interactions.\n- Responsive design and browser-based visual quality checks.\n\nUse its design principles when building or improving frontend interfaces. Run its visual checks where supported.\n\n## 2. UI UX Pro Max — Design Intelligence\n\nGitHub: [https://github.com/nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)\n\nInstall and initialize UI UX Pro Max using its official CLI and the correct configuration for my coding agent.\n\nIt should help with:\n\n- Industry-specific design systems.\n- Suitable color palettes and typography.\n- UI styles and layout recommendations.\n- UX guidelines and best practices.\n- Design consistency across pages and components.\n- Identifying poor design choices and common UI mistakes.\n\nMake sure it is available when I ask you to design or improve a website.\n\n## 3. 21st.dev — Component Library & MCP\n\nWebsite: [https://21st.dev/](https://21st.dev/)\n\nMCP documentation: [https://21st.dev/mcp](https://21st.dev/mcp)\n\nGitHub: [https://github.com/21st-dev](https://github.com/21st-dev)\n\nSet up the 21st.dev CLI, its supported agent integration, and MCP connection where applicable.\n\nIt should allow you to:\n\n- Search for professionally designed UI components.\n- Find modern hero sections, navigation bars, pricing sections, cards, and other UI elements.\n- Add suitable components to my project.\n- Adapt components to my existing design system.\n- Explore different visual directions instead of repeatedly generating generic layouts.\n\nUse the official installation and authentication instructions. If login is required, guide me through it.\n\n## Important Instructions\n\n1. Check the official documentation before installing anything.\n2. Detect my current AI coding agent and use its compatible installation method.\n3. Do not blindly install duplicate versions if a tool is already installed.\n4. Do not overwrite or damage my existing project files, configurations, or dependencies.\n5. Do not expose API keys, tokens, or private credentials.\n6. If an installation requires my permission, authentication, or an interactive step, ask me before proceeding.\n7. Verify that each tool is installed and working. Do not claim success if verification fails.\n8. If any tool is incompatible with my environment, explain the limitation and provide the best supported alternative.\n\n## How I Want You to Use These Tools\n\nWhenever I ask you to build a website or improve its design:\n\n- Understand the business, target audience, and purpose first.\n- Use UI UX Pro Max to establish a suitable design system.\n- Use Taste Skill for art direction, frontend quality, and visual refinement.\n- Use 21st.dev to discover suitable components when they genuinely improve the result.\n- Keep the entire website visually consistent.\n- Avoid generic AI-generated layouts, repetitive sections, unnecessary gradients, excessive animations, and random component choices.\n- Make the final result responsive, polished, and professional.\n\n**Do not just install these tools. Configure them properly, verify them, and explain how I can use each one in future projects.**\n\nAt the end, provide a short installation report showing:\n\n- What was installed.\n- What was configured.\n- Whether verification passed.\n- How I can activate or use each tool.\n- Any remaining steps I need to complete.",
+            "caption": "Scroll inside this box. Copy takes the entire prompt. Paste it into your coding agent with the intended project open."
+          }
+        ],
+        "links": [
+          {
+            "label": "Return to the three-tool comparison ↑",
+            "href": "#start-here"
+          }
+        ]
+      },
+      {
+        "id": "setup-questions",
+        "heading": "What should you check before calling setup complete?",
+        "paragraphs": [
+          "Ask for evidence of discovery, configuration and use. “Installed successfully” tells you very little if the agent cannot load the skill or make a real library request. The installation prompt asks for a report so those steps remain visible.",
+          "These instructions were checked against the official project documentation on 18 December 2026. The setup commands are documented examples, not a claim that every editor, operating system or account has been tested here. Recheck the linked guides if your environment differs."
+        ],
+        "table": {
+          "headers": ["Question", "Practical answer"],
+          "rows": [
+            [
+              "Do I need all three?",
+              "Use the tool that addresses your current problem. A component search will not settle an unclear business brief."
+            ],
+            [
+              "Will this work in Codex, Claude Code or Cursor?",
+              "The linked projects document supported integrations. Ask the agent to identify its actual client and use that setup, then verify discovery."
+            ],
+            [
+              "Does 21st.dev need authentication?",
+              "The setup depends on the client or CLI route. Follow the official sign-in flow and keep credentials private."
+            ],
+            [
+              "What proves a skill is available?",
+              "The agent can identify and load its instructions, then apply them to a small design task."
+            ],
+            [
+              "What proves the website improved?",
+              "Compare the actual page against the visitor’s task and check it in a browser. Tool installation alone does not establish quality or business results."
+            ]
+          ]
+        },
+        "codeBlocks": [
+          {
+            "id": "verify-toolkit",
+            "title": "After setup · verification prompt",
+            "code": "Verify the toolkit in this project.\n\n1. Identify the active coding agent and the instructions it can actually load for Taste Skill and UI UX Pro Max.\n2. Run a real 21st.dev search through the configured integration, or explain what is still missing.\n3. Apply the design workflow to one existing page without changing unrelated files.\n4. Check mobile and desktop rendering, keyboard use and the page’s primary action.\n5. Report what was configured, what passed, what failed and what I still need to do. Keep credentials private and do not claim checks you could not run."
+          }
+        ]
+      },
+      {
+        "id": "your-next-page",
+        "heading": "Try it on one page before redesigning everything",
+        "paragraphs": [
+          "Choose the page where a visitor makes one important decision. Save the current version, write the brief and use the toolkit to improve that experience. Compare the result with the original: is the message clearer, is the content easier to read, and does the main action work on a phone?",
+          "That is the idea behind this resource: give your agent better direction, then judge the page it actually builds. Explore more of my website work here, and follow my Instagram for design walkthroughs."
+        ],
+        "links": [
+          {
+            "label": "Explore my website portfolio ↗",
+            "href": "/work/"
+          },
+          {
+            "label": "Meet Muhammad Hamid ↗",
+            "href": "/about/"
+          },
+          {
+            "label": "Follow Hamid on Instagram ↗",
+            "href": "https://www.instagram.com/m.hamid_2006/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Taste Skill — official repository, skill name and installation instructions",
+        "url": "https://github.com/Leonxlnx/taste-skill"
+      },
+      {
+        "title": "UI UX Pro Max — official CLI package, supported agents, Python prerequisite and usage",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+      },
+      {
+        "title": "21st.dev — official component library",
+        "url": "https://21st.dev/"
+      },
+      {
+        "title": "21st MCP — official CLI, agent integration and authentication guide",
+        "url": "https://21st.dev/mcp"
+      },
+      {
+        "title": "21st Labs — official GitHub organization",
+        "url": "https://github.com/21st-dev"
+      }
+    ]
+  },
+  {
     "slug": "measure-ai-search-visibility",
     "title": "How to Measure AI Search Visibility for Your Business",
     "description": "Track mentions, citations, clicks and enquiries across Google, Bing and ChatGPT. Use a worked example to check whether an AI answer gets your business right.",

@@ -1,5 +1,7 @@
 # Keyword and intent map — 10 December 2026
 
+Added on 18 December 2026: `/insights/ai-web-design-toolkit/` answers how to use the three tools in Hamid’s design reel. Its focus topic is **AI web design tools**, supported by Taste Skill, UI UX Pro Max setup, 21st.dev MCP and AI website design prompts. This is a practical resource with documented instructions and a fictional example, distinct from hiring, website scoping and launch-checklist intent. These terms are qualitative assignments, not measured search-volume or ranking claims.
+
 These are qualitative intent assignments to existing URLs, not measured search volumes, difficulty scores or guaranteed rankings. Canonical service pages own commercial commissioning terms; guides answer decisions; project stories prove interface work. Islamabad is a service market with meetings by arrangement, not a verified office. No new city/country doorway pages or hreflang versions are created.
 
 | Existing route                                      | Primary buyer/reader intent                                                                | Primary query theme                        |

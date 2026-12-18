@@ -8,6 +8,7 @@ import { socialImageFor } from "@/data/social-preview";
 import { ContentPage, ProjectCta } from "./ContentPage";
 import { InsightImage } from "./InsightImage";
 import { JsonLd } from "./JsonLd";
+import { ArticleCodeBlock } from "./ArticleCodeBlock";
 
 type ArticleDetailProps =
   | { article: Article; library: "blog" }
@@ -130,10 +131,24 @@ export function ArticleDetail(props: ArticleDetailProps) {
                   </table>
                 </div>
               )}
+              {section.codeBlocks?.map((block) => (
+                <ArticleCodeBlock key={block.id} {...block} />
+              ))}
               {section.links && (
                 <div className="related-links">
                   {section.links.map((link) => (
-                    <Link href={link.href} key={link.href}>
+                    <Link
+                      href={link.href}
+                      key={link.href}
+                      target={
+                        link.href.startsWith("https://") ? "_blank" : undefined
+                      }
+                      rel={
+                        link.href.startsWith("https://")
+                          ? "noopener noreferrer"
+                          : undefined
+                      }
+                    >
                       {link.label}
                     </Link>
                   ))}
