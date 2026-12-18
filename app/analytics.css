@@ -12,33 +12,33 @@
 .analytics-choice {
   position: fixed;
   z-index: 350;
-  inset-inline-start: max(12px, env(safe-area-inset-left));
-  inset-block-end: max(12px, env(safe-area-inset-bottom));
-  width: min(392px, calc(100vw - 24px));
-  max-height: calc(100dvh - 24px);
+  inset-inline-start: max(20px, env(safe-area-inset-left));
+  inset-block-end: max(20px, env(safe-area-inset-bottom));
+  width: min(392px, calc(100vw - 40px));
+  max-height: calc(100dvh - 40px);
   overflow-y: auto;
   overscroll-behavior: contain;
-  padding: 12px 14px;
+  padding: 20px 20px 12px;
   border: 1px solid #57534e;
   border-radius: 16px;
   background: #181715;
   color: #f0f0ec;
   box-shadow: 0 8px 36px #0007;
-  text-align: center;
+  text-align: left;
 }
 
 .analytics-choice h2 {
   margin: 0;
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 700;
   line-height: 1.4;
 }
 
 .analytics-choice p {
-  margin: 4px 0 8px;
+  margin: 8px 0 16px;
   color: #d0cbc5;
   font-size: 13px;
-  line-height: 1.45;
+  line-height: 1.6;
 }
 
 .analytics-privacy-links {
@@ -71,23 +71,44 @@
 .analytics-choice-secondary {
   display: flex;
   flex-wrap: wrap;
-  align-items: start;
-  justify-content: space-evenly;
-  gap: 0 12px;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 16px;
+  margin-top: 4px;
 }
 
 .analytics-choice-secondary > .analytics-settings,
 .analytics-details > summary {
   min-height: 44px;
-  padding: 10px 4px;
+  padding: 10px 0;
   font-size: 12px;
   line-height: 24px;
   cursor: pointer;
 }
 
 .analytics-details > summary {
+  display: block;
+  color: var(--soft);
   text-decoration: underline;
   text-underline-offset: 4px;
+}
+
+.analytics-details > summary::marker,
+.analytics-details > summary::-webkit-details-marker {
+  display: none;
+  content: "";
+}
+
+.analytics-details > summary::after {
+  content: "+";
+  display: inline-block;
+  margin-left: 8px;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.analytics-details[open] > summary::after {
+  content: "−";
 }
 
 .analytics-details[open] {
@@ -95,7 +116,7 @@
 }
 
 .analytics-details .analytics-privacy-links {
-  justify-content: center;
+  justify-content: flex-start;
 }
 
 .analytics-choice :is(button, a, summary, input):focus-visible {
@@ -104,6 +125,7 @@
 }
 
 .analytics-choice-actions .button {
+  justify-content: center;
   min-height: 44px;
   padding: 8px 14px;
   font-size: 13px;
@@ -138,4 +160,14 @@
   width: 18px;
   height: 18px;
   accent-color: var(--accent);
+}
+
+@media (max-width: 480px) {
+  .analytics-choice {
+    inset-inline-start: max(12px, env(safe-area-inset-left));
+    inset-block-end: max(12px, env(safe-area-inset-bottom));
+    width: calc(100vw - 24px);
+    max-height: calc(100dvh - 24px);
+    padding: 16px 16px 8px;
+  }
 }

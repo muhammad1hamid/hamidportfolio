@@ -75,7 +75,7 @@ async function session(width, consent = false) {
 
 try {
   await check(
-    "Compact consent at 320, 390 and 1440px, equal choices and no pre-consent analytics",
+    "Branded consent at 320, 390 and 1440px, equal-size choices and no pre-consent analytics",
     async () => {
       for (const width of [320, 390, 1440]) {
         const { context, page, external } = await session(width);
@@ -86,7 +86,7 @@ try {
           await page.evaluate(() => document.fonts.ready);
           const box = await panel.boundingBox();
           assert.ok(
-            box.height <= (width === 320 ? 210 : 190),
+            box.height <= 250,
             `${width}px initial panel is ${box.height}px high`,
           );
           const decline = await panel

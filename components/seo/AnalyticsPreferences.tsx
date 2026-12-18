@@ -135,7 +135,10 @@ export function AnalyticsPreferences({ origin }: { origin: string }) {
         }}
       >
         <h2 id="analytics-choice-title">Optional analytics</h2>
-        <p>Optional visit and interaction analytics. Your choice.</p>
+        <p>
+          Optional analytics help me improve this site. Both tools stay off
+          until you allow them.
+        </p>
         {open ? (
           <>
             <fieldset id="analytics-tools" className="analytics-choices">
@@ -190,7 +193,7 @@ export function AnalyticsPreferences({ origin }: { origin: string }) {
             </button>
             <button
               type="button"
-              className="button button-outline"
+              className="button button-accent"
               onClick={() => save({ google: true, clarity: true })}
             >
               Allow analytics
