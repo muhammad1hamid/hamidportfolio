@@ -35,7 +35,7 @@
   gap: 18px;
   margin-bottom: 30px;
   color: #eee9e0;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 650;
   line-height: 1.5;
   letter-spacing: 0.14em;
@@ -121,7 +121,7 @@
   gap: 8px;
   min-height: 44px;
   color: #c9c5bc;
-  font-size: 13px;
+  font-size: 14px;
   text-underline-offset: 5px;
 }
 
@@ -145,7 +145,7 @@
   align-self: end;
   padding-block: 36px 48px;
   color: #d1ccc3;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.6;
 }
 
@@ -240,7 +240,7 @@
   justify-content: flex-end;
   gap: 8px;
   padding: 1px 3px 7px;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 650;
 }
 
@@ -261,7 +261,7 @@
   display: block;
   padding: 6px 3px 1px;
   color: #c9c5bc;
-  font-size: 10px;
+  font-size: 13px;
   line-height: 1.4;
   text-align: right;
 }
@@ -364,6 +364,7 @@
   bottom: 8%;
   width: 43%;
   margin: 0;
+  container: sample-metric / inline-size;
   padding: 15px;
   border: 1px solid #969084;
   background: #1a1b1a;
@@ -374,7 +375,7 @@
 .analytics figcaption {
   margin-bottom: 10px;
   color: #c3bdb2;
-  font-size: 10px;
+  font-size: 13px;
   line-height: 1.4;
 }
 
@@ -383,7 +384,7 @@
   align-items: center;
   gap: 13px;
   color: #b8b3a9;
-  font-size: 10px;
+  font-size: 13px;
   line-height: 1.5;
 }
 
@@ -414,14 +415,14 @@
 }
 
 .metric > span {
-  font-size: 10px;
+  font-size: 13px;
   line-height: 1.4;
 }
 
 .metric small {
   display: block;
   color: #b8b3a9;
-  font-size: 9px;
+  font-size: 13px;
 }
 
 .checklist {
@@ -512,7 +513,7 @@
     justify-content: center;
     gap: 13px;
     margin-bottom: 23px;
-    font-size: 11px;
+    font-size: 13px;
   }
 
   .eyebrow::before {
@@ -580,7 +581,7 @@
   .location {
     justify-content: center;
     padding: 3px 0 0;
-    font-size: 12px;
+    font-size: 14px;
   }
 }
 
@@ -597,7 +598,7 @@
   .eyebrow {
     gap: 10px;
     margin-bottom: 20px;
-    font-size: 11px;
+    font-size: 13px;
     letter-spacing: 0.12em;
   }
 
@@ -626,7 +627,7 @@
 
   .agencyLink {
     gap: 5px;
-    font-size: 12px;
+    font-size: 14px;
   }
 
   .agencyLink svg {
@@ -634,13 +635,22 @@
     height: 13px;
   }
 
+  .project {
+    z-index: 4;
+    top: auto;
+    bottom: 1%;
+    right: 0;
+    transform: rotate(2deg);
+  }
+
   .projectInner {
-    padding: 5px;
+    padding: 4px;
   }
 
   .projectLabel {
     padding: 1px 1px 5px;
-    font-size: 10px;
+    gap: 3px;
+    justify-content: space-between;
   }
 
   .projectLabel svg {
@@ -650,13 +660,14 @@
 
   .projectProof {
     padding: 4px 1px 0;
-    font-size: 9px;
+    text-align: left;
   }
 
   .analytics {
     bottom: 1%;
-    width: 40%;
-    padding: 10px;
+    width: 36%;
+    padding: 8px;
+    transform: rotate(-3deg);
   }
 
   .plan {
@@ -669,20 +680,7 @@
 
   .analytics figcaption {
     margin-bottom: 6px;
-    font-size: 9px;
-  }
-
-  .analyticsTabs {
-    gap: 6px;
-    font-size: 8px;
-  }
-
-  .analyticsTabs > span:first-child {
-    display: none;
-  }
-
-  .metric {
-    display: block;
+    font-size: 13px;
   }
 
   .metric strong {
@@ -692,28 +690,33 @@
   .metric > span {
     display: block;
     margin-top: 2px;
-    font-size: 9px;
-  }
-
-  .metric small {
-    font-size: 8px;
+    font-size: 13px;
   }
 
   .location {
     gap: 11px;
-    font-size: 12px;
+    font-size: 14px;
   }
 
   .location span {
     padding-left: 11px;
+    text-align: center;
+    text-wrap: balance;
+  }
+}
+
+@container sample-metric (width < 220px) {
+  .analyticsTabs {
+    display: none;
+  }
+  .metric {
+    display: block;
   }
 }
 
 @media (max-width: 380px) {
-  .analytics {
-    width: 36%;
-    padding: 8px;
-    transform: rotate(-3deg);
+  .projectLabel svg {
+    display: none;
   }
 }
 

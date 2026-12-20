@@ -6,7 +6,6 @@ import { InteractiveCapabilitiesSection } from "@/components/sections/Interactiv
 import { Testimonials } from "@/components/sections/Testimonials";
 import { Faq } from "@/components/sections/Faq";
 import { Contact } from "@/components/sections/Contact";
-import { MobileContact } from "@/components/layout/MobileContact";
 import { site } from "@/data/site";
 import { pageMeta, pageSchema } from "@/data/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -26,7 +25,6 @@ export default function Home() {
       <ExploreFurther />
       <Faq />
       <Contact />
-      <MobileContact />
       <JsonLd
         data={pageSchema("/", site.title, site.description, {
           mainEntity: "/#person",

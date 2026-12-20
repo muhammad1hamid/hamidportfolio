@@ -15,7 +15,7 @@ export const servicePillars = [
     name: "Web Experiences",
     action: "Build",
     summary:
-      "Distinctive websites, focused landing pages and dashboards that make work easier.",
+      "Websites, landing pages and dashboards built around your business.",
     href: "/web-development/",
   },
   {
@@ -23,7 +23,7 @@ export const servicePillars = [
     name: "Growth Engine",
     action: "Get discovered",
     summary:
-      "Make your business easier to find, understand and choose across search and AI.",
+      "Help customers find you in search results and AI answers.",
     href: "/growth/",
   },
   {
@@ -31,7 +31,7 @@ export const servicePillars = [
     name: "Smart Systems",
     action: "Automate",
     summary:
-      "Connect tools and hand off repeatable work with practical automation.",
+      "Connect your tools and automate routine follow-ups.",
     href: "/services/#smart-systems",
   },
   {
@@ -39,7 +39,7 @@ export const servicePillars = [
     name: "AI Conversations",
     action: "Connect",
     summary:
-      "Answer common questions and guide enquiries through your site or WhatsApp.",
+      "Answer questions on your website or WhatsApp.",
     href: "/services/#ai-conversations",
   },
 ].map((pillar) => ({

@@ -1,12 +1,13 @@
 [
   {
     "slug": "ai-web-design-toolkit",
+    "featuredSection": { "id": "installation-prompt", "label": "Jump to the setup prompt" },
     "title": "3 AI Design Tools You Need to Know",
     "description": "Use Taste Skill, UI UX Pro Max and 21st.dev to improve AI-built websites. Follow the reel, try practical examples and copy the complete setup prompt.",
     "category": "AI-assisted web design",
     "date": "2026-12-18",
     "excerpt": "Your AI agent can write the page. These three tools help you give it a clearer design direction. Here is the guide and setup prompt from my DESIGN reel.",
-    "intro": "Taste Skill helps with visual direction, UI UX Pro Max helps establish a design system, and 21st.dev helps you find and adapt UI components. Use them with a clear business brief and browser checks to improve an AI-built website. This guide follows my three-design-tools reel and includes the complete setup prompt you can copy into your coding agent.",
+    "intro": "Use Taste Skill for visual direction, UI UX Pro Max for design rules and 21st.dev for components. Try all three on a perfume website with the setup prompt from my DESIGN reel.",
     "cover": {
       "alt": "Orange typography and layout board, cream color swatches and modular browser panels representing three parts of an AI web design toolkit.",
       "caption": "Art direction, a consistent design system and reusable components. Original AI-assisted editorial illustration; not a project screenshot.",

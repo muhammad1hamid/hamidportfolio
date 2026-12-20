@@ -54,7 +54,7 @@ const cards = [
   {
     id: "web-experiences",
     design: "web",
-    description: "Purposeful websites & interfaces",
+    description: "Sites & dashboards",
     path: "m8 6-6 6 6 6m8-12 6 6-6 6m-2-14-4 16",
     preview: <WebsitePreview />,
     previewLabel:
@@ -63,7 +63,7 @@ const cards = [
   {
     id: "growth-engine",
     design: "growth",
-    description: "Search visibility · SEO / AEO",
+    description: "SEO & AI search",
     path: "M16.5 16.5 21 21m-2-10.5a8.5 8.5 0 1 1-17 0 8.5 8.5 0 0 1 17 0Z",
     preview: <SearchPreview />,
     previewLabel: "Illustrative Google search interface for a sample business.",
@@ -71,7 +71,7 @@ const cards = [
   {
     id: "smart-systems",
     design: "systems",
-    description: "Useful automation & workflows",
+    description: "Workflow automation",
     path: "M9 2h6v5H9V2ZM2 17h6v5H2v-5Zm14 0h6v5h-6v-5ZM12 7v5m-7 5v-5h14v5",
     preview: <WorkflowPreview />,
     previewLabel:

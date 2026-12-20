@@ -13,9 +13,6 @@ export function ServiceBuyerGuide({ slug }: { slug: string }) {
       >
         <h2 id="compare-approaches">{guide.comparisonHeading}</h2>
         <p>{guide.comparisonAnswer}</p>
-        <p className="service-table-hint">
-          Scroll across to compare all three columns.
-        </p>
         <div
           className="comparison-table"
           role="region"
@@ -36,8 +33,14 @@ export function ServiceBuyerGuide({ slug }: { slug: string }) {
               {guide.rows.map(([approach, use, boundary]) => (
                 <tr key={approach}>
                   <th scope="row">{approach}</th>
-                  <td>{use}</td>
-                  <td>{boundary}</td>
+                  {[use, boundary].map((cell, index) => (
+                    <td key={index}>
+                      <span className="comparison-label" aria-hidden="true">
+                        {guide.headers[index + 1]}
+                      </span>
+                      {cell}
+                    </td>
+                  ))}
                 </tr>
               ))}
             </tbody>

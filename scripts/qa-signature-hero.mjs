@@ -151,7 +151,7 @@ async function checkComposition(page, width) {
       copyCentered: [
         "#hero-title",
         ".hero-description",
-        ".hero-eyebrow",
+        ...(innerWidth >= 768 ? [".hero-eyebrow"] : []),
         ".hero-actions",
       ].every((selector) => {
         const node = document.querySelector(selector);
@@ -161,8 +161,8 @@ async function checkComposition(page, width) {
       portraitCentered: centered(portrait),
       portraitCopyOrder:
         innerWidth < 768
-          ? rect(".hero-composition").top >= rect("#hero-title").bottom &&
-            rect(".hero-description").top >= rect(".hero-composition").bottom
+          ? rect(".hero-description").top >= rect("#hero-title").bottom &&
+            rect(".hero-composition").top >= ctaBottom
           : face.top >= ctaBottom - 3,
       photoWidth: Math.round(photo.width),
       eyes,
@@ -489,7 +489,7 @@ try {
       );
       assert.equal(
         (await page.locator(".hero-description").innerText()).trim(),
-        "I’m Hamid. I build distinctive websites, improve search visibility, and create practical AI systems for growing businesses.",
+        "I’m Hamid. I build websites, improve search visibility and automate follow-ups.",
       );
       assert.equal(
         await page
@@ -559,17 +559,18 @@ try {
           Object.values(layout.mobileCluster).every(Boolean),
           `${width}px mobile composition: ${JSON.stringify(layout.mobileCluster)}`,
         );
+        assert.equal(layout.foldedCards, 3, width + " mobile cards must all fit above the fold");
         const [primaryBox, secondaryBox] = await page
           .locator(".hero-actions a")
           .evaluateAll((links) =>
             links.map((link) => {
               const rect = link.getBoundingClientRect();
-              return { top: rect.top, bottom: rect.bottom };
+              return { top: rect.top, bottom: rect.bottom, left: rect.left, right: rect.right };
             }),
           );
         assert.ok(
-          secondaryBox.top >= primaryBox.bottom + 6,
-          `${width}px mobile CTAs should stack with a comfortable gap`,
+          secondaryBox.left >= primaryBox.right + 6 || secondaryBox.top >= primaryBox.bottom + 6,
+          `${width}px mobile CTAs should have a comfortable gap`,
         );
       }
       assert.equal(
@@ -795,13 +796,13 @@ try {
     await page.goBack();
     assert.equal(await page.locator("#hamid-origin").isVisible(), false);
     await page.keyboard.press("Tab");
-    // Native source order follows the mobile composition: cards, then intro CTAs.
-    await page.locator(".hero-card-web a").focus();
+    // Source order follows the intro actions and then the service cards.
+    await page.locator(".hero-primary").focus();
     for (const expected of [
+      ".hero-secondary",
+      ".hero-card-web a",
       ".hero-card-growth a",
       ".hero-card-systems a",
-      ".hero-primary",
-      ".hero-secondary",
     ]) {
       await page.keyboard.press("Tab");
       assert.ok(

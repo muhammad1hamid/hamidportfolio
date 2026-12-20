@@ -176,7 +176,7 @@
   color: #f0f0ec;
 }
 .tool-panel .tool-small {
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.75;
   margin-top: 20px;
   color: #b3b7b4;
@@ -346,13 +346,6 @@
   .content-card p {
     font-size: 16px;
   }
-  .breadcrumbs {
-    font-size: 12px;
-  }
-  .article-toc a,
-  .article-byline {
-    font-size: 14px !important;
-  }
   .tool-panel {
     border-radius: 20px;
   }
@@ -383,4 +376,58 @@
 }
 #plan-result-title {
   scroll-margin-top: 120px;
+}
+
+.comparison-label {
+  display: none;
+}
+
+/* Keep one table with its column headers in the accessibility tree. */
+@media (max-width: 767px) {
+  .comparison-table {
+    border: 0;
+    border-radius: 0;
+  }
+  .comparison-table table,
+  .service-buyer-guide .comparison-table table {
+    display: block;
+    min-width: 0;
+  }
+  .comparison-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+    overflow: hidden;
+  }
+  .comparison-table tbody {
+    display: grid;
+    gap: 16px;
+  }
+  .comparison-table tr {
+    display: grid;
+    gap: 12px;
+    padding: 20px;
+    background: var(--panel);
+    border-radius: 16px;
+    overflow-wrap: anywhere;
+  }
+  .comparison-table tbody :is(th, td) {
+    padding: 0;
+    border: 0;
+    font-size: 16px;
+    line-height: 1.55;
+  }
+  .comparison-table tbody th {
+    color: var(--text);
+    font-weight: 700;
+    font-size: 19px;
+  }
+  .comparison-label {
+    display: block;
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
 }

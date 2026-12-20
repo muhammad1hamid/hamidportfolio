@@ -26,6 +26,9 @@ export const originBootstrap = `
   // Labs is an immediate-use product workspace. Keep the cinematic portfolio
   // entrance on the existing portfolio routes, without gating the new tool.
   if (/^\\/labs(?:\\/|$)/.test(location.pathname)) return;
+  // Small screens and reading links should open directly on their content.
+  if (matchMedia("(max-width: 767px)").matches ||
+      ["insights", "blog"].includes(location.pathname.split("/")[1])) return;
   const root = document.documentElement;
   const preference = matchMedia(${JSON.stringify(originMotionQuery)});
   const connection = navigator.connection;

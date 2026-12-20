@@ -67,6 +67,28 @@ try {
           requestAnimationFrame(() => requestAnimationFrame(resolve));
         }),
     );
+    await page.evaluate(() => window.scrollTo({ top: 0, behavior: "instant" }));
+    const jump = page.locator(".article-shortcuts .article-feature");
+    assert.equal(await jump.getAttribute("href"), "#installation-prompt");
+    assert.ok((await jump.boundingBox()).y < 550);
+    const highlighted = page.locator(".article-toc .article-feature");
+    assert.equal(await highlighted.getAttribute("href"), "#installation-prompt");
+    assert.ok(await highlighted.evaluate((a) => {
+      const style = getComputedStyle(a);
+      const other = getComputedStyle(document.querySelector(".article-toc a:not(.article-feature)"));
+      const minSize = window.innerWidth <= 767 ? 16 : 15;
+      return parseFloat(other.fontSize) >= minSize && parseFloat(style.fontSize) >= minSize &&
+        parseInt(style.fontWeight) >= 700 && other.color !== style.color &&
+        other.color === getComputedStyle(document.querySelector(".article-toc h2")).color;
+    }));
+    await jump.click();
+    const copy = page.locator("#installation-prompt button").first();
+    await page.waitForFunction(() => {
+      const button = document.querySelector("#installation-prompt button");
+      const box = button.getBoundingClientRect();
+      return box.top > 65 && box.bottom < 520;
+    }, null, { timeout: 3000 });
+    assert.ok(await copy.isVisible());
     const layout = await page.evaluate(() => ({
       width: window.innerWidth,
       document: document.documentElement.scrollWidth,

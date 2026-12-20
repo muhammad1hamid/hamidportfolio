@@ -17,7 +17,7 @@ function ContactField({
 }) {
   return (
     <div className="letter-field">
-      <label className="enquiry-sr-only" htmlFor={id}>
+      <label className="letter-label" htmlFor={id}>
         {label}
       </label>
       <div className="conversation-control">
@@ -60,7 +60,7 @@ export function ContactFormFields({
             autoComplete="name"
             required
             maxLength={enquiryLimits.name}
-            placeholder="Your name"
+            placeholder="Full name"
           />
         </ContactField>
         <ContactField
@@ -76,7 +76,7 @@ export function ContactFormFields({
             autoComplete="email"
             required
             maxLength={enquiryLimits.email}
-            placeholder="Email address"
+            placeholder="you@example.com"
           />
         </ContactField>
       </div>
@@ -92,7 +92,7 @@ export function ContactFormFields({
           rows={3}
           minLength={10}
           maxLength={enquiryLimits.message}
-          placeholder="What are you building?"
+          placeholder="Tell me your goal and what you need help with."
         />
       </ContactField>
     </div>

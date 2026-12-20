@@ -52,6 +52,9 @@ function GrowthWorkstreamDetails({ item }: { item: GrowthWorkstream }) {
           className={styles.poster}
           sizes="(min-width: 1440px) 630px, (min-width: 900px) 44vw, 92vw"
         />
+        <span className={styles.posterLabel} aria-hidden="true">
+          {item.title}
+        </span>
         <span className={styles.workstreamArrow} aria-hidden="true">
           <Arrow diagonal />
         </span>

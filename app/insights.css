@@ -256,10 +256,12 @@
   }
 
   .insight-card-copy {
+    text-align: center;
     padding-top: 16px;
   }
 
   .insight-card-meta {
+    justify-content: center;
     margin-bottom: 8px;
   }
 }

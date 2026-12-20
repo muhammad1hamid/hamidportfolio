@@ -168,6 +168,11 @@ try {
       try {
         await page.goto(canonical + "/");
         const panel = page.locator("#analytics-choice");
+        await page.locator(".hero-primary").waitFor();
+        assert.equal(await panel.isVisible(), false);
+        assert.equal(await page.evaluate(() => window.hamidGoogleAnalyticsAllowed), false);
+        await page.evaluate(() => window.scrollTo({ top: 150, behavior: "instant" }));
+        await panel.waitFor({ state: "visible" });
         await panel
           .getByRole("button", { name: "Customize", exact: true })
           .click();

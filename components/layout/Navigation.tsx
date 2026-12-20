@@ -1,5 +1,6 @@
 "use client";
 
+import { MobileContact } from "./MobileContact";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
@@ -87,6 +88,7 @@ export function Navigation() {
         <Link className="wordmark" href="/" aria-label="Hamid home">
           HAMID<span aria-hidden="true">✳</span>
         </Link>
+        {pathname === "/" && <MobileContact />}
         <nav className="desktop-nav" aria-label="Main navigation">
           {links.map((link) => (
             <Link

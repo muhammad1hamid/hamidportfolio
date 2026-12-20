@@ -33,7 +33,7 @@ export function ContactEditorialIntro() {
           <p>A direct conversation with Hamid.</p>
           <span>
             <i aria-hidden="true" />
-            Based in Pakistan · Working worldwide
+            Independent web developer
           </span>
         </div>
       </div>

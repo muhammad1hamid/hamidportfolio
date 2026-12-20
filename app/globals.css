@@ -892,14 +892,14 @@ summary:focus-visible {
   padding-bottom: 40px;
 }
 .footer-top p {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.8;
   color: var(--muted);
   margin-right: auto;
   margin-left: 80px;
 }
 .back-top {
-  font-size: 12px;
+  font-size: 14px;
   padding: 10px 0;
   min-height: 44px;
 }
@@ -911,7 +911,7 @@ summary:focus-visible {
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  font-size: 10px;
+  font-size: 13px;
   color: var(--muted);
 }
 .footer-bottom > div {
@@ -1342,7 +1342,7 @@ dialog[open] {
     font-size: 14px;
   }
   .section-marker {
-    font-size: 12px;
+    font-size: 13px;
     letter-spacing: 0.01em;
     gap: 16px;
     padding-bottom: 20px;
@@ -1631,7 +1631,7 @@ dialog[open] {
     padding-inline: 9px;
   }
   .section-marker {
-    font-size: 12px;
+    font-size: 13px;
   }
 }
 .dialog-art {
@@ -1645,8 +1645,6 @@ dialog[open] {
 .about-copy > .eyebrow,
 .photo-caption,
 .contact-pending,
-.footer-top p,
-.footer-bottom,
 .filter-bar button,
 .project-dialog-copy .eyebrow,
 .brief-dialog > .eyebrow {
@@ -1663,7 +1661,7 @@ dialog[open] {
     display: none;
   }
   .section-marker {
-    font-size: 12px;
+    font-size: 13px;
   }
   .footer-top p,
   .footer-bottom {

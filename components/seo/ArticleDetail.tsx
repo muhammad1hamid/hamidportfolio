@@ -17,6 +17,20 @@ type ArticleDetailProps =
 export function ArticleDetail(props: ArticleDetailProps) {
   const { article, library } = props;
   const insight = props.library === "insights" ? props.article : undefined;
+  const featured = insight?.featuredSection;
+  const words = [
+    article.intro,
+    ...article.sections.flatMap((section) => [
+      section.heading,
+      ...section.paragraphs,
+      ...(section.items ?? []),
+      ...(section.table?.rows.flat() ?? []),
+    ]),
+  ]
+    .join(" ")
+    .trim()
+    .split(/\s+/).length;
+  const minutes = Math.max(1, Math.ceil(words / 220));
   const collection = `/${library}/`;
   const path = `${collection}${article.slug}/`;
   const image = insight
@@ -27,6 +41,17 @@ export function ArticleDetail(props: ArticleDetailProps) {
       path={path}
       title={article.title}
       intro={article.intro}
+      afterTitle={
+        <div className="article-shortcuts">
+          <a href="#guide-contents">In this guide ↓</a>
+          <span>{minutes} min read</span>
+          {featured && (
+            <a className="article-feature" href={"#" + featured.id}>
+              {featured.label} ↓
+            </a>
+          )}
+        </div>
+      }
       label={article.category}
       mainEntity={`${path}#article`}
       className={insight ? "insight-detail" : undefined}
@@ -71,91 +96,115 @@ export function ArticleDetail(props: ArticleDetailProps) {
       )}
       <div className="article-layout">
         <aside className="article-toc">
-          <nav aria-label="On this page">
+          <nav id="guide-contents" aria-label="On this page" data-lenis-prevent>
             <h2>In this guide</h2>
             <ol>
               {article.sections.map((section) => (
                 <li key={section.id}>
-                  <a href={`#${section.id}`}>{section.heading}</a>
+                  <a
+                    className={
+                      featured?.id === section.id
+                        ? "article-feature"
+                        : undefined
+                    }
+                    href={"#" + section.id}
+                  >
+                    {section.heading}
+                  </a>
                 </li>
               ))}
             </ol>
           </nav>
         </aside>
         <article className="article-body" aria-label={article.title}>
-          {article.sections.map((section) => (
-            <section id={section.id} key={section.id}>
-              <h2>{section.heading}</h2>
-              {section.paragraphs.map((paragraph) => (
-                <p key={paragraph}>{paragraph}</p>
-              ))}
-              {"items" in section && section.items && (
-                <ul className="plain-list">
-                  {section.items.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-              )}
-              {section.table && (
-                <div
-                  className="comparison-table"
-                  role="region"
-                  aria-label={section.heading}
-                  tabIndex={0}
-                >
-                  <table>
-                    <thead>
-                      <tr>
-                        {section.table.headers.map((cell) => (
-                          <th scope="col" key={cell}>
-                            {cell}
-                          </th>
-                        ))}
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {section.table.rows.map((row, i) => (
-                        <tr key={i}>
-                          {row.map((cell, j) =>
-                            j === 0 ? (
-                              <th key={j} scope="row">
-                                {cell}
-                              </th>
-                            ) : (
-                              <td key={j}>{cell}</td>
-                            ),
-                          )}
+          {article.sections.map((section) => {
+            const isFeatured = featured?.id === section.id;
+            const examples = section.codeBlocks?.map((block) => (
+              <ArticleCodeBlock key={block.id} {...block} />
+            ));
+            return (
+              <section id={section.id} key={section.id}>
+                <h2>{section.heading}</h2>
+                {isFeatured && examples}
+                {section.paragraphs.map((paragraph) => (
+                  <p key={paragraph}>{paragraph}</p>
+                ))}
+                {"items" in section && section.items && (
+                  <ul className="plain-list">
+                    {section.items.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                )}
+                {section.table && (
+                  <div
+                    className="comparison-table"
+                    role="region"
+                    aria-label={section.heading}
+                    tabIndex={0}
+                  >
+                    <table>
+                      <thead>
+                        <tr>
+                          {section.table.headers.map((cell) => (
+                            <th scope="col" key={cell}>
+                              {cell}
+                            </th>
+                          ))}
                         </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              )}
-              {section.codeBlocks?.map((block) => (
-                <ArticleCodeBlock key={block.id} {...block} />
-              ))}
-              {section.links && (
-                <div className="related-links">
-                  {section.links.map((link) => (
-                    <Link
-                      href={link.href}
-                      key={link.href}
-                      target={
-                        link.href.startsWith("https://") ? "_blank" : undefined
-                      }
-                      rel={
-                        link.href.startsWith("https://")
-                          ? "noopener noreferrer"
-                          : undefined
-                      }
-                    >
-                      {link.label}
-                    </Link>
-                  ))}
-                </div>
-              )}
-            </section>
-          ))}
+                      </thead>
+                      <tbody>
+                        {section.table.rows.map((row, i) => (
+                          <tr key={i}>
+                            {row.map((cell, j) =>
+                              j === 0 ? (
+                                <th key={j} scope="row">
+                                  {cell}
+                                </th>
+                              ) : (
+                                <td key={j}>
+                                  <span
+                                    className="comparison-label"
+                                    aria-hidden="true"
+                                  >
+                                    {section.table?.headers[j]}
+                                  </span>
+                                  {cell}
+                                </td>
+                              ),
+                            )}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
+                {!isFeatured && examples}
+                {section.links && (
+                  <div className="related-links">
+                    {section.links.map((link) => (
+                      <Link
+                        href={link.href}
+                        key={link.href}
+                        target={
+                          link.href.startsWith("https://")
+                            ? "_blank"
+                            : undefined
+                        }
+                        rel={
+                          link.href.startsWith("https://")
+                            ? "noopener noreferrer"
+                            : undefined
+                        }
+                      >
+                        {link.label}
+                      </Link>
+                    ))}
+                  </div>
+                )}
+              </section>
+            );
+          })}
           {article.sources.length > 0 && (
             <section>
               <h2>Source and further reading</h2>

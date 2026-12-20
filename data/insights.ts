@@ -4,6 +4,7 @@ import { socialImageFor } from "./social-preview";
 
 export type Insight = Article & {
   excerpt: string;
+  featuredSection?: { id: string; label: string };
   cover: {
     alt: string;
     poster: string[];

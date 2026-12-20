@@ -26,9 +26,7 @@ export function Capabilities() {
             <em>Working together.</em>
           </h2>
           <p className={`capability-intro ${styles.intro}`}>
-            Start with a website, improve how people discover it, or make the
-            processes around it easier to run. Each project starts with a clear
-            scope.
+            Choose where you need help, from your first website to the way you handle enquiries.
           </p>
         </div>
         <div className={`capability-signature ${styles.monogram}`}>

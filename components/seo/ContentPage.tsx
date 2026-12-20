@@ -42,6 +42,7 @@ export function ContentPage({
   path,
   title,
   intro,
+  afterTitle,
   label,
   byline = "Hamid",
   crumbs,
@@ -54,6 +55,7 @@ export function ContentPage({
   path: string;
   title: string;
   intro: string;
+  afterTitle?: React.ReactNode;
   label: string;
   byline?: string;
   crumbs?: Crumb[];
@@ -71,6 +73,7 @@ export function ContentPage({
           <i className="accent-dot" /> {label} / {byline}
         </span>
         <h1>{title}</h1>
+        {afterTitle}
         <p>{intro}</p>
       </header>
       {children}

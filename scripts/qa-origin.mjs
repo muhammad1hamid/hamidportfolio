@@ -173,7 +173,42 @@ async function check(name, test) {
 }
 
 try {
+  await check("A stalled assembly releases the page before the wordmark hold", () =>
+    withPage(
+      async (page) => {
+        await visit(page);
+        await finished(page);
+        const capture = await page.evaluate(() => window.originCapture);
+        assert.ok(capture.stalled, "Expected to delay the first animation frame");
+        assert.equal(capture.frames.length, 1);
+        assert.equal(await page.locator(".hero-primary").isVisible(), true);
+        assert.equal(await page.evaluate(() => !!window.hamidOrigin), false);
+      },
+      {},
+      () => {
+        const schedule = window.requestAnimationFrame.bind(window);
+        window.requestAnimationFrame = (callback) => {
+          if (window.originCapture?.frames.length === 1 && callback.name === "render") {
+            window.originCapture.stalled = true;
+            return schedule((now) => callback(now + 650));
+          }
+          return schedule(callback);
+        };
+      },
+    ),
+  );
   for (const [width, height] of sizes) {
+    if (width < 768) {
+      await check("Immediate mobile content at " + width, () =>
+        withPage(async (page) => {
+          await visit(page);
+          await page.locator(".hero-primary").waitFor({ state: "visible" });
+          assert.equal(await page.locator(overlay).isVisible(), false);
+          assert.equal(await page.evaluate(() => !!window.hamidOrigin), false);
+        }, { viewport: { width, height }, isMobile: true, hasTouch: true }),
+      );
+      continue;
+    }
     await check(
       `Centered formation, one-second hold and upward exit at ${width}×${height}`,
       () =>
@@ -358,12 +393,12 @@ try {
         await finished(page);
         assert.match(
           await page.locator("#main h1").innerText(),
-          /^Get found\./,
+          /^Be found\./,
         );
         assert.ok(
           await page.evaluate(() =>
             window.originCapture.moves.some(
-              (move) => move.target === "growth-hero-copy",
+              (move) => move.target.split(" ").includes("growth-hero-copy"),
             ),
           ),
         );
@@ -596,7 +631,7 @@ try {
         await page.waitForURL("**/growth/");
         assert.match(
           await page.locator("#main h1").innerText(),
-          /^Get found\./,
+          /^Be found\./,
         );
       },
       { javaScriptEnabled: false },

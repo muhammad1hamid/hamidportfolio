@@ -247,7 +247,15 @@ function mountBrandParticles(session: OriginSession, stage: HTMLElement) {
       { passive: true, signal },
     );
 
+    let previousFrame = readyAt;
     const render = (now: number) => {
+      // If the browser stalls during assembly, show the page instead of
+      // holding a wordmark whose entrance the visitor never saw.
+      if (lockupStartedAt === undefined && now - previousFrame > 500) {
+        session.finish();
+        return;
+      }
+      previousFrame = now;
       const time =
         lockupStartedAt === undefined
           ? first + (now - readyAt) * assemblyRate

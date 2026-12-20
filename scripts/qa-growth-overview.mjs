@@ -406,7 +406,7 @@ try {
               ...rect(card),
               image: rect(card.querySelector("img")),
               action: rect(card.querySelector("summary")),
-              arrow: rect(card.querySelector("summary > span")),
+              arrow: rect(card.querySelector("summary > span:has(svg)")),
               closedCopyVisible: card.querySelector("h3").checkVisibility(),
             })),
             controlSizes: [

@@ -103,13 +103,15 @@ try {
   for (const width of widths) {
     console.log("Checking services at " + width + "px");
     await page.setViewportSize({ width, height: width < 768 ? 844 : 1000 });
-    await section.scrollIntoViewIfNeeded();
-    await page.waitForTimeout(160);
-    await section
-      .locator("img")
-      .evaluateAll((images) =>
-        Promise.all(images.map((image) => image.decode())),
-      );
+    await page.evaluate(() => document.fonts.ready);
+    await section.evaluate((node) => node.scrollIntoView({ block: "center", behavior: "instant" }));
+    await page.waitForFunction(
+      () => [...document.querySelectorAll("#services img")].every(
+        (image) => !image.getClientRects().length || (image.complete && image.naturalWidth > 0),
+      ),
+      null,
+      { timeout: 8000 },
+    );
     const layout = await section.evaluate((element) => {
       const rect = (node) => {
         const r = node.getBoundingClientRect();
@@ -161,6 +163,7 @@ try {
       );
       assert.ok(card.artwork.width > 90 && card.artwork.height > 90);
       if (width <= 700) {
+        assert.ok(card.box.height <= 212, width + " oversized service preview");
         assert.ok(
           card.description.bottom <= card.artwork.y + 1 ||
             card.description.right <= card.artwork.x + 1,

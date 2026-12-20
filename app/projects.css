@@ -13,7 +13,7 @@
   min-height: 33px;
   padding: 5px 11px;
   color: var(--muted);
-  font-size: 11px;
+  font-size: 13px;
   text-align: left;
 }
 
@@ -105,7 +105,7 @@
 }
 
 .selected-project-grid .project-meta .project-category {
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .selected-project-grid .project-entry-copy h3 {
@@ -143,7 +143,7 @@
   border-radius: 999px;
   background: var(--bg);
   color: var(--text);
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .project-entry .preview-badge svg,
@@ -186,7 +186,7 @@
   display: inline-block;
   margin: 0;
   color: var(--soft);
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
 }
 
@@ -215,7 +215,7 @@
 .project-source-note,
 .content-page p.project-source-note {
   color: var(--muted);
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.55;
 }
 
@@ -230,7 +230,7 @@
 .project-overview-link {
   gap: 7px;
   color: var(--soft);
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
 }
 
@@ -243,7 +243,7 @@
 .story-header-actions .project-live-link {
   margin: 0;
   min-height: 44px;
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .dialog-site-preview .project-capture {
@@ -294,7 +294,7 @@
 .archive-stories-link small {
   margin-top: 3px;
   color: var(--muted);
-  font-size: 13px;
+  font-size: 14px;
 }
 
 .archive-stories-link svg {
@@ -397,7 +397,7 @@
 .story-facts dt,
 .story-decisions dt {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
 }
 
@@ -422,7 +422,7 @@
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  font-size: 13px;
+  font-size: 14px;
   text-decoration: underline;
   text-underline-offset: 4px;
   color: var(--soft);
@@ -474,7 +474,7 @@
 }
 
 .story-split > p {
-  max-width: 62ch;
+  max-width: 56ch;
 }
 
 .story-decisions {
@@ -540,7 +540,7 @@
 }
 
 .story-evidence > :is(p, h3) {
-  max-width: 70ch;
+  max-width: 56ch;
 }
 
 .story-evidence h3 {
@@ -582,7 +582,7 @@
 }
 
 .story-capture-grid figcaption {
-  max-width: 85ch;
+  max-width: 56ch;
   margin-top: 12px;
   color: var(--muted);
   font-size: 14px;
@@ -593,7 +593,7 @@
   display: grid;
   gap: 24px;
   margin-top: 24px;
-  max-width: 78ch;
+  max-width: 56ch;
 }
 
 .story-project-questions h3 {
@@ -647,13 +647,26 @@
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .selected-project-grid .project-entry-copy {
+  .project-entry-copy, .selected-project-grid .project-entry-copy {
     justify-items: center;
     text-align: center;
   }
 
-  .selected-project-grid :is(.project-meta, .project-entry-actions) {
+  .project-meta, .project-entry-actions, .selected-work .section-marker,
+  .archive-heading .section-marker, .curve-gallery-control,
+  .archive-filter-row, .archive-filter-row .project-filters {
     justify-content: center;
+  }
+  .archive-heading > p {
+    font-size: 15px;
+  }
+  .archive-stories-link {
+    margin-inline: auto;
+  }
+  .archive-filter-row .filter-count {
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
   }
   .selected-work .selected-intro {
     margin-inline: auto;
@@ -699,5 +712,21 @@
 
   .archive-heading h1 {
     font-size: clamp(41px, 10vw, 62px);
+  }
+}
+
+@media (max-width: 760px) {
+  .selected-work .work-heading, .story-header-tools, .story-facts,
+  .story-header-actions, .story-jump-links, .story-index-note,
+  .archive-heading, .story-section h2, .story-split h3 {
+    text-align: center;
+    justify-content: center;
+  }
+  .story-facts, .story-header-actions, .archive-heading :is(h1,p) {
+    margin-inline: auto;
+  }
+  .story-facts {
+    display: grid;
+    gap: 16px;
   }
 }

@@ -319,79 +319,96 @@
 }
 
 @media (max-width: 767px) {
-  .hero-card {
-    --card-pad: 16px;
-    --card-round: 26px 23px 26px 22px;
-    min-block-size: 158px;
-    transform: perspective(920px) rotateX(2deg) rotateY(var(--card-yaw, 0deg))
-      rotateZ(var(--card-roll, 0deg));
+  .hero-card-item .hero-card {
+    --card-pad: 12px;
+    --card-round: 18px;
+    min-block-size: clamp(112px, 17svh, 156px);
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: auto auto 1fr;
+    gap: 4px;
+    transform: none;
     -webkit-tap-highlight-color: transparent;
   }
 
-  .hero-card-web .hero-card,
-  .hero-card-growth .hero-card {
-    --card-pad: 10px;
-    --card-round: 22px 19px 23px 19px;
-    grid-template-columns: minmax(0, 1fr) 33%;
-    grid-template-rows: auto auto 1fr auto;
-    row-gap: 3px;
-    min-block-size: 184px;
+  .hero-card-item .hero-card-copy strong {
+    grid-area: 1 / 1 / 2 / -1;
+    font-size: clamp(.9375rem, 4.15vw, 1.125rem);
+    letter-spacing: -.03em;
   }
 
-  .hero-card-web .hero-card-icon,
-  .hero-card-growth .hero-card-icon {
-    inline-size: 19px;
-    block-size: 19px;
+  .hero-card-item .hero-card-copy > span {
+    grid-area: 2 / 1 / 3 / -1;
+    max-inline-size: none;
+    font-size: .8125rem;
+    line-height: 1.3;
+  }
+
+  .hero-card-item .hero-card-icon {
+    display: none;
+  }
+
+  .hero-card-item .hero-card-action {
+    grid-area: 3 / 1;
+    align-self: end;
+    inline-size: 26px;
+    block-size: 26px;
     margin: 0;
   }
 
-  .hero-card-web .hero-card-copy strong,
-  .hero-card-growth .hero-card-copy strong {
-    grid-area: 2 / 1 / 3 / -1;
-    max-inline-size: 10ch;
-    font-size: 1rem;
-    line-height: 1.1;
-    letter-spacing: -0.035em;
-  }
-
-  .hero-card-web .hero-card-copy > span,
-  .hero-card-growth .hero-card-copy > span {
-    grid-area: 3 / 1 / 4 / -1;
-    grid-column-end: 2;
-    max-inline-size: 11ch;
-    font-size: 0.8125rem;
-    line-height: 1.25;
-  }
-
-  .hero-card-web .hero-card-action,
-  .hero-card-growth .hero-card-action {
-    grid-area: 4 / 1;
-    align-self: end;
-    inline-size: 28px;
-    block-size: 28px;
-    margin-block-start: 3px;
-  }
-
-  .hero-card-web .hero-card-preview,
-  .hero-card-growth .hero-card-preview {
+  .hero-card-item .hero-card-preview {
     position: absolute;
     grid-area: auto;
     min-block-size: 0;
     margin: 0;
-    border-radius: inherit;
+    inset-block-start: 52px;
+    border-radius: 0 0 18px 18px;
   }
 
-  .hero-card-web .hero-card-preview .hero-card-art,
-  .hero-card-growth .hero-card-preview .hero-card-art {
-    inline-size: 80%;
-    max-inline-size: none;
-    block-size: auto;
-    inset: auto -5% -2% auto;
+  .hero-card-item .hero-card-preview .hero-card-art {
+    inline-size: 76%;
+    block-size: 100%;
+    object-fit: contain;
+    inset: auto -4% -3% auto;
   }
 
+  .hero-card-growth .hero-card-preview {
+    transform: scaleX(-1);
+  }
+  .hero-card-growth .hero-card-action {
+    grid-column: 2;
+  }
   .hero-card-growth .hero-card-preview .hero-card-art {
-    inline-size: 70%;
-    inset-block-end: -4%;
+    transform: scaleX(-1);
+    inline-size: 64%;
+  }
+
+  .hero-card-systems .hero-card {
+    min-block-size: clamp(80px, 12svh, 112px);
+    grid-template-columns: 56% 1fr;
+  }
+  .hero-card-systems .hero-card-copy > :is(strong, span) {
+    grid-column: 1;
+  }
+  .hero-card-systems .hero-card-preview {
+    inset-block-start: 0;
+  }
+  .hero-card-systems .hero-card-preview .hero-card-art {
+    inline-size: 48%;
+  }
+
+  @media (max-width: 360px), (max-height: 750px) {
+    .hero-card-item .hero-card {
+      --card-pad: 8px;
+    }
+  }
+
+  @media (max-height: 750px) {
+    .hero-card-item .hero-card {
+      min-block-size: 96px;
+    }
+    .hero-card-systems .hero-card {
+      min-block-size: 76px;
+    }
   }
 
   @container mobile-hero (max-width: 15rem) {
@@ -440,9 +457,7 @@
 
   .hero-card:active,
   .hero-card:focus-visible {
-    transform: perspective(920px) translateY(-4px) rotateX(1deg)
-      rotateY(calc(var(--card-yaw, 0deg) * 0.5))
-      rotateZ(calc(var(--card-roll, 0deg) * 0.5));
+    transform: translateY(-2px);
   }
 
   .hero-card:active::after {

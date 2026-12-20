@@ -40,7 +40,7 @@
   text-wrap: balance;
 }
 .content-hero > p {
-  max-width: 790px;
+  max-width: 56ch;
   font-size: clamp(17px, 1.6vw, 21px);
   line-height: 1.8;
   color: var(--soft);
@@ -68,7 +68,7 @@
   margin-top: 64px;
 }
 .content-section > p {
-  max-width: 840px;
+  max-width: 56ch;
 }
 .service-local-context h3,
 .service-buyer-guide h3 {
@@ -91,17 +91,6 @@
 }
 .service-buyer-guide .comparison-table table {
   min-width: 680px;
-}
-.service-buyer-guide .service-table-hint {
-  display: none;
-}
-@media (max-width: 767px) {
-  .service-buyer-guide .service-table-hint {
-    display: block;
-    margin-top: 16px;
-    font-size: 13px;
-    color: var(--muted);
-  }
 }
 .content-page :is(h2, h3)[id] {
   scroll-margin-top: 120px;
@@ -257,7 +246,7 @@
   margin-bottom: 26px;
 }
 .article-byline {
-  font-size: 13px !important;
+  font-size: 14px !important;
   color: var(--muted) !important;
   line-height: 1.9;
   margin-top: 30px;
@@ -272,29 +261,69 @@
   gap: 65px;
   margin-top: 60px;
 }
+.article-shortcuts {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0 20px;
+  margin: -8px 0 16px;
+  color: var(--soft);
+  font-size: 15px;
+}
+.article-shortcuts a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 600;
+}
 .article-toc nav {
   position: sticky;
-  top: 115px;
+  top: 104px;
+  max-height: calc(100dvh - 128px);
+  overflow: auto;
+  scrollbar-width: thin;
+  padding: 4px;
 }
 .article-toc h2 {
-  font-size: 17px;
+  font-size: 20px;
+  margin-bottom: 12px;
 }
 .article-toc ol {
-  padding-left: 20px;
-  color: var(--muted);
+  padding-left: 0;
+  color: var(--text);
+  list-style: none;
 }
 .article-toc a {
   display: block;
-  padding: 8px 0;
-  font-size: 13px;
-  line-height: 1.6;
+  padding: 10px 0;
+  font-size: 15px;
+  line-height: 1.5;
+  font-weight: 500;
+  transition: color 160ms ease;
 }
-.article-toc a:hover {
-  color: #ff8651;
+.article-toc .article-feature,
+.article-shortcuts .article-feature {
+  color: var(--accent);
+  font-weight: 800;
+}
+:is(.article-toc, .article-shortcuts) a:is(:hover, :focus-visible),
+.article-body section:target > h2 {
+  color: var(--accent);
+}
+:is(.article-toc, .article-shortcuts) a:is(:hover, :focus-visible) {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.article-body {
+  min-width: 0;
 }
 .article-body section {
   margin-bottom: 48px;
-  scroll-margin-top: 110px;
+  scroll-margin-top: 8px;
+}
+.article-body section > :is(p, .plain-list) {
+  max-width: 56ch;
+  line-height: 1.7;
 }
 .article-body a {
   text-decoration: underline;
@@ -377,7 +406,7 @@
   }
   .breadcrumbs {
     margin-bottom: 32px;
-    font-size: 12px;
+    font-size: 13px;
   }
   .breadcrumbs li {
     max-width: 100%;
@@ -413,13 +442,15 @@
     padding: 24px;
   }
   .content-page p {
-    font-size: 15px;
+    font-size: 16px;
   }
   .content-page .content-hero > p {
     font-size: 17px;
   }
   .article-toc nav {
     position: static;
+    max-height: none;
+    overflow: visible;
   }
   .article-toc {
     border-bottom: 1px solid var(--line);
@@ -442,5 +473,53 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0 14px;
     padding-block: 14px;
+  }
+}
+
+@media (max-width: 767px) {
+  .breadcrumbs ol, .content-hero, .article-byline, .article-shortcuts,
+  .content-hero .content-actions, .hero-page-actions, .answer-topics,
+  .testimonial-index-card, .tool-panel h2, .watch-next h3,
+  .content-section > h2, .content-proof > h2, .article-body h2,
+  .article-toc h2, .insight-library, .insight-feed > h2,
+  .service-section-links, .content-section > .related-links,
+  .agency-section-lead, .watch-context h2, .tool-heading {
+    text-align: center;
+    justify-content: center;
+  }
+  .content-hero :is(h1,p), .tool-heading, .content-section > h2,
+  .insight-library > *, .agency-section-lead > * {
+    margin-inline: auto;
+  }
+  .content-hero .eyebrow, .related-links, .content-hero .button {
+    justify-content: center;
+  }
+  .content-hero h1 {
+    margin-block: 20px;
+    letter-spacing: -.04em;
+  }
+  .content-hero > p {
+    line-height: 1.6;
+    text-wrap: pretty;
+  }
+  .article-shortcuts {
+    margin-block: 0 16px;
+  }
+  .article-shortcuts .article-feature {
+    width: 100%;
+    justify-content: center;
+  }
+  .article-body section {
+    margin-bottom: 40px;
+  }
+  .article-toc a {
+    font-size: 16px;
+  }
+  .breadcrumbs li {
+    min-width: 0;
+  }
+  .content-page .article-body p {
+    font-size: 17px;
+    text-align: left;
   }
 }

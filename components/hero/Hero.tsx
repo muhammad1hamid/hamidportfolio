@@ -22,38 +22,10 @@ export function Hero() {
         </h1>
       </div>
 
-      <PortraitMotion>
-        <HeroDoodles portrait />
-        <div className="hero-scenery" aria-hidden="true">
-          <span className="hero-watermark">HAMID</span>
-          <svg className="hero-traces" viewBox="0 0 1165 453" fill="none">
-            <path
-              d="M293 122C425 148 387 246 589 267S790 254 836 193"
-              vectorEffect="non-scaling-stroke"
-            />
-          </svg>
-        </div>
-        <div className="hero-portrait">
-          <div className="hero-portrait-photo">
-            <ResponsiveImage
-              src={portrait}
-              srcSet={`/images/responsive/hamid-hero-warm-320.webp 320w, /images/responsive/hamid-hero-warm-480.webp 480w, /images/responsive/hamid-hero-warm-640.webp 640w, /images/responsive/hamid-hero-warm-768.webp 768w, /images/responsive/hamid-hero-warm-960.webp 960w, ${portrait} 1100w`}
-              alt="Muhammad Hamid, independent web developer based in Pakistan"
-              width={1100}
-              height={1100}
-              sizes="(max-width: 767px) min(calc(118vw - 38px), 440px), (max-width: 1023px) 385px, clamp(390px, min(40vw, 70svh), 660px)"
-              loading="eager"
-              fetchPriority="high"
-            />
-            <PortraitEyeBrush />
-          </div>
-        </div>
-        <CapabilityCards />
-      </PortraitMotion>
       <div className="hero-copy hero-intro wrap">
         <p className="hero-description">
-          I’m Hamid. I build distinctive websites, improve search visibility,
-          and create practical AI systems for growing businesses.
+          I’m Hamid. I build websites, improve search visibility and automate
+          follow-ups.
         </p>
         <div className="hero-actions">
           <Link
@@ -76,6 +48,34 @@ export function Hero() {
           </Link>
         </div>
       </div>
+      <PortraitMotion>
+        <HeroDoodles portrait />
+        <div className="hero-scenery" aria-hidden="true">
+          <span className="hero-watermark">HAMID</span>
+          <svg className="hero-traces" viewBox="0 0 1165 453" fill="none">
+            <path
+              d="M293 122C425 148 387 246 589 267S790 254 836 193"
+              vectorEffect="non-scaling-stroke"
+            />
+          </svg>
+        </div>
+        <div className="hero-portrait">
+          <div className="hero-portrait-photo">
+            <ResponsiveImage
+              src={portrait}
+              srcSet={`/images/responsive/hamid-hero-warm-320.webp 320w, /images/responsive/hamid-hero-warm-480.webp 480w, /images/responsive/hamid-hero-warm-640.webp 640w, /images/responsive/hamid-hero-warm-768.webp 768w, /images/responsive/hamid-hero-warm-960.webp 960w, ${portrait} 1100w`}
+              alt="Muhammad Hamid, independent web developer based in Pakistan"
+              width={1100}
+              height={1100}
+              sizes="(max-width: 767px) min(92vw, 400px), (max-width: 1023px) 385px, clamp(390px, min(40vw, 70svh), 660px)"
+              loading="eager"
+              fetchPriority="high"
+            />
+            <PortraitEyeBrush />
+          </div>
+        </div>
+        <CapabilityCards />
+      </PortraitMotion>
     </section>
   );
 }

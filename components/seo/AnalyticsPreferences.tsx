@@ -1,6 +1,7 @@
 "use client";
 
 import Script from "next/script";
+import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { analyticsPreferenceKey } from "@/data/google-analytics";
 
@@ -67,10 +68,29 @@ export function AnalyticsPreferences({ origin }: { origin: string }) {
     if (window.location.origin === origin) setSaved(readChoices());
   }, [origin]);
 
+  // Keep the first mobile screen readable. Consent stays off until opt-in.
+  const path = usePathname();
+  const [readingHero, setReadingHero] = useState(false);
+  const needsChoice = !saved || saved.google === null || saved.clarity === null;
+  useEffect(() => {
+    if (window.location.origin !== origin || !needsChoice || path !== "/") {
+      setReadingHero(false);
+      return;
+    }
+    const mobile = matchMedia("(max-width: 767px)");
+    const update = () => setReadingHero(mobile.matches && window.scrollY < 80);
+    update();
+    mobile.addEventListener("change", update);
+    window.addEventListener("scroll", update, { passive: true });
+    return () => {
+      mobile.removeEventListener("change", update);
+      window.removeEventListener("scroll", update);
+    };
+  }, [path, needsChoice, origin]);
+
   if (!saved) return null;
 
-  const needsChoice = saved.google === null || saved.clarity === null;
-  const showPanel = open || needsChoice;
+  const showPanel = open || (needsChoice && !readingHero);
   const edit = (footer: boolean) => {
     fromFooter.current = footer;
     setDraft({

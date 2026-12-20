@@ -1725,19 +1725,19 @@
 }
 .aa-preview-canvas strong {
   display: block;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 600;
 }
 .aa-preview-canvas small {
   display: block;
-  font-size: 10px;
+  font-size: 13px;
   color: #b8bfb9;
   margin-top: 4px;
   line-height: 1.6;
 }
 .aa-preview-canvas li > span:last-child {
   color: #b7baa1;
-  font-size: 8px;
+  font-size: 13px;
 }
 .aa-preview-canvas li[data-active="true"] {
   border-color: #d69c66;
@@ -1778,19 +1778,19 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 11px;
+  font-size: 13px;
   color: #c1c6b8;
 }
 .aa-product-preview footer button {
   min-height: 36px;
   padding: 8px 12px;
-  font-size: 10px;
+  font-size: 13px;
   border-color: #736048;
   background: #30281e;
   white-space: nowrap;
 }
 .aa-product-preview .aa-preview-result {
-  font-size: 10px;
+  font-size: 14px;
   color: #b9c0ac;
   padding: 14px 20px 18px;
   line-height: 1.75;
@@ -2420,7 +2420,7 @@
     font-size: clamp(45px, 10.5vw, 70px);
   }
   .aa-mark {
-    font-size: 11px;
+    font-size: 13px;
     margin-bottom: 22px;
     max-width: 275px;
   }
@@ -2432,7 +2432,7 @@
     gap: 10px;
   }
   .aa-product-page .aa-actions .aa-button {
-    font-size: 11px;
+    font-size: 14px;
     min-height: 46px;
     padding: 12px;
   }
@@ -2449,28 +2449,33 @@
     display: none;
   }
   .aa-preview-industries {
-    gap: 2px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
     padding: 10px 9px;
   }
   .aa-product-preview .aa-preview-industries button {
-    font-size: 10px;
+    font-size: 13px;
     min-height: 44px;
   }
   .aa-preview-canvas {
     padding: 18px 13px;
   }
   .aa-preview-canvas li {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
     padding: 12px 10px;
     gap: 8px;
   }
   .aa-preview-canvas li > span:last-child {
-    font-size: 7px;
+    grid-column: 2;
+    font-size: 13px;
   }
   .aa-preview-canvas small {
-    font-size: 10px;
+    font-size: 13px;
   }
   .aa-preview-canvas strong {
-    font-size: 11px;
+    font-size: 13px;
   }
   .aa-preview-workflow-title strong {
     font-size: 13px;
@@ -2487,7 +2492,7 @@
   }
   .aa-product-preview .aa-preview-result {
     padding: 13px;
-    font-size: 9px;
+    font-size: 14px;
   }
   .aa-product-intro,
   .aa-value-explanation {
@@ -2617,5 +2622,22 @@
   }
   .aa-blueprint .aa-report-cover {
     break-after: page;
+  }
+}
+
+@media (max-width: 767px) {
+  .aa-product-copy :is(.aa-actions, .aa-trust),
+  :is(.aa-labs-page, .aa-product-page) .breadcrumbs ol {
+    justify-content: center;
+    margin-inline: auto;
+  }
+  .aa-labs-product > div:first-child, .aa-labs-intro, .aa-labs-principles, .aa-product-copy,
+  .aa-product-intro, .aa-value-explanation {
+    text-align: center;
+  }
+  :is(.aa-labs-intro, .aa-labs-principles, .aa-product-copy,
+    .aa-product-intro, .aa-value-explanation) > :is(p, h1, h2) {
+    margin-inline: auto;
+    justify-content: center;
   }
 }

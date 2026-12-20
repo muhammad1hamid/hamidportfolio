@@ -12,7 +12,7 @@
   display: flex;
   align-items: center;
   gap: 13px;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: 0.16em;
   line-height: 1.5;
@@ -54,7 +54,7 @@
 }
 .breadcrumbs :global(.breadcrumbs) {
   margin: 0;
-  font-size: 13px;
+  font-size: 14px;
 }
 .heroContent {
   position: relative;
@@ -292,7 +292,7 @@
 }
 .panelLabel {
   color: var(--muted);
-  font-size: 13px;
+  font-size: 14px;
   margin-bottom: 8px;
 }
 .servicePanel ul {
@@ -323,7 +323,7 @@
   display: block;
   margin-top: 4px;
   color: var(--muted);
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.5;
 }
 
@@ -342,7 +342,7 @@
   max-width: 280px;
   margin-top: 18px;
   color: var(--muted);
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.7;
 }
 .steps {
@@ -388,7 +388,7 @@
 }
 .steps h3 span {
   color: var(--muted);
-  font-size: 13px;
+  font-size: 14px;
   margin-right: 5px;
 }
 .steps p {
@@ -420,7 +420,7 @@
   align-items: center;
   gap: 8px;
   min-height: 44px;
-  font-size: 13px;
+  font-size: 14px;
 }
 .resources li svg {
   width: 16px;
@@ -428,7 +428,7 @@
 }
 .location {
   color: var(--muted);
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.7;
 }
 
@@ -463,7 +463,7 @@
   margin-top: 20px;
 }
 .labsCopy > .labsNote {
-  font-size: 13px !important;
+  font-size: 14px !important;
   color: var(--muted) !important;
   line-height: 1.6 !important;
 }
@@ -520,7 +520,7 @@
   justify-content: center;
   gap: 9px;
   min-height: 44px;
-  font-size: 13px;
+  font-size: 14px;
 }
 .whatsapp svg {
   width: 15px;
@@ -685,7 +685,7 @@
     padding-top: 25px;
   }
   .eyebrow {
-    font-size: 13px;
+    font-size: 14px;
     letter-spacing: 0.12em;
     gap: 10px;
   }
@@ -709,7 +709,7 @@
     margin-top: 24px;
   }
   .heroActions .button {
-    font-size: 13px;
+    font-size: 14px;
     padding: 12px 14px;
     gap: 10px;
   }
@@ -821,7 +821,7 @@
     margin-block: 5px 11px;
   }
   .resources li a {
-    font-size: 13px;
+    font-size: 14px;
     line-height: 1.5;
     padding-block: 9px;
   }
@@ -965,5 +965,18 @@
   }
   .cardFace:hover .cardArtwork img {
     transform: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .sectionHeading, .processHeading, .labsCopy, .location {
+    text-align: center;
+  }
+  .sectionHeading :is(h2,p), .processHeading :is(h2,p), .labsCopy :is(h2,p) {
+    margin-inline: auto;
+    text-wrap: balance;
+  }
+  .sectionHeading .eyebrow, .processHeading .eyebrow, .labsCopy .eyebrow {
+    justify-content: center;
   }
 }
