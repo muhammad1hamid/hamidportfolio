@@ -5,10 +5,12 @@ import { createReadStream } from "node:fs";
 import { Readable } from "node:stream";
 import nextEnv from "@next/env";
 import { handleEnquiry } from "../api/enquiry.mjs";
+import { createHawkEyeEndpoint } from "../api/hawk-eye.mjs";
 
 nextEnv.loadEnvConfig(process.cwd());
 const root = path.resolve("out");
 const port = Number(process.env.PORT || 3000);
+const handleHawkEye = createHawkEyeEndpoint();
 const types = {
   ".html": "text/html; charset=utf-8",
   ".js": "text/javascript",
@@ -39,9 +41,20 @@ const server = http
       res.setHeader("X-Robots-Tag", "noindex, nofollow, noarchive, nosnippet");
       res.setHeader("Cache-Control", "no-store");
     }
-    if (pathname === "/api/enquiry/" || pathname === "/api/enquiry") {
+    const handleApi =
+      pathname?.replace(/\/$/, "") === "/api/enquiry"
+        ? handleEnquiry
+        : pathname?.replace(/\/$/, "") === "/api/hawk-eye"
+          ? handleHawkEye
+          : null;
+    if (handleApi) {
       try {
-        const request = new Request("http://127.0.0.1/api/enquiry/", {
+        const host = /^(localhost|127\.0\.0\.1)(:\d+)?$/.test(
+          req.headers.host || "",
+        )
+          ? req.headers.host
+          : `127.0.0.1:${server.address().port}`;
+        const request = new Request(`http://${host}${pathname}`, {
           method: req.method,
           headers: req.headers,
           ...(!["GET", "HEAD"].includes(req.method) && {
@@ -49,7 +62,7 @@ const server = http
             duplex: "half",
           }),
         });
-        const reply = await handleEnquiry(request, req.socket.remoteAddress);
+        const reply = await handleApi(request, req.socket.remoteAddress);
         res.writeHead(reply.status, Object.fromEntries(reply.headers));
         res.end(req.method === "HEAD" ? undefined : await reply.text());
       } catch {

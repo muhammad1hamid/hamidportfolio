@@ -3,6 +3,7 @@ import { site } from "@/data/site";
 import { Navigation } from "@/components/layout/Navigation";
 import { Footer } from "@/components/layout/Footer";
 import { RouteFooter } from "@/components/layout/RouteFooter";
+import { HawkEye } from "@/components/hawk-eye/HawkEye";
 import {
   PortfolioChrome,
   PublicAnalyticsScript,
@@ -150,6 +151,7 @@ export default function RootLayout({
                 <Footer />
               </RouteFooter>
               {!site.noindex && <Analytics />}
+              <HawkEye />
             </>
           }
         >

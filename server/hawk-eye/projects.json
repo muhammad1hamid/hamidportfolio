@@ -1,0 +1,142 @@
+[
+  {
+    "id": "lumora-dental",
+    "title": "Lumora Dental Clinic",
+    "href": "/work/lumora-dental/",
+    "industry": "Dental & healthcare",
+    "summary": "Lumora Dental Clinic is Hamid’s self-directed dental clinic website design and development demo. It connects four dental service pages, treatment guidance and a four-step appointment preview in a responsive patient journey."
+  },
+  {
+    "id": "realnet-property",
+    "title": "RealNet Property",
+    "href": "/work/realnet-property/",
+    "industry": "Real estate",
+    "summary": "RealNet Property is Hamid’s self-directed real estate website design and development demo. The live interface uses fictional Demo Net branding to demonstrate property discovery, shortlisting and a guided enquiry preview."
+  },
+  {
+    "id": "bridal-house",
+    "title": "Bridal House",
+    "href": "/work/bridal-house/",
+    "industry": "Bridal & fashion",
+    "summary": "A bridal website demo exploring how a photography-led collection can lead into a consultation enquiry."
+  },
+  {
+    "id": "ink-grail",
+    "title": "Ink Grail Tattoos",
+    "href": "/work/ink-grail/",
+    "industry": "Tattoo studio",
+    "summary": "Experience notes. A tattoo studio website showcasing custom artwork, tattoo styles, the artist, and consultation enquiries."
+  },
+  {
+    "id": "qadeer-jewellers",
+    "title": "Qadeer Jewellers",
+    "href": "/work/qadeer-jewellers/",
+    "industry": "Fine jewellery",
+    "summary": "A jewellery showroom demo organised around gold, diamond and bridal collections, with a path from browsing to an enquiry."
+  },
+  {
+    "id": "classic-detailers",
+    "title": "Classic Detailers",
+    "href": "/work/classic-detailers/",
+    "industry": "Automotive",
+    "summary": "Classic Detailers is Hamid’s self-directed car detailing website design and development demo. It connects treatment comparisons, coating and PPF services, vehicle-gallery categories and a staged quote enquiry."
+  },
+  {
+    "id": "aurelia-beauty",
+    "title": "Aurelia Beauty Lounge",
+    "href": "/work/aurelia-beauty/",
+    "industry": "Beauty & wellness",
+    "summary": "Aurelia Beauty Lounge is Hamid’s self-directed beauty salon website design and development demo. It combines hair, skin, nails and bridal discovery with a lookbook, branch choices and appointment requests."
+  },
+  {
+    "id": "carpe-diem",
+    "title": "Carpe Diem Barbershop",
+    "href": "/work/carpe-diem/",
+    "industry": "Men’s grooming",
+    "summary": "Carpe Diem is Hamid’s self-directed barbershop website design and development demo. A grooming menu, demo barber profiles and a category-filtered gallery lead toward booking entry points."
+  },
+  {
+    "id": "dylan-seedin",
+    "title": "Dylan Seedin Photography",
+    "href": "/work/dylan-seedin/",
+    "industry": "Photography",
+    "summary": "This photography portfolio website is Hamid’s self-directed design and development demo. It combines image-led work discovery, service information and a date-enquiry entry across desktop and mobile."
+  },
+  {
+    "id": "fortress-events",
+    "title": "Fortress Events Complex",
+    "href": "/work/fortress-events/",
+    "industry": "Weddings & events",
+    "summary": "Fortress Events Complex is Hamid’s self-directed wedding venue website design and development demo. Hall discovery, event categories and venue imagery lead into an event-date and guest-count enquiry."
+  },
+  {
+    "id": "infinity-salon",
+    "title": "Infinity Salon",
+    "href": "/work/infinity-salon/",
+    "industry": "Beauty & wellness",
+    "summary": "Infinity Salon is Hamid’s self-directed hair and beauty salon website design and development demo. A detailed service menu, studio imagery and expert-profile layouts support an appointment-request journey."
+  },
+  {
+    "id": "defence-marquee",
+    "title": "Defence Marquee & Event Complex",
+    "href": "/work/defence-marquee/",
+    "industry": "Weddings & events",
+    "summary": "Defence Marquee is Hamid’s self-directed wedding marquee website design and development demo. It connects event categories, a filtered venue gallery and a structured visit-request interface."
+  },
+  {
+    "id": "bespoke-tailors",
+    "title": "Bespoke Tailors Islamabad",
+    "href": "/work/bespoke-tailors/",
+    "industry": "Bespoke menswear",
+    "summary": "Bespoke Tailors Islamabad is Hamid’s self-directed tailor website design and development demo. It connects suit discovery, a fabric library, lookbook references and a style-direction exercise with consultation entry points."
+  },
+  {
+    "id": "luxury-florist",
+    "title": "The Luxury Florist",
+    "href": "/work/luxury-florist/",
+    "industry": "Flowers & gifts",
+    "summary": "The Luxury Florist is Hamid’s self-directed florist website design and development demo. Occasion-led browsing, sample arrangements and gift preferences lead into a personalised request."
+  },
+  {
+    "id": "iron-lodge",
+    "title": "Iron Lodge Gym",
+    "href": "/work/iron-lodge/",
+    "industry": "Fitness",
+    "summary": "Iron Lodge is Hamid’s self-directed gym website design and development demo. Training-zone explanations, membership comparisons and coach-profile layouts lead toward a trial-pass enquiry."
+  },
+  {
+    "id": "davis-portfolio",
+    "title": "Davis — Designer Portfolio",
+    "href": "/work/davis-portfolio/",
+    "industry": "Personal portfolio",
+    "summary": "Davis is Hamid’s self-directed designer portfolio website design and development demo. A fictional visual-designer persona connects an introduction, service information, project entries, résumé and contact."
+  },
+  {
+    "id": "editing-julian",
+    "title": "Editing Julian",
+    "href": "/work/editing-julian/",
+    "industry": "Video production",
+    "summary": "A video-editor portfolio demo that connects examples of creative work with service information and a route to discuss a project."
+  },
+  {
+    "id": "hamid-design-services",
+    "title": "M. Hamid — Design Services",
+    "href": "/work/hamid-design-services/",
+    "industry": "Design & digital products",
+    "summary": "M. Hamid — Design Services is Hamid’s self-directed graphic design services website design and development demo. The interface connects portfolio imagery, process explanations, offer cards and contact actions."
+  },
+  {
+    "id": "luxwatch",
+    "title": "LuxWatch",
+    "href": "/work/luxwatch/",
+    "industry": "Watches & retail",
+    "summary": "LuxWatch is Hamid’s self-directed watch store website design and development demo. It presents a featured catalogue, new arrivals, product-card actions and a cart-facing retail journey."
+  },
+  {
+    "id": "elevate-x",
+    "title": "ElevateX Lab",
+    "href": "/work/elevate-x/",
+    "industry": "Digital agency",
+    "summary": "Official agency website. Hamid’s official agency website, bringing web development, AI automation, chatbots and landing pages into a clear service-to-enquiry journey."
+  }
+]

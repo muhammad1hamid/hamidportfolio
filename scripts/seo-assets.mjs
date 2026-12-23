@@ -1,4 +1,10 @@
-import { readFile, mkdir, readdir, copyFile } from "node:fs/promises";
+import {
+  readFile,
+  writeFile,
+  mkdir,
+  readdir,
+  copyFile,
+} from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 import ts from "typescript";
@@ -59,6 +65,21 @@ for (const project of projects) {
     );
   }
 }
+// The standalone Vercel function reads the same project facts as the work pages.
+const hawkEyeProjects = projects.map(
+  ({ id, title, detailUrl, industry, proofType, description }) => ({
+    id,
+    title,
+    href: detailUrl ?? "/work/",
+    industry,
+    summary:
+      demos[id]?.summary ?? `${projectProofLabels[proofType]}. ${description}`,
+  }),
+);
+await writeFile(
+  "server/hawk-eye/projects.json",
+  JSON.stringify(hawkEyeProjects, null, 2) + "\n",
+);
 const escape = (value) =>
   value.replace(
     /[&<>"']/g,

@@ -32,6 +32,7 @@
     "test:origin": "node scripts/qa-origin.mjs",
     "test:discovery": "node scripts/qa-discovery.mjs",
     "test:enquiry-server": "node --test scripts/qa-enquiry-server.mjs",
+    "test:hawk-eye": "node --test scripts/qa-hawk-eye.mjs",
     "test:enquiry-browser": "node scripts/qa-enquiry-browser.mjs",
     "test:contact": "node scripts/qa-conversation.mjs",
     "test:contact-faq": "node scripts/qa-contact-faq.mjs",

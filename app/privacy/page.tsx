@@ -77,6 +77,31 @@ export default function PrivacyPage() {
           any message you choose to send under its own privacy notice.
         </p>
       </section>
+      <section className="content-section" id="hawk-eye">
+        <h2>Hawk Eye portfolio chat</h2>
+        <p>
+          Hawk Eye may send your question and relevant public portfolio
+          information to Google Gemini or Grok to generate a reply. Follow-up
+          questions may also include your previous question. If a provider is
+          unavailable, the other provider may receive the same question. Google
+          may use input and replies on its free tier to improve its services
+          under the{" "}
+          <a href="https://aistudio.google.com/docs/terms#data-use-unpaid">
+            Gemini API terms
+          </a>
+          . Grok handles API data under its{" "}
+          <a href="https://docs.grok.com/developers/faq/security">
+            API data policy
+          </a>
+          .
+        </p>
+        <p>
+          The open page holds the visible conversation. The site uses temporary
+          request counters to limit repeated calls and keeps chat content out of
+          its analytics events. Keep chat questions to public information and
+          use the contact form for personal or confidential details.
+        </p>
+      </section>
       <section className="content-section">
         <h2>Site measurement</h2>
         <p>
