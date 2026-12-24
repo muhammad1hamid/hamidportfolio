@@ -3,9 +3,10 @@ import { pageMeta, pageSchema } from "@/data/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/seo/ContentPage";
 import { ProductPreview } from "@/automation-architect/components/ProductPreview";
+import { outreachPath } from "@/data/client-outreach";
 export const metadata = pageMeta(
   "HAMID LABS — Practical Business Tools",
-  "Explore browser-based planning tools by Muhammad Hamid. Design a business automation workflow, test a simulation and download a useful implementation blueprint.",
+  "Explore free planning tools by Muhammad Hamid. Design a business automation workflow or research a prospect and prepare a personal outreach message.",
   "/labs/",
 );
 export default function LabsPage() {
@@ -20,8 +21,8 @@ export default function LabsPage() {
           <em>Working tools.</em>
         </h1>
         <p>
-          A place to explore the work before commissioning it. Start with a
-          practical automation plan you can edit, test and keep.
+          Plan a business automation workflow or prepare outreach for your next
+          prospect. Save your work and take it with you.
         </p>
       </header>
       <section className="aa-labs-product">
@@ -51,6 +52,14 @@ export default function LabsPage() {
         <ProductPreview />
       </section>
       <section className="aa-labs-principles">
+        <h2>Client Outreach Planner</h2>
+        <p>
+          Research a prospect, choose a business opportunity and draft a
+          personal message with a five-stage checklist.
+        </p>
+        <Link href={outreachPath}>Open the Client Outreach Planner ↗</Link>
+      </section>
+      <section className="aa-labs-principles">
         <h2>Clarity before connection.</h2>
         <p>
           These tools demonstrate planning and software behavior. They do not
@@ -63,7 +72,7 @@ export default function LabsPage() {
         data={pageSchema(
           "/labs/",
           "HAMID LABS",
-          "Browser-based planning tools by Hamid.",
+          "Browser-based business automation and client outreach planning tools by Hamid.",
           { breadcrumb: true },
         )}
       />

@@ -1,3 +1,5 @@
+import { outreachPath } from "@/data/client-outreach";
+
 export const originDuration = 3420;
 export const originMotionQuery =
   "(prefers-reduced-motion: reduce), (forced-colors: active)";
@@ -23,9 +25,9 @@ declare global {
 // skip button even while React starts. The watchdog also works without React.
 export const originBootstrap = `
 (() => {
-  // Labs is an immediate-use product workspace. Keep the cinematic portfolio
-  // entrance on the existing portfolio routes, without gating the new tool.
+  // Open self-serve tools directly.
   if (/^\\/labs(?:\\/|$)/.test(location.pathname)) return;
+  if (location.pathname.replace(/\\/?$/, "/") === ${JSON.stringify(outreachPath)}) return;
   // Small screens and reading links should open directly on their content.
   if (matchMedia("(max-width: 767px)").matches ||
       ["insights", "blog"].includes(location.pathname.split("/")[1])) return;

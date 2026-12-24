@@ -44,7 +44,7 @@
   {
     "path": "/labs/",
     "title": "HAMID LABS — Practical Business Tools",
-    "description": "Explore browser-based planning tools by Muhammad Hamid. Design a business automation workflow, test a simulation and download a useful implementation blueprint.",
+    "description": "Explore free planning tools by Muhammad Hamid. Design a business automation workflow or research a prospect and prepare a personal outreach message.",
     "label": "HAMID LABS"
   },
   {
@@ -52,5 +52,11 @@
     "title": "Free Business Automation Planner — AI Automation Architect | Hamid",
     "description": "Discover automation opportunities, edit workflows, simulate business requests and estimate operational time value. Free browser-local planning with PDF and JSON exports.",
     "label": "AI Business Automation Architect"
+  },
+  {
+    "path": "/tools/client-outreach-planner/",
+    "title": "Free Client Outreach Planner | Hamid",
+    "description": "Research a prospect, audit their online presence, pick a business opportunity and write personalized outreach with a free checklist and printable report.",
+    "label": "Client Outreach Planner"
   }
 ]

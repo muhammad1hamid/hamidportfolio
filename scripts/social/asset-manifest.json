@@ -5544,6 +5544,102 @@
           "size": 20
         }
       ]
+    },
+    {
+      "path": "/tools/client-outreach-planner/",
+      "kind": "diagram",
+      "headline": [
+        "Client Outreach",
+        "Planner"
+      ],
+      "label": "Client Outreach Planner",
+      "line": "Practical decisions · Clear next steps",
+      "nodes": [
+        "Research",
+        "Set a priority",
+        "Draft a message"
+      ],
+      "alt": "Free Client Outreach Planner — a dedicated HAMID editorial preview.",
+      "image": "/images/social/hamid-tools-client-outreach-planner-v2.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "bytes": 52129,
+      "sha256": "66aac90de9a7bfaf454165cd21a69c97f9fbe1513cbad3ff3962d8dbac36a779",
+      "textFrames": [
+        {
+          "text": "Research",
+          "x": 736,
+          "y": 190,
+          "width": 108,
+          "height": 18,
+          "size": 25
+        },
+        {
+          "text": "Set a priority",
+          "x": 736,
+          "y": 310,
+          "width": 153,
+          "height": 24,
+          "size": 25
+        },
+        {
+          "text": "Draft a message",
+          "x": 736,
+          "y": 430,
+          "width": 188,
+          "height": 24,
+          "size": 25
+        },
+        {
+          "text": "HAMID",
+          "x": 64,
+          "y": 55,
+          "width": 117,
+          "height": 27,
+          "size": 38
+        },
+        {
+          "text": "Client Outreach Planner",
+          "x": 66,
+          "y": 151,
+          "width": 187,
+          "height": 13,
+          "size": 17
+        },
+        {
+          "text": "Client Outreach",
+          "x": 62,
+          "y": 226,
+          "width": 494,
+          "height": 51,
+          "size": 68
+        },
+        {
+          "text": "Planner",
+          "x": 64,
+          "y": 342,
+          "width": 260,
+          "height": 67,
+          "size": 88
+        },
+        {
+          "text": "Practical decisions · Clear next steps",
+          "x": 66,
+          "y": 509,
+          "width": 301,
+          "height": 17,
+          "size": 18
+        },
+        {
+          "text": "itshamid.com",
+          "x": 66,
+          "y": 578,
+          "width": 123,
+          "height": 14,
+          "size": 20
+        }
+      ]
     }
   ]
 }

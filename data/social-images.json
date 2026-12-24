@@ -530,5 +530,12 @@
     "width": 1200,
     "height": 630,
     "type": "image/jpeg"
+  },
+  "/tools/client-outreach-planner/": {
+    "image": "/images/social/hamid-tools-client-outreach-planner-v2.jpg",
+    "alt": "Free Client Outreach Planner — a dedicated HAMID editorial preview.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg"
   }
 }

@@ -97,7 +97,9 @@ export async function socialCatalog() {
       "/editorial-policy/": ["Clear examples.", "Honest context."],
       "/labs/": ["Useful ideas.", "Working tools."],
       "/labs/automation-architect/": ["Build a smarter", "way to work."],
+      "/tools/client-outreach-planner/": ["Client Outreach", "Planner"],
     };
+    const isOutreachPlanner = page.path === "/tools/client-outreach-planner/";
     records.push({
       path: page.path,
       kind: "diagram",
@@ -106,11 +108,13 @@ export async function socialCatalog() {
       line: page.path.includes("testimonials")
         ? "Supplied client video perspectives"
         : "Practical decisions · Clear next steps",
-      nodes: page.path.startsWith("/labs/")
-        ? ["Discover", "Design & test", "Keep the blueprint"]
-        : page.path.includes("testimonials")
-          ? ["A conversation", "A perspective", "A real person"]
-          : ["Question", "Context", "Next step"],
+      nodes: isOutreachPlanner
+        ? ["Research", "Set a priority", "Draft a message"]
+        : page.path.startsWith("/labs/")
+          ? ["Discover", "Design & test", "Keep the blueprint"]
+          : page.path.includes("testimonials")
+            ? ["A conversation", "A perspective", "A real person"]
+            : ["Question", "Context", "Next step"],
       alt: `${page.title.replace(/ \| Hamid$/, "")} — a dedicated HAMID editorial preview.`,
     });
   }

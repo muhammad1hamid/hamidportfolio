@@ -1,11 +1,19 @@
 "use client";
 
 import { lazy, Suspense, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
+import { outreachPath } from "@/data/client-outreach";
 import styles from "./HawkEye.module.css";
 
 const HawkEyePanel = lazy(() => import("./HawkEyePanel"));
 
 export function HawkEye() {
+  const pathname = usePathname();
+  if (pathname === outreachPath || pathname + "/" === outreachPath) return null;
+  return <HawkEyeWidget />;
+}
+
+function HawkEyeWidget() {
   const launcher = useRef<HTMLButtonElement>(null);
   const [loaded, setLoaded] = useState(false);
   const [open, setOpen] = useState(false);
