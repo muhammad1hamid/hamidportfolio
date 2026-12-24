@@ -9,6 +9,7 @@ import {
 import { OpportunityWorksheet } from "./OpportunityWorksheet";
 import {
   CompletionSummary,
+  DownloadPdfButton,
   OutreachContext,
   OutreachDraft,
   ReportButtons,
@@ -347,17 +348,20 @@ export function OutreachWorkspace({
                     Continue <span aria-hidden="true">→</span>
                   </button>
                 ) : (
-                  <button
-                    className={styles.primary}
-                    type="button"
-                    disabled={Boolean(progress.remaining)}
-                    aria-describedby={
-                      progress.remaining ? "outreach-review-help" : undefined
-                    }
-                    onClick={review}
-                  >
-                    Review completed plan <span aria-hidden="true">→</span>
-                  </button>
+                  <div className={styles.inlineActions}>
+                    <DownloadPdfButton workspace={workspace} notify={notify} />
+                    <button
+                      className={styles.primary}
+                      type="button"
+                      disabled={Boolean(progress.remaining)}
+                      aria-describedby={
+                        progress.remaining ? "outreach-review-help" : undefined
+                      }
+                      onClick={review}
+                    >
+                      Review completed plan <span aria-hidden="true">→</span>
+                    </button>
+                  </div>
                 )}
               </div>
               {workspace.stage === stages.length - 1 &&

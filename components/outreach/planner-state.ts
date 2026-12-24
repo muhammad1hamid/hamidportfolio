@@ -1,5 +1,4 @@
 import {
-  outreachName,
   outreachStatuses,
   proofLabels,
   services,
@@ -361,60 +360,4 @@ export function researchSummary(workspace: Workspace) {
       `Proposed improvement: ${focus.improvement}`,
     );
   return lines.join("\n");
-}
-
-const escapeHtml = (value: string) =>
-  value.replace(
-    /[&<>"']/g,
-    (character) =>
-      ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[
-        character
-      ] ?? character,
-  );
-const paragraph = (value: string) => `<p dir="auto">${escapeHtml(value)}</p>`;
-
-export function reportHtml(workspace: Workspace) {
-  const status = plannerProgress(workspace);
-  const title = `${workspace.prospect.name} · Outreach plan`;
-  const allStages = stages
-    .map((stage, index) => {
-      const progress = status.byStage[index];
-      const rows = stage.tasks
-        .map((task) => {
-          const entry = taskEntry(workspace, task.id);
-          const state = isTaskDone(task, entry)
-            ? "Done"
-            : entry.state === "skipped"
-              ? "Skipped"
-              : "Open";
-          return `<li><strong>${escapeHtml(task.title)}</strong> <span>${state}</span>${entry.note ? paragraph(entry.note) : ""}${entry.source ? paragraph(entry.source) : ""}</li>`;
-        })
-        .join("");
-      return `<section><h2>${escapeHtml(stage.title)}</h2><p>${progress.done} of ${progress.total} complete · ${progress.skipped} skipped</p><ul>${rows}</ul>${workspace.stageNotes[stage.id] ? paragraph(workspace.stageNotes[stage.id]) : ""}</section>`;
-    })
-    .join("");
-  const opportunities = workspace.opportunities
-    .map(
-      (item) => `<li><strong>${escapeHtml(item.problem)}</strong>
-    ${paragraph(`${item.priority} priority${item.id === workspace.primaryId ? " · Primary opportunity" : ""}`)}
-    ${paragraph(`Evidence: ${item.evidence}`)}${paragraph(`Potential impact: ${item.impact}`)}${paragraph(`Proposed improvement: ${item.improvement}`)}</li>`,
-    )
-    .join("");
-  const links = proofLabels
-    .map((label) =>
-      workspace.proof[label]
-        ? paragraph(`${label}: ${workspace.proof[label]}`)
-        : "",
-    )
-    .join("");
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>${escapeHtml(title)}</title><style>
-    :root{font-family:system-ui,sans-serif;color:#171714;background:#fff}body{max-width:770px;margin:44px auto;padding:0 24px}h1{font-size:32px;line-height:1.18}h2{font-size:21px;margin:0 0 12px}p{line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}section{margin:32px 0;padding-top:18px;border-top:1px solid #c9c8c3}ul{padding-inline-start:20px}li{margin-bottom:16px;break-inside:avoid;overflow-wrap:anywhere}li p{margin:4px 0}span{font-size:13px;color:#4b4b43}button{padding:10px 16px;background:#171714;color:white;border:0;border-radius:5px;font:inherit;cursor:pointer}@media print{body{margin:0;padding:0;max-width:none}button{display:none}h2{break-after:avoid}section{margin:20px 0}}
-    </style></head><body><button type="button" onclick="window.print()">Print / save PDF</button><h1>${escapeHtml(title)}</h1>
-    ${paragraph(`${outreachName} · ${readableDate(workspace.preparedAt || workspace.updatedAt)}\n${status.percent}% complete · ${workspace.status}`)}
-    <section><h2>Prospect research</h2>${paragraph(researchSummary(workspace))}${workspace.prospect.socials ? paragraph(`Public profiles\n${workspace.prospect.socials}`) : ""}</section>
-    ${opportunities ? `<section><h2>Opportunity worksheet</h2><ul>${opportunities}</ul></section>` : ""}
-    <section><h2>Outreach draft</h2>${paragraph(workspace.message || "Draft pending")}
-    ${workspace.outreachDate ? paragraph(`Outreach date: ${readableDate(workspace.outreachDate)}`) : ""}
-    ${workspace.followUpDate ? paragraph(`Follow-up date: ${readableDate(workspace.followUpDate)}`) : ""}</section>
-    ${links ? `<section><h2>Proof links</h2>${links}</section>` : ""}${allStages}</body></html>`;
 }

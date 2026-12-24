@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { outreachStatuses, stages } from "@/data/client-outreach";
 import { copyText, Field, PlannerDialog } from "./PlannerControls";
+import { reportHtml } from "./planner-report";
 import {
   composeMessage,
   localDay,
@@ -11,7 +12,6 @@ import {
   plannerProgress,
   primaryOpportunity,
   readableDate,
-  reportHtml,
   researchSummary,
   serviceName,
   taskEntry,
@@ -36,19 +36,21 @@ export async function copyPlannerText(
   );
 }
 
-function openReport(workspace: Workspace, download: boolean) {
-  const objectUrl = URL.createObjectURL(
-    new Blob([reportHtml(workspace)], { type: "text/html;charset=utf-8" }),
-  );
+function reportFilename(workspace: Workspace, extension: "html" | "pdf") {
+  const name = workspace.prospect.name
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, "-")
+    .slice(0, 42)
+    .replace(/^-|-$/g, "");
+  return `${name || "prospect"}-outreach-plan.${extension}`;
+}
+
+function openReport(blob: Blob, filename?: string) {
+  const objectUrl = URL.createObjectURL(blob);
   const link = document.createElement("a");
   link.href = objectUrl;
-  if (download) {
-    const name = workspace.prospect.name
-      .toLowerCase()
-      .replace(/[^a-z0-9]+/g, "-")
-      .replace(/^-|-$/g, "")
-      .slice(0, 42);
-    link.download = `${name || "prospect"}-outreach-plan.html`;
+  if (filename) {
+    link.download = filename;
   } else {
     link.target = "_blank";
     link.rel = "noopener noreferrer";
@@ -59,20 +61,65 @@ function openReport(workspace: Workspace, download: boolean) {
   window.setTimeout(() => URL.revokeObjectURL(objectUrl), 20_000);
 }
 
+export function DownloadPdfButton({
+  workspace,
+  notify,
+  primary = false,
+}: {
+  workspace: Workspace;
+  notify: Notify;
+  primary?: boolean;
+}) {
+  const [working, setWorking] = useState(false);
+  async function download() {
+    setWorking(true);
+    try {
+      const { createOutreachPdf } = await import("./outreach-pdf");
+      openReport(
+        createOutreachPdf(workspace),
+        reportFilename(workspace, "pdf"),
+      );
+      notify("PDF download started");
+    } catch {
+      notify("The PDF could not download. Try again or open the print view.");
+    } finally {
+      setWorking(false);
+    }
+  }
+
+  return (
+    <button
+      type="button"
+      className={primary ? styles.primary : styles.secondary}
+      disabled={working}
+      aria-busy={working}
+      onClick={download}
+    >
+      {working ? "Preparing PDF…" : "Download plan PDF"}
+    </button>
+  );
+}
+
 export function ReportButtons({ workspace }: { workspace: Workspace }) {
+  function openHtml(filename?: string) {
+    openReport(
+      new Blob([reportHtml(workspace)], { type: "text/html;charset=utf-8" }),
+      filename,
+    );
+  }
   return (
     <>
       <button
         type="button"
         className={styles.secondary}
-        onClick={() => openReport(workspace, true)}
+        onClick={() => openHtml(reportFilename(workspace, "html"))}
       >
-        Download report
+        Download HTML report
       </button>
       <button
         type="button"
         className={styles.secondary}
-        onClick={() => openReport(workspace, false)}
+        onClick={() => openHtml()}
       >
         Open print view <span aria-hidden="true">↗</span>
       </button>
@@ -355,8 +402,9 @@ export function CompletionSummary({
         {workspace.message}
       </pre>
       <div className={styles.inlineActions}>
+        <DownloadPdfButton workspace={workspace} notify={notify} primary />
         <button
-          className={styles.primary}
+          className={styles.secondary}
           type="button"
           onClick={() =>
             void copyPlannerText(workspace.message, "Outreach message", notify)

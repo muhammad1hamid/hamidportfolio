@@ -132,6 +132,17 @@ async function addOpportunity(page, problem, priority) {
   await page.getByRole("heading", { name: problem }).waitFor();
 }
 
+async function downloadPdf(page, filename, saveAs) {
+  const [download] = await Promise.all([
+    page.waitForEvent("download", { timeout: 15000 }),
+    page.getByRole("button", { name: "Download plan PDF" }).click(),
+  ]);
+  assert.equal(download.suggestedFilename(), filename);
+  const bytes = await readFile(await download.path());
+  assert.equal(bytes.subarray(0, 5).toString("ascii"), "%PDF-");
+  if (saveAs) await download.saveAs(saveAs);
+}
+
 try {
   const firstVisit = await browser.newPage({
     viewport: { width: 1440, height: 900 },
@@ -268,7 +279,10 @@ try {
   const draft = page.getByLabel("Editable outreach message");
   assert.match(await draft.inputValue(), /commuter tune-ups/);
   assert.match(await draft.inputValue(), /example.com\/demo/);
-  await draft.fill((await draft.inputValue()) + "\n\nThanks, QA");
+  await draft.fill(
+    (await draft.inputValue()) +
+      "\n\nMobile booking notes\nموبائل پر بکنگ\nमोबाइल पर बुकिंग\n\nThanks, QA",
+  );
   await page.getByLabel("Outreach date").fill("2026-09-01");
   await page.getByLabel("Follow-up date").fill("2026-09-08");
   await page.getByLabel("Outreach status").selectOption("Follow-up needed");
@@ -287,6 +301,7 @@ try {
     await page.getByLabel("Outreach status").inputValue(),
     "Follow-up needed",
   );
+  await downloadPdf(page, "northline-qa-outreach-plan.pdf");
   await review.click();
   await page
     .getByRole("heading", { name: "You’re ready to reach out" })
@@ -306,8 +321,13 @@ try {
     await page.evaluate(() => navigator.clipboard.readText()),
     /Local riders/,
   );
+  await downloadPdf(
+    page,
+    "northline-qa-outreach-plan.pdf",
+    output + "/completed-report.pdf",
+  );
   const downloadPromise = page.waitForEvent("download");
-  await page.getByRole("button", { name: "Download report" }).click();
+  await page.getByRole("button", { name: "Download HTML report" }).click();
   const download = await downloadPromise;
   const report = await readFile(await download.path(), "utf8");
   for (const text of [
@@ -316,8 +336,23 @@ try {
     "Local riders",
     "Thanks, QA",
     "Follow-up needed",
+    "Primary opportunity - High priority",
+    "https://example.com/repairs",
+    "https://example.com/demo",
   ])
     assert.ok(report.includes(text), text);
+  let previousStep = 0;
+  for (const heading of [
+    "1. Business research",
+    "2. Online presence audit",
+    "3. Business opportunities",
+    "4. Solution preparation",
+    "5. Personalized outreach",
+  ]) {
+    const position = report.indexOf("<h2>" + heading + "</h2>");
+    assert.ok(position > previousStep, heading);
+    previousStep = position;
+  }
   const printPromise = page.waitForEvent("popup");
   await page.getByRole("button", { name: "Open print view" }).click();
   const print = await printPromise;
@@ -400,6 +435,18 @@ try {
       await checkAccessibility(page, "Mobile draft");
       await page.evaluate(() => window.scrollTo(0, 0));
       await page.screenshot({ path: output + "/workspace-mobile.png" });
+      const longDraft =
+        "Review the enquiry path with the business owner and agree on the smallest change.\n".repeat(
+          62,
+        );
+      await page
+        .getByLabel("Editable outreach message")
+        .fill(longDraft + "End of the mobile report draft.");
+      await downloadPdf(
+        page,
+        "mobile-planner-qa-outreach-plan.pdf",
+        output + "/long-mobile-report.pdf",
+      );
     }
     await mobile.close();
   }
