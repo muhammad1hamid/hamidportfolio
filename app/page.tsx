@@ -1,5 +1,6 @@
 import { Hero } from "@/components/hero/Hero";
 import { Capabilities } from "@/components/sections/Capabilities";
+import { LogoStrip } from "@/components/sections/LogoStrip";
 import { Work } from "@/components/projects/Work";
 import { HumanBehindWork } from "@/components/sections/HumanBehindWork";
 import { InteractiveCapabilitiesSection } from "@/components/sections/InteractiveCapabilitiesSection";
@@ -17,8 +18,10 @@ export default function Home() {
   return (
     <main id="main">
       <Hero />
+      <LogoStrip kind="clients" />
       <Work />
       <Capabilities />
+      <LogoStrip kind="technologies" />
       <HumanBehindWork />
       <Testimonials />
       <InteractiveCapabilitiesSection />
