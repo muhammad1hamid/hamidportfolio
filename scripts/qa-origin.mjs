@@ -705,8 +705,16 @@ try {
       await finished(page);
       assert.match(
         await page.locator("#main h1").innerText(),
-        /^Nothing built/,
+        /Lost the signal\./,
       );
+      for (const [name, href] of [
+        ["Back home", "/"],
+        ["View work", "/work/"],
+      ]) {
+        const link = page.locator("#main").getByRole("link", { name });
+        assert.ok(await link.isVisible());
+        assert.equal(await link.getAttribute("href"), href);
+      }
     }),
   );
 } finally {

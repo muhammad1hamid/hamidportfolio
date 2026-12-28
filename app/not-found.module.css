@@ -1,0 +1,191 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100svh;
+  padding: 124px var(--page-gutter) 40px;
+  text-align: center;
+  background: radial-gradient(
+    ellipse min(480px, 75vw) 36% at 50% 37%,
+    rgb(202 83 22 / 15%),
+    transparent
+  );
+}
+
+.tv {
+  position: relative;
+  width: min(390px, 81vw, 46svh);
+  height: auto;
+  margin-bottom: clamp(16px, 3svh, 30px);
+  filter: drop-shadow(0 15px 26px #0006);
+}
+
+.tv img {
+  width: 100%;
+  height: auto;
+}
+
+/* Position the scan inside the curved glass of the 400 × 290 TV. */
+@media (prefers-reduced-motion: no-preference) {
+  .screen {
+    position: absolute;
+    inset: 30% 30% 17.5% 12.5%;
+    overflow: hidden;
+    border-radius: 16% / 23%;
+    pointer-events: none;
+  }
+
+  .screen::after {
+    content: "";
+    display: block;
+    height: 20%;
+    background: linear-gradient(transparent, #fff1cf1f 85%, transparent);
+    animation: sweep 4s linear infinite;
+  }
+}
+
+@keyframes sweep {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(500%);
+  }
+}
+
+.page h1 {
+  font-size: clamp(2.5rem, 5.3vw, 4.75rem);
+  line-height: 1.05;
+  font-weight: 750;
+  letter-spacing: -0.065em;
+  text-wrap: balance;
+}
+
+.page em {
+  color: var(--accent);
+  font-size: 1.19em;
+  line-height: 0.94;
+  letter-spacing: -0.035em;
+}
+
+.page p {
+  max-width: 29rem;
+  margin: 18px auto 27px;
+  color: var(--soft);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  text-wrap: balance;
+}
+
+.actions,
+.links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 52px;
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+.actions a:first-child {
+  padding: 8px 9px 8px 20px;
+}
+
+.actions a:first-child svg {
+  width: 34px;
+  height: 34px;
+  padding: 8px;
+}
+
+.work {
+  padding: 8px 20px;
+  border: 1px solid #ffffff40;
+  border-radius: 999px;
+  background: var(--panel);
+  transition: border-color 180ms ease;
+}
+
+.work svg {
+  width: 18px;
+}
+
+.work:is(:hover, :focus-visible) {
+  border-color: var(--accent);
+}
+
+.links {
+  margin-top: 14px;
+  gap: 24px;
+}
+
+.links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 44px;
+  color: var(--soft);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.links svg {
+  width: 15px;
+  height: 15px;
+}
+
+.links a:is(:hover, :focus-visible) {
+  color: var(--accent);
+}
+
+@media (max-width: 767px) {
+  .page {
+    padding: calc(90px + env(safe-area-inset-top)) 16px 30px;
+  }
+
+  .tv {
+    width: min(340px, 81vw, 39svh);
+  }
+
+  .page p {
+    max-width: 21rem;
+    margin: 14px auto 22px;
+    font-size: 1rem;
+  }
+
+  .actions a {
+    gap: 8px;
+    min-height: 48px;
+    font-size: 0.875rem;
+  }
+
+  .actions a:first-child {
+    padding: 7px 7px 7px 14px;
+  }
+
+  .work {
+    padding-inline: 14px;
+  }
+}
+
+@media (max-height: 640px) {
+  .tv {
+    width: min(65vw, 32svh);
+  }
+
+  .page p {
+    margin: 12px auto 16px;
+  }
+
+  .links {
+    margin-top: 6px;
+  }
+}

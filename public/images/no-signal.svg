@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 290" width="400" height="290" fill="none">
+  <title>404 — No signal</title>
+  <defs>
+    <linearGradient id="shell" x2=".18" y2="1">
+      <stop stop-color="#ffdcad"/>
+      <stop offset=".12" stop-color="#ff9b59"/>
+      <stop offset=".7" stop-color="#eb6120"/>
+      <stop offset="1" stop-color="#a13a0a"/>
+    </linearGradient>
+    <linearGradient id="rim" x2=".38" y2="1">
+      <stop stop-color="#ffe0b8"/>
+      <stop offset=".55" stop-color="#ff9944"/>
+      <stop offset="1" stop-color="#87320f"/>
+    </linearGradient>
+    <linearGradient id="metal" x2=".85" y2=".58">
+      <stop stop-color="#fff1d5"/>
+      <stop offset=".45" stop-color="#ba8e71"/>
+      <stop offset="1" stop-color="#3a251f"/>
+    </linearGradient>
+    <radialGradient id="phosphor" cx=".48" cy=".44" r=".64">
+      <stop stop-color="#594f45"/>
+      <stop offset=".78" stop-color="#302b28"/>
+      <stop offset="1" stop-color="#151312"/>
+    </radialGradient>
+    <pattern id="lines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1.25" fill="#130d0b" opacity=".31"/>
+    </pattern>
+    <path id="tube" d="M84 88Q166 83 246 88Q277 90 280 121Q284 161 280 206Q277 236 246 238Q166 244 84 238Q53 236 51 206Q47 161 51 121Q53 90 84 88Z"/>
+    <clipPath id="mask"><use href="#tube"/></clipPath>
+    <g id="dial">
+      <circle r="21" fill="#602307" stroke="#ffad6e" stroke-width="1.5"/>
+      <circle r="18" fill="url(#metal)" stroke="#291c16" stroke-width="2"/>
+      <circle r="14" fill="#382922" stroke="#d4ab87"/>
+      <path d="M-13 0H13" stroke="#110b09" stroke-width="7" stroke-linecap="round"/>
+      <path d="M-13 -1H13" stroke="#cca889" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <ellipse cx="200" cy="280" rx="173" ry="8" fill="#000" opacity=".6"/>
+  <path d="M178 57 106 10M178 57 251 7" stroke="url(#metal)" stroke-width="4"/>
+  <g fill="url(#shell)">
+    <circle cx="106" cy="10" r="6"/>
+    <circle cx="251" cy="7" r="6"/>
+    <path d="M139 60Q175 18 217 60"/>
+  </g>
+  <path d="M71 253 63 278H88L104 252M296 253 310 278H334L328 253" fill="#493124" stroke="#211611" stroke-width="2"/>
+  <rect x="20" y="56" width="360" height="211" rx="30" fill="url(#shell)" stroke="url(#rim)" stroke-width="2"/>
+  <rect x="25" y="61" width="350" height="201" rx="26" stroke="#ffd29b" stroke-opacity=".27"/>
+  <rect x="35" y="74" width="261" height="178" rx="44" fill="#241a15" stroke="url(#rim)" stroke-width="2.5"/>
+  <use href="#tube" fill="url(#phosphor)" stroke="#0d0b0a" stroke-width="6"/>
+  <g clip-path="url(#mask)">
+    <text x="166" y="194" fill="#fff4e0" font-family="monospace" font-weight="bold" font-size="94" text-anchor="middle">404</text>
+    <rect x="47" y="84" width="240" height="160" fill="url(#lines)"/>
+    <path d="M41 172Q118 96 267 92L270 76H40Z" fill="white" opacity=".075"/>
+  </g>
+  <use href="#dial" transform="translate(333 105) rotate(-44)"/>
+  <use href="#dial" transform="translate(333 155) rotate(19)"/>
+  <path d="M312 192H354M312 200H354M312 208H354M312 216H354M312 224H354M312 232H354" stroke="#612607" stroke-width="4" stroke-linecap="round"/>
+</svg>
