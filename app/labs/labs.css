@@ -1,5 +1,5 @@
 /* HAMID Labs shares the portfolio palette and type. All rules are scoped. */
-:where(.aa-studio, .aa-product-page, .aa-labs-page, .aa-dialog) {
+:where(.aa-studio, .aa-product-page, .aa-dialog) {
   --aa-accent: #ff8651;
   --aa-dim: #b6b9b6;
   --aa-border: #363938;
@@ -7,7 +7,7 @@
   --aa-good: #9bc6af;
   --aa-warn: #e1bd82;
 }
-:where(.aa-studio, .aa-product-page, .aa-labs-page, .aa-dialog)
+:where(.aa-studio, .aa-product-page, .aa-dialog)
   :is(button, .aa-button) {
   display: inline-flex;
   align-items: center;
@@ -28,39 +28,39 @@
     transform 0.16s;
   text-align: center;
 }
-:where(.aa-studio, .aa-product-page, .aa-labs-page, .aa-dialog)
+:where(.aa-studio, .aa-product-page, .aa-dialog)
   :is(button, .aa-button):hover {
   background: #272a2a;
   border-color: #777c77;
 }
-:where(.aa-studio, .aa-product-page, .aa-labs-page, .aa-dialog) .aa-primary {
+:where(.aa-studio, .aa-product-page, .aa-dialog) .aa-primary {
   background: var(--aa-accent);
   border-color: var(--aa-accent);
   color: #17120e;
 }
-:where(.aa-studio, .aa-product-page, .aa-labs-page, .aa-dialog)
+:where(.aa-studio, .aa-product-page, .aa-dialog)
   .aa-primary:hover {
   background: #ff9e75;
   border-color: #ff9e75;
 }
-:where(.aa-studio, .aa-product-page, .aa-labs-page, .aa-dialog)
+:where(.aa-studio, .aa-product-page, .aa-dialog)
   :is(button, .aa-button):disabled {
   opacity: 0.48;
   cursor: not-allowed;
 }
-:where(.aa-studio, .aa-product-page, .aa-labs-page, .aa-dialog)
+:where(.aa-studio, .aa-product-page, .aa-dialog)
   :is(button, a, input, select, textarea, summary, [tabindex]):focus-visible {
   outline: 2px solid var(--aa-accent);
   outline-offset: 4px;
 }
-:where(.aa-studio, .aa-product-page, .aa-labs-page, .aa-dialog)
+:where(.aa-studio, .aa-product-page, .aa-dialog)
   :is(p, li, dd, dt, small, span, strong) {
   overflow-wrap: anywhere;
 }
-:where(.aa-studio, .aa-product-page, .aa-labs-page, .aa-dialog) p {
+:where(.aa-studio, .aa-product-page, .aa-dialog) p {
   line-height: 1.7;
 }
-:where(.aa-studio, .aa-product-page, .aa-labs-page, .aa-dialog) svg {
+:where(.aa-studio, .aa-product-page, .aa-dialog) svg {
   flex-shrink: 0;
 }
 .aa-actions {
@@ -1542,33 +1542,28 @@
 }
 
 /* Public product: the live, inspectable workflow is its visual. */
-.aa-product-page,
-.aa-labs-page {
+.aa-product-page {
   padding-top: 115px;
 }
-.aa-product-page h1,
-.aa-labs-page h1 {
+.aa-product-page h1 {
   font-size: clamp(48px, 5.7vw, 83px);
   font-weight: 600;
   line-height: 0.99;
   letter-spacing: -0.065em;
 }
-.aa-product-page h1 em,
-.aa-labs-page h1 em {
+.aa-product-page h1 em {
   color: var(--aa-accent);
   font-size: 1.12em;
   letter-spacing: -0.04em;
   line-height: 1.1;
 }
-.aa-product-page h2,
-.aa-labs-page h2 {
+.aa-product-page h2 {
   font-size: clamp(30px, 3.3vw, 48px);
   letter-spacing: -0.05em;
   line-height: 1.1;
   font-weight: 500;
 }
-.aa-product-page h2 em,
-.aa-labs-page h2 em {
+.aa-product-page h2 em {
   color: var(--aa-accent);
   font-size: 1.12em;
 }
@@ -1972,49 +1967,6 @@
   margin: 18px auto;
   font-size: 13px;
 }
-.aa-labs-page {
-  padding-bottom: 80px;
-}
-.aa-labs-intro {
-  padding: 60px 0;
-  display: grid;
-  grid-template-columns: 1fr 0.8fr;
-  align-items: end;
-  gap: 50px;
-}
-.aa-labs-intro > .aa-mark {
-  grid-column: 1 / -1;
-  margin: 0;
-}
-.aa-labs-intro > p:not(.aa-mark) {
-  color: var(--aa-dim);
-  font-size: 16px;
-  line-height: 1.8;
-  max-width: 420px;
-}
-.aa-labs-product {
-  display: grid;
-  grid-template-columns: 0.85fr 1.15fr;
-  gap: 80px;
-  align-items: center;
-  padding: 65px 0;
-  border-block: 1px solid var(--line);
-}
-.aa-labs-product > div > p {
-  color: var(--aa-dim);
-  margin: 25px 0;
-  font-size: 16px;
-}
-.aa-labs-principles {
-  padding: 60px 0 0;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 80px;
-}
-.aa-labs-principles p {
-  color: var(--aa-dim);
-  font-size: 16px;
-}
 
 @media (min-width: 1700px) {
   .aa-main-workspace {
@@ -2098,9 +2050,6 @@
   .aa-how ol {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 30px;
-  }
-  .aa-labs-product {
-    gap: 35px;
   }
 }
 @media (max-width: 767px) {
@@ -2403,20 +2352,17 @@
   .aa-dialog {
     padding: 23px;
   }
-  .aa-product-page,
-  .aa-labs-page {
+  .aa-product-page {
     padding-top: 90px;
   }
-  .aa-product-page .wrap,
-  .aa-labs-page.wrap {
+  .aa-product-page .wrap {
     padding-inline: 22px;
   }
   .aa-product-hero {
     padding: 38px 0 55px;
     gap: 40px;
   }
-  .aa-product-hero h1,
-  .aa-labs-page h1 {
+  .aa-product-hero h1 {
     font-size: clamp(45px, 10.5vw, 70px);
   }
   .aa-mark {
@@ -2556,22 +2502,10 @@
   .aa-product-final {
     padding-block: 55px;
   }
-  .aa-labs-intro,
-  .aa-labs-product,
-  .aa-labs-principles {
-    grid-template-columns: 1fr;
-    gap: 28px;
-    padding-block: 40px;
-  }
-  .aa-labs-intro > p,
-  .aa-labs-product > div > p {
-    font-size: 16px;
-  }
 }
 @media (prefers-reduced-motion: reduce) {
   .aa-studio *,
-  .aa-product-page *,
-  .aa-labs-page * {
+  .aa-product-page * {
     animation: none !important;
     transition: none !important;
     scroll-behavior: auto !important;
@@ -2627,15 +2561,15 @@
 
 @media (max-width: 767px) {
   .aa-product-copy :is(.aa-actions, .aa-trust),
-  :is(.aa-labs-page, .aa-product-page) .breadcrumbs ol {
+  .aa-product-page .breadcrumbs ol {
     justify-content: center;
     margin-inline: auto;
   }
-  .aa-labs-product > div:first-child, .aa-labs-intro, .aa-labs-principles, .aa-product-copy,
+  .aa-product-copy,
   .aa-product-intro, .aa-value-explanation {
     text-align: center;
   }
-  :is(.aa-labs-intro, .aa-labs-principles, .aa-product-copy,
+  :is(.aa-product-copy,
     .aa-product-intro, .aa-value-explanation) > :is(p, h1, h2) {
     margin-inline: auto;
     justify-content: center;

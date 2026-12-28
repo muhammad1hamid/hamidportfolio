@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { outreachName, outreachPath } from "@/data/client-outreach";
 import { site } from "@/data/site";
 import { CurrentYear } from "@/components/ui/CurrentYear";
 import { AnalyticsPreferences } from "@/components/seo/AnalyticsPreferences";
@@ -32,7 +33,9 @@ export function Footer() {
           ["Guides", "/blog/"],
           ["Questions", "/answers/"],
           ["Website planner", "/plan/"],
-          ["HAMID Labs", "/labs/"],
+          ["Tools", "/labs/"],
+          [outreachName, outreachPath],
+          ["Automation Architect", "/labs/automation-architect/"],
           ["Enquiry demo", "/demos/enquiry-assistant/"],
           ["About Hamid", "/about/"],
           ["Contact", "/contact/"],

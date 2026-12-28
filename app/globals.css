@@ -249,11 +249,12 @@ summary:focus-visible {
   padding: 4px;
   border: 1px solid #ffffff16;
   border-radius: 999px;
-  font-size: 14px;
-  margin-left: 40px;
+  font-size: clamp(13px, 1.4vw, 14px);
+  margin-left: clamp(0px, 25vw - 260px, 40px);
+  transition-property: none;
 }
 .desktop-nav a {
-  padding: 10px 20px;
+  padding: 10px clamp(8px, 4vw - 28px, 20px);
   white-space: nowrap;
   position: relative;
   border-radius: 999px;
@@ -1194,12 +1195,6 @@ dialog[open] {
   }
 }
 @media (max-width: 1100px) {
-  .desktop-nav {
-    margin-left: 0;
-  }
-  .desktop-nav a {
-    padding-inline: 14px;
-  }
   .wrap {
     width: calc(100% - var(--page-gutter) * 2);
   }

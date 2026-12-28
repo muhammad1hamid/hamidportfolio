@@ -14,6 +14,7 @@ const links = [
   { title: "About", href: "/about/" },
   { title: "Reviews", href: "/#testimonials" },
   { title: "Insights", href: "/insights/" },
+  { title: "Tools", href: "/labs/" },
 ];
 
 function setBeamSpeed(link: HTMLAnchorElement, active: boolean) {
